@@ -74,7 +74,7 @@ const files = (t.files.items as { title: string; desc: string; size: string }[])
       <p set:html={localizeLinks(t.tools.sub, locale)} />
     </div>
     <div class="tool-cards">
-      <div class="card tool-card">
+      <div class="card tool-card" data-reveal style="--i:0">
         <img src="/assets/img/tools/translationcore-logo.png" alt="" width="144" height="160" />
         <div class="tool-card-body">
           <h3>{t.tools.desktopName}</h3>
@@ -82,7 +82,7 @@ const files = (t.files.items as { title: string; desc: string; size: string }[])
           <a href="https://translationcore.com/desktop/" class="btn btn-primary">{t.tools.desktopCta}</a>
         </div>
       </div>
-      <div class="card tool-card">
+      <div class="card tool-card" data-reveal style="--i:1">
         <img src="/assets/img/tools/translationcore-mobile-logo.png" alt="" width="160" height="154" />
         <div class="tool-card-body">
           <h3>{t.tools.mobileName}</h3>
@@ -109,8 +109,8 @@ const files = (t.files.items as { title: string; desc: string; size: string }[])
     </div>
 
     <ul class="file-grid">
-      {files.map((f) => (
-        <li data-kind={f.kind}>
+      {files.map((f, i) => (
+        <li data-kind={f.kind} data-reveal style={`--i:${i % 4}`}>
           <div class="file-card">
             <span class={`file-kind file-kind-${f.kind}`}>{kindLabel[f.kind]}</span>
             <h3>{f.href ? <a href={f.href} class="file-main">{f.title}</a> : f.title}</h3>

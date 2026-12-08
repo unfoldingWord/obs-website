@@ -544,7 +544,10 @@ section{padding:80px 0;}
 .possibility-chips{display:flex; flex-wrap:wrap; gap:8px; list-style:none; margin-top:20px;}
 .possibility-chips li{padding:6px 14px; border-radius:999px; background:var(--white); border:2px solid #d9ecef; font-weight:700; font-size:0.9rem; color:var(--ocean);}
 .tool-cards{display:grid; grid-template-columns:repeat(auto-fit, minmax(min(340px,100%),1fr)); gap:24px;}
-.tool-card{display:flex; gap:22px; align-items:flex-start;}
+.tool-card{display:flex; gap:22px; align-items:flex-start; transition:transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;}
+.tool-card:hover, .tool-card:focus-within{transform:translateY(-4px); box-shadow:0 16px 32px rgba(1,66,99,0.12); border-color:#cfe6ea;}
+.tool-card > img{transition:transform 0.35s ease;}
+.tool-card:hover > img{transform:scale(1.06) rotate(-4deg);}
 .tool-card > img{flex:none; width:60px; height:60px; object-fit:contain;}
 .tool-card-body{display:flex; flex-direction:column; gap:10px;}
 .tool-card-body .btn{align-self:flex-start; margin-top:6px;}
@@ -558,8 +561,12 @@ section{padding:80px 0;}
 }
 .file-filter[aria-pressed="true"]{background:var(--ocean); border-color:var(--ocean); color:var(--white);}
 .file-grid{display:grid; grid-template-columns:repeat(auto-fit, minmax(min(250px,100%),1fr)); gap:18px; list-style:none;}
-.file-card{height:100%; background:var(--white); border:1px solid #d9ecef; border-radius:18px; padding:22px; display:flex; flex-direction:column; gap:8px; position:relative;}
-.file-card:has(.file-main:hover){box-shadow:0 14px 28px rgba(1,66,99,0.12);}
+.file-card{height:100%; background:var(--white); border:1px solid #d9ecef; border-radius:18px; padding:22px; display:flex; flex-direction:column; gap:8px; position:relative; transition:transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;}
+.file-card:hover, .file-card:focus-within{transform:translateY(-4px); box-shadow:0 14px 28px rgba(1,66,99,0.12); border-color:#bfe0e6;}
+.file-kind{transition:transform 0.25s ease;}
+.file-card:hover .file-kind{transform:translateY(-1px) scale(1.05);}
+.file-size{transition:color 0.2s ease;}
+.file-card:hover .file-size{color:var(--ocean);}
 .file-kind{align-self:flex-start; padding:3px 10px; border-radius:999px; font-size:0.72rem; font-weight:800; letter-spacing:0.06em; text-transform:uppercase;}
 .file-kind-text{background:var(--panel); color:var(--ocean);}
 .file-kind-images{background:#FBEFDB; color:#7a4e10;}
@@ -574,12 +581,24 @@ section{padding:80px 0;}
 .files-help{margin-top:24px; color:#4a5960;}
 .files-help a{color:var(--inspire-text); text-decoration:underline;}
 
+/* Create page card motion. create-files.js adds .js-anim only when motion
+   is allowed, so without JS or with reduced motion every card just shows. */
+.js-anim [data-reveal]:not(.is-in){opacity:0; transform:translateY(16px);}
+.js-anim [data-reveal].is-in{animation:cardIn 0.5s cubic-bezier(.2,.7,.3,1) both; animation-delay:calc(var(--i, 0) * 70ms);}
+.js-anim .file-grid > li.is-filtered{animation:cardIn 0.35s cubic-bezier(.2,.7,.3,1) both; animation-delay:calc(var(--i, 0) * 45ms);}
+/* Once an entrance ends, drop it so the hover lift can move the card again. */
+.js-anim [data-reveal].is-done{animation:none;}
+@keyframes cardIn{from{opacity:0; transform:translateY(16px);}to{opacity:1; transform:none;}}
+
 @media (max-width:600px){
   .path-panel{padding:28px 22px;}
   .phone-shots .side{display:none;}
 }
 @media (prefers-reduced-motion: reduce){
   .path-panel-in{animation:none;}
+  .tool-card, .tool-card > img, .file-card, .file-kind{transition:none;}
+  .tool-card:hover, .tool-card:focus-within, .file-card:hover, .file-card:focus-within,
+  .tool-card:hover > img, .file-card:hover .file-kind{transform:none;}
 }
 
 /* ---------- STORY ROW (Why OBS field-story blocks) ---------- */
