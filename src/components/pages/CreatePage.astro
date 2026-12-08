@@ -1,6 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { localePath } from '../../i18n/config';
+import { localePath, localizeLinks } from '../../i18n/config';
 import { content } from '../../i18n/content';
 
 interface Props {
@@ -8,39 +8,87 @@ interface Props {
 }
 const { locale } = Astro.props;
 const t = content(locale, 'create');
+const home = content(locale, 'home');
+const imageAlts: string[] = home.hero.imageAlts ?? [];
+
+const FD = 'https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/';
+const MP4_SETS = ['01-10', '11-20', '21-30', '31-40', '41-50'];
+
+// One entry per t.files.items[i], in the same order: kind + where it links.
+// `ranges` is the one card with five downloads and no single link.
+const fileMeta: { kind: 'text' | 'images' | 'video'; href?: string; ranges?: { label: string; href: string }[] }[] = [
+  { kind: 'text', href: 'https://cdn.door43.org/en/obs/v6/obs.zip' },
+  { kind: 'text', href: 'https://cdn.door43.org/en/obs/v6/docx/en_obs-v6.docx' },
+  { kind: 'text', href: 'https://cdn.door43.org/en/obs/v6/odt/en_obs-v6.odt' },
+  { kind: 'images', href: `${FD}jpg/obs-images-2160px.zip` },
+  { kind: 'images', href: `${FD}jpg/obs-images-360px.zip` },
+  { kind: 'images', href: 'https://www.unfoldingword.org/sweet-publishing/' },
+  { kind: 'video', href: `${FD}mp4/obs_1080p_stock%20clips_master.zip` },
+  {
+    kind: 'video',
+    ranges: MP4_SETS.map((r) => ({
+      label: r.replace(/^0/, '').replace('-', '–'),
+      href: `${FD}mp4/obs_1080p_clips_stories_${r}.zip`,
+    })),
+  },
+  { kind: 'video', href: `${FD}mp4/stories/` },
+  { kind: 'video', href: `${FD}psd/` },
+];
+const kindLabel = { text: t.files.kindText, images: t.files.kindImages, video: t.files.kindVideo };
+const filters = [
+  { id: 'all', label: t.files.filterAll },
+  { id: 'text', label: t.files.kindText },
+  { id: 'images', label: t.files.kindImages },
+  { id: 'video', label: t.files.kindVideo },
+];
+const files = (t.files.items as { title: string; desc: string; size: string }[]).map((item, i) => ({
+  ...item,
+  ...fileMeta[i],
+}));
 ---
 
 <Base locale={locale} slug="create" title={t.meta.title} description={t.meta.description}>
 
 <section class="page-header">
-  <div class="wrap">
-    <p class="eyebrow">{t.hero.eyebrow}</p>
-    <h1>{t.hero.title}</h1>
-    <p set:html={t.hero.sub} />
-    <p class="possibility-line" set:html={t.hero.possibilities} />
-    <div class="cta-row" style="margin-top:28px;">
-      <a href={localePath(locale, 'discover')} class="btn btn-primary">{t.hero.cta}</a>
+  <div class="wrap create-hero">
+    <div class="create-hero-copy">
+      <p class="eyebrow">{t.hero.eyebrow}</p>
+      <h1>{t.hero.title}</h1>
+      <p set:html={t.hero.sub} />
+      <ul class="possibility-chips">
+        {t.hero.possibilities.map((p: string) => <li>{p}</li>)}
+      </ul>
+    </div>
+    <div class="create-hero-art">
+      <img src="/assets/img/story-boat.jpg" alt={imageAlts[0] ?? ''} width="1000" height="573" />
+      <img src="/assets/img/story-garden.jpg" alt={imageAlts[1] ?? ''} width="1000" height="565" loading="lazy" />
+      <img src="/assets/img/story-crowd.jpg" alt={imageAlts[2] ?? ''} width="1000" height="567" loading="lazy" />
     </div>
   </div>
 </section>
 
 <section>
   <div class="wrap">
-    <div class="section-head">
-      <h2>{t.text.title}</h2>
-      <p>{t.text.sub}</p>
+    <div class="section-head" style="margin-bottom:28px;">
+      <h2>{t.tools.title}</h2>
+      <p set:html={localizeLinks(t.tools.sub, locale)} />
     </div>
-    <div class="card-grid cols-2">
-      <div class="card">
-        <h3>{t.text.scribeTitle}</h3>
-        <p>{t.text.scribeBody}</p>
-        <a href="https://scribe.bible/" class="btn btn-outline" style="margin-top:14px;">{t.text.scribeCta}</a>
+    <div class="tool-cards">
+      <div class="card tool-card">
+        <img src="/assets/img/tools/translationcore-logo.png" alt="" width="144" height="160" />
+        <div class="tool-card-body">
+          <h3>{t.tools.desktopName}</h3>
+          <p>{t.tools.desktopBody}</p>
+          <a href="https://translationcore.com/desktop/" class="btn btn-primary">{t.tools.desktopCta}</a>
+        </div>
       </div>
-      <div class="card">
-        <h3>{t.text.otherTitle}</h3>
-        <ul>
-          {t.text.otherItems.map((item: string) => <li set:html={item} />)}
-        </ul>
+      <div class="card tool-card">
+        <img src="/assets/img/tools/translationcore-mobile-logo.png" alt="" width="160" height="154" />
+        <div class="tool-card-body">
+          <h3>{t.tools.mobileName}</h3>
+          <p>{t.tools.mobileBody}</p>
+          <a href="https://translationcore.com/mobile/" class="btn btn-primary">{t.tools.mobileCta}</a>
+        </div>
       </div>
     </div>
   </div>
@@ -48,46 +96,42 @@ const t = content(locale, 'create');
 
 <section class="stats-section">
   <div class="wrap stats-inner">
-    <div class="section-head" style="margin-bottom:32px;">
-      <h2>{t.images.title}</h2>
-      <p>{t.images.sub}</p>
-    </div>
-    <div class="card-grid cols-2">
-      <div class="card">
-        <h3>{t.images.jpgTitle}</h3>
-        <ul>
-          {t.images.jpgItems.map((item: string) => <li set:html={item} />)}
-        </ul>
+    <div class="files-head">
+      <div class="section-head">
+        <h2>{t.files.title}</h2>
+        <p>{t.files.sub}</p>
       </div>
-      <div class="card">
-        <h3>{t.images.origTitle}</h3>
-        <p set:html={t.images.origBody} />
+      <div class="file-filters" role="group" aria-label={t.files.filterLabel} hidden data-file-filters>
+        {filters.map((f, i) => (
+          <button type="button" class="file-filter" data-filter={f.id} aria-pressed={i === 0 ? 'true' : 'false'}>{f.label}</button>
+        ))}
       </div>
     </div>
+
+    <ul class="file-grid">
+      {files.map((f) => (
+        <li data-kind={f.kind}>
+          <div class="file-card">
+            <span class={`file-kind file-kind-${f.kind}`}>{kindLabel[f.kind]}</span>
+            <h3>{f.href ? <a href={f.href} class="file-main">{f.title}</a> : f.title}</h3>
+            <p>{f.desc}</p>
+            {f.ranges && (
+              <div class="file-ranges">
+                {f.ranges.map((r) => <a href={r.href} aria-label={`${f.title}: ${r.label}`}>{r.label}</a>)}
+              </div>
+            )}
+            <span class="file-size">{f.size}</span>
+          </div>
+        </li>
+      ))}
+    </ul>
+
+    <p class="files-help" set:html={t.files.help} />
   </div>
 </section>
 
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <h2 set:html={t.video.title} />
-      <p>{t.video.sub}</p>
-    </div>
-    <div class="card-grid cols-2">
-      <div class="card">
-        <h3>{t.video.mp4Title}</h3>
-        <ul>
-          {t.video.mp4Items.map((item: string) => <li set:html={item} />)}
-        </ul>
-      </div>
-      <div class="card">
-        <h3>{t.video.psdTitle}</h3>
-        <p>{t.video.psdBody}</p>
-        <a href="https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/psd/" class="btn btn-outline" style="margin-top:14px;">{t.video.psdCta}</a>
-        <p style="margin-top:14px; font-size:0.88rem;" set:html={t.video.psdHelp} />
-      </div>
-    </div>
-  </div>
-</section>
+<Fragment slot="scripts">
+  <script is:inline src="/assets/js/create-files.js"></script>
+</Fragment>
 
 </Base>

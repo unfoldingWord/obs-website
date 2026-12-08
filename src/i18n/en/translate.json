@@ -1,60 +1,90 @@
 {
   "meta": {
     "title": "Translate — Open Bible Stories",
-    "description": "Translate Open Bible Stories into your language in 7 steps: prepare, understand, translate, check internally and externally, publish, and distribute."
+    "description": "Translate Open Bible Stories into your language with translationCore or translationCore Mobile: draft or record each story, check it with your community, and share it."
   },
   "hero": {
-    "eyebrow": "Help bring the Gospel to another language",
-    "title": "How to translate Open Bible Stories",
-    "sub": "Help make the Gospel available in another language. Follow the steps below to start a new translation based on unfoldingWord&reg; Open Bible Stories.",
+    "eyebrow": "Translate",
+    "title": "Bring Open Bible Stories into your language",
+    "sub": "Fifty stories, Creation to Revelation. Teams from the language community draft them, check them together, and share them with their churches. Choose how your team will work, and we'll show you where to start.",
     "tabHowto": "How to Translate",
     "tabResources": "Resources"
   },
-  "steps": [
-    {
-      "title": "Prepare",
-      "body": "<p>To prepare to translate, begin by installing <a href=\"https://scribe.bible/\">Scribe SE</a>. For information on using Scribe SE, you may visit <a href=\"https://docs.scribe.bible/\">the Scribe SE docs</a>.</p><p>Access translation resources on the <a href=\"https://www.well.bible/\">Bible Well app</a>.</p>"
+  "choose": {
+    "title": "How will your team translate?",
+    "desktop": {
+      "kicker": "We will write it",
+      "name": "translationCore",
+      "line": "A desktop workspace to draft, check, and publish the stories as text."
     },
-    {
-      "title": "Understand",
-      "body": "<p>Study the <a href=\"https://unfoldingword.notion.site/Discover-the-Principles-of-Translation-using-OBS-bdb7947e460a4835a6b9c128b385407c\">foundational principles</a> you need for translation.</p><p>Study \"The Creation\" in Scribe SE to become familiar with the story in the resource language.</p>"
-    },
-    {
-      "title": "Translate",
-      "body": "<p>In Scribe SE:</p><ul><li>Open the Open Bible Story you want to translate</li><li>Follow the steps on <a href=\"https://unfoldingword.notion.site/How-to-Draft-Internally-Check-OBS-7d87e72748f84d74b4fb834522b023f6\">how to translate</a> with your team to complete the drafting process</li></ul>"
-    },
-    {
-      "title": "Check internally",
-      "body": "<p>Complete the steps for <a href=\"https://unfoldingword.notion.site/How-to-Draft-Internally-Check-OBS-7d87e72748f84d74b4fb834522b023f6\">checking</a> to perform partner and team checks.</p>"
-    },
-    {
-      "title": "Check externally",
-      "body": "<ul><li>Follow the steps on <a href=\"https://unfoldingword.notion.site/How-to-Externally-Check-OBS-b2d3de40fea54f158ae6cda5c3571790\">this page</a> to perform external checks</li><li>For more on checking, click <a href=\"https://checking.my.canva.site\">here</a></li></ul>"
-    },
-    {
-      "title": "Publish",
-      "body": "<p>Once all stages of checking the translation have occurred, make final edits to the stories in Scribe SE and publish to <a href=\"https://door43.org\">Door43</a>.</p><p>Follow <a href=\"https://unfoldingword.notion.site/A-Checklist-to-Publish-54e0454cbc324fb5b3eaa389029308ea\">this checklist</a> to determine that the stories are ready to publish.</p>"
-    },
-    {
-      "title": "Distribute",
-      "body": "<p>You can share your Open Bible Stories translation in a <a href=\"https://unfoldingword.notion.site/How-to-Distribute-Open-Bible-Stories-OBS-a3a74cc363e445bdb46190429c07cdb5\">variety of formats</a> for evangelism and discipleship &mdash; or see the <a href=\"/create/\">Create page</a> for the underlying source files.</p>"
+    "mobile": {
+      "kicker": "We will speak it",
+      "name": "translationCore Mobile",
+      "line": "A phone app to record the stories aloud, frame by frame, for oral communities."
     }
-  ],
-  "celebrate": {
-    "title": "Celebrate",
-    "body": "<p>Take time to rejoice that you have Open Bible Stories in your language. Share the good news with everyone and give praise to God for what He has done.</p>"
   },
-  "questions": "Questions? Email <a href=\"mailto:info@unfoldingword.org\" style=\"color:var(--inspire-text);\">info@unfoldingword.org</a>",
+  "desktop": {
+    "title": "Draft and check each story, frame by frame",
+    "body": "The English stories and translation helps come with the app, and it works offline. Start a new Open Bible Stories project and work through each story with its pictures beside you.",
+    "steps": [
+      { "title": "Understand.", "body": "Read each frame with its picture, Translation Notes, Words, and Questions." },
+      { "title": "Draft.", "body": "Write the title, each frame, and the reference line as a team." },
+      { "title": "Check.", "body": "Go frame by frame with Translation Words and Translation Notes." },
+      { "title": "Read it aloud.", "body": "Preview the story with pictures and read it with your community." },
+      { "title": "Share.", "body": "Export a PDF or Markdown, and publish to Door43." }
+    ],
+    "cta": "Download translationCore",
+    "ctaGuide": "Read the OBS guide",
+    "shotAlt": "translationCore drafting Story 1, The Creation, with the frame picture beside the draft",
+    "caption": "Story 1 in Translate mode: the English story and picture on the left, your draft on the right."
+  },
+  "mobile": {
+    "title": "Record each story in your own voice",
+    "body": "For teams who work by ear. Open Bible Stories is built in as a template: each story becomes a chapter, and each frame a segment to record. No accounts, and it works offline.",
+    "steps": [
+      { "title": "Start from the template.", "body": "Tap Templates, choose Open Bible Stories, and name your book." },
+      { "title": "Record a frame.", "body": "Speak it, then listen back." },
+      { "title": "Fix it.", "body": "Cut part of the waveform, or record it again." },
+      { "title": "Mark it done.", "body": "Move on to the next frame and the next story." },
+      { "title": "Share.", "body": "Send a story as an MP3, or the whole book as a zip." }
+    ],
+    "cta": "Get translationCore Mobile",
+    "shotAlts": [
+      "The books shelf in translationCore Mobile",
+      "A list of recorded segments in translationCore Mobile",
+      "Recording a segment in translationCore Mobile"
+    ]
+  },
+  "servant": {
+    "eyebrow": "Stuck on a word?",
+    "title": "Talk it through with BT Servant",
+    "body": "Ask about a term or a frame by voice or text, in your language. BT Servant answers from trusted translation resources, then you go back to your draft or recording. Free on WhatsApp, Telegram, Signal, and the web.",
+    "cta": "Try BT Servant",
+    "question": "How do I translate “grace” if my language has no word for it?",
+    "answer": "Translation Words and Translation Academy suggest a few options. Option 1: use a descriptive phrase…"
+  },
+  "more": {
+    "helpsTitle": "Translation helps for your language",
+    "helpsBody": "Translation Notes, Translation Questions, Study Notes, and more. Search your language to see what's ready.",
+    "helpsLink": "Find resources",
+    "checkTitle": "Checking with your churches",
+    "checkBody": "How to check a story as a team, then with the community and church leaders who will use it.",
+    "checkLink": "Read the checking guide",
+    "shareTitle": "Sharing your stories",
+    "shareBody": "Ideas for using your translation in evangelism and discipleship, in print, audio, and video.",
+    "shareLink": "See ways to share",
+    "discoverTitle": "Already translated?",
+    "discoverBody": "See if your language already has Open Bible Stories before you start.",
+    "discoverLink": "Check Discover"
+  },
+  "celebrate": {
+    "title": "Then celebrate",
+    "body": "When the last story is checked, share it with everyone and give praise to God for what He has done. Questions along the way? Email <a href=\"mailto:info@unfoldingword.org\">info@unfoldingword.org</a>."
+  },
   "resources": {
     "eyebrow": "Equip others to understand and teach the Gospel",
     "title": "Resources",
     "body": "Translation Notes, Translation Questions, Study Notes, Study Questions, and the Extended (Theological Formation) edition &mdash; search your language once to see everything available for it. Looking for the stories themselves? That's <a href=\"/discover/\" style=\"color:var(--inspire-text); font-weight:700;\">Discover</a>.",
     "searchPlaceholder": "Search by language name, e.g. Swahili"
-  },
-  "finalCta": {
-    "title": "Need translation tools?",
-    "body": "Scribe SE and other editors for starting a translation are listed on the Create page.",
-    "ctaTools": "See translation tools",
-    "ctaDiscover": "Check what's already translated"
   }
 }

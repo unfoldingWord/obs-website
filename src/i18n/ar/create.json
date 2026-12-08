@@ -1,55 +1,51 @@
 {
   "meta": {
     "title": "أنشئ — Open Bible Stories",
-    "description": "أنشئ موردك الخاص من Open Bible Stories، نصًا أو صورًا أو صوتًا أو فيديو، للأشخاص الذين تخدمهم، وابدأ بـ Scribe SE، أداة الترجمة المجانية."
+    "description": "أنشئ موردك الخاص من Open Bible Stories، نصًا أو صورًا أو صوتًا أو فيديو، للأشخاص الذين تخدمهم، أو ابدأ ترجمة باستخدام translationCore."
   },
   "hero": {
-    "eyebrow": "شارك الإنجيل عبر موارد الوسائط المتعددة",
-    "title": "أنشئ",
+    "eyebrow": "أنشئ",
+    "title": "اصنع شيئًا جديدًا من القصص",
     "sub": "أنشئ موردك الخاص المبني على unfoldingWord&reg; Open Bible Stories أو على الرسوم الأصلية من Sweet Publishing &mdash; كل ما يساعد الذين تخدمهم على التفاعل مع هذه القصص.",
-    "possibilities": "فيديو &middot; صوت &middot; مواد تدريبية &middot; عروض تقديمية &middot; موارد للأطفال &middot; وسائل التواصل الاجتماعي &middot; مواد تعليمية",
-    "cta": "ابحث عن لغتك"
-  },
-  "text": {
-    "title": "النص",
-    "sub": "أسهل طريقة للبدء هي Scribe SE، أداة ترجمة مجانية لأنظمة Windows وMac وLinux.",
-    "scribeTitle": "Scribe SE",
-    "scribeBody": "ابدأ الترجمة من الإنجليزية أو من إحدى اللغات الأخرى المدرجة في صفحة اكتشف.",
-    "scribeCta": "نزّل Scribe SE",
-    "otherTitle": "خيارات أخرى",
-    "otherItems": [
-      "<a href=\"https://cdn.door43.org/en/obs/v6/obs.zip\" style=\"color:var(--inspire-text);\">المصدر الإنجليزي بصيغة markdown</a> لمحرر نصوص عادية أو markdown",
-      "<a href=\"https://cdn.door43.org/en/obs/v6/docx/en_obs-v6.docx\" style=\"color:var(--inspire-text);\">Microsoft Word</a> أو <a href=\"https://cdn.door43.org/en/obs/v6/odt/en_obs-v6.odt\" style=\"color:var(--inspire-text);\">OpenDocument</a> من الإنجليزية",
-      "<a href=\"https://bloomlibrary.org/browse/detail/2nbAvDqoQJ\" style=\"color:var(--inspire-text);\">Bloom Editor</a> من الإنجليزية"
+    "possibilities": [
+      "مقاطع فيديو",
+      "تسجيلات صوتية",
+      "مواد تدريبية",
+      "عروض تقديمية",
+      "موارد للأطفال",
+      "وسائل التواصل الاجتماعي"
     ]
   },
-  "images": {
-    "title": "الصور",
-    "sub": "رسوم توضيحية مصدرية لإنشاء مستنداتك أو شرائحك أو مجموعات قصصك المترجمة.",
-    "jpgTitle": "ملفات JPG",
-    "jpgItems": [
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/jpg/obs-images-2160px.zip\" style=\"color:var(--inspire-text);\">جميع الملفات، بدقة 2160px</a> (769 MB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/jpg/obs-images-360px.zip\" style=\"color:var(--inspire-text);\">جميع الملفات، بدقة 360px</a> (36 MB)"
-    ],
-    "origTitle": "الرسوم الأصلية",
-    "origBody": "تصفّح أو نزّل الرسوم الأصلية من Sweet Publishing على <a href=\"https://www.unfoldingword.org/sweet-publishing/\" style=\"color:var(--inspire-text);\">موقع unfoldingWord</a>."
+  "tools": {
+    "title": "ابدأ ترجمة",
+    "sub": "هل تترجم القصص إلى لغة جديدة؟ كلتا الأداتين تضم القصص الإنجليزية جاهزة. <a href=\"/translate/\">اطّلع على طريقة الترجمة</a>.",
+    "desktopName": "translationCore",
+    "desktopBody": "اكتب القصص وراجعها نصًا. صدّرها بصيغة Markdown أو PDF، أو شاركها على Door43.",
+    "desktopCta": "نزّل translationCore",
+    "mobileName": "translationCore Mobile",
+    "mobileBody": "سجّل القصص بصوتك على الهاتف. شارك كل قصة بصيغة MP3.",
+    "mobileCta": "احصل على translationCore Mobile"
   },
-  "video": {
-    "title": "الفيديو والصوت",
-    "sub": "مقاطع فيديو عالية الدقة 1080p لإنتاج فيديوهاتك أو تسجيلاتك الصوتية الخاصة من Open Bible Stories في أي محرر.",
-    "mp4Title": "ملفات MP4",
-    "mp4Items": [
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_stock%20clips_master.zip\" style=\"color:var(--inspire-text);\">جميع الملفات مضغوطة</a> (7.2 GB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_clips_stories_01-10.zip\" style=\"color:var(--inspire-text);\">القصص 1&ndash;10</a> (1.5 GB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_clips_stories_11-20.zip\" style=\"color:var(--inspire-text);\">القصص 11&ndash;20</a> (1.7 GB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_clips_stories_21-30.zip\" style=\"color:var(--inspire-text);\">القصص 21&ndash;30</a> (1.2 GB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_clips_stories_31-40.zip\" style=\"color:var(--inspire-text);\">القصص 31&ndash;40</a> (1.3 GB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_clips_stories_41-50.zip\" style=\"color:var(--inspire-text);\">القصص 41&ndash;50</a> (1.5 GB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/stories/\" style=\"color:var(--inspire-text);\">ملفات القصص الفردية</a> (نحو 150 MB لكل ملف)"
+  "files": {
+    "title": "الملفات المصدرية",
+    "sub": "نصوص وصور ومقاطع فيديو لتصنع موردك الخاص في أي محرر. مجانية بموجب رخصة CC BY-SA.",
+    "filterLabel": "تصفية الملفات",
+    "filterAll": "الكل",
+    "kindText": "نص",
+    "kindImages": "صور",
+    "kindVideo": "فيديو",
+    "items": [
+      { "title": "المصدر بصيغة Markdown", "desc": "القصص الإنجليزية في ملفات نصية عادية.", "size": "ZIP" },
+      { "title": "Microsoft Word", "desc": "القصص الإنجليزية في مستند واحد.", "size": "DOCX" },
+      { "title": "OpenDocument", "desc": "القصص الإنجليزية لبرنامج LibreOffice والمحررات الأخرى.", "size": "ODT" },
+      { "title": "جميع الصور، حجم كبير", "desc": "كل إطار بدقة 2160px، للطباعة والفيديو.", "size": "JPG · 769 MB" },
+      { "title": "جميع الصور، حجم صغير", "desc": "كل إطار بدقة 360px، للويب والهواتف.", "size": "JPG · 36 MB" },
+      { "title": "الرسوم الأصلية", "desc": "الرسوم الأصلية من Sweet Publishing، على موقع unfoldingWord.", "size": "تصفّح" },
+      { "title": "جميع المقاطع، 1080p", "desc": "مقاطع فيديو عالية الدقة لجميع القصص الخمسين في تنزيل واحد.", "size": "MP4 · 7.2 GB" },
+      { "title": "مجموعات من عشر قصص", "desc": "خمسة تنزيلات، في كل منها عشر قصص.", "size": "MP4 · 1.2–1.7 GB لكل ملف" },
+      { "title": "قصة واحدة في كل مرة", "desc": "مقاطع قصة واحدة.", "size": "MP4 · نحو 150 MB لكل ملف" },
+      { "title": "ملفات PSD", "desc": "ملفات متعددة الطبقات لإجراء تعديلات كبيرة على المقاطع. تتطلب برنامج تحرير صور ومهارة في استخدامه.", "size": "PSD · لكل قصة" }
     ],
-    "psdTitle": "ملفات PSD",
-    "psdBody": "لإجراء تعديلات كبيرة على العناصر المرئية داخل المقاطع. ملفات كبيرة تتطلب برنامج تحرير صور ومهارة في استخدامه.",
-    "psdCta": "ملفات PSD للقصص الفردية",
-    "psdHelp": "تحتاج إلى مساعدة في إنتاج فيديو أو تسجيل صوتي؟ <a href=\"https://unfoldingword.org/contact/\" style=\"color:var(--inspire-text);\">تواصل معنا</a>."
+    "help": "تحتاج إلى مساعدة في إنتاج فيديو أو تسجيل صوتي؟ <a href=\"https://unfoldingword.org/contact/\">تواصل معنا</a>."
   }
 }

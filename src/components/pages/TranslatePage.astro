@@ -8,6 +8,23 @@ interface Props {
 }
 const { locale } = Astro.props;
 const t = content(locale, 'translate');
+
+const TC_DESKTOP = 'https://translationcore.com/desktop/';
+const TC_OBS_HELP = 'https://translationcore.com/tc-help/section-obs';
+const TC_MOBILE = 'https://translationcore.com/mobile/';
+const BT_SERVANT = 'https://www.btservant.ai/';
+const CHECK_GUIDE = 'https://unfoldingword.notion.site/How-to-Externally-Check-OBS-b2d3de40fea54f158ae6cda5c3571790';
+const SHARE_GUIDE = 'https://unfoldingword.notion.site/How-to-Distribute-Open-Bible-Stories-OBS-a3a74cc363e445bdb46190429c07cdb5';
+
+const paths = [
+  { id: 'desktop', logo: '/assets/img/tools/translationcore-logo.png', w: 144, h: 160, ...t.choose.desktop },
+  { id: 'mobile', logo: '/assets/img/tools/translationcore-mobile-logo.png', w: 160, h: 154, ...t.choose.mobile },
+];
+const mobileShots = [
+  { src: '/assets/img/tools/tc-mobile-books.webp', w: 231, cls: 'side' },
+  { src: '/assets/img/tools/tc-mobile-segments.webp', w: 232, cls: 'main' },
+  { src: '/assets/img/tools/tc-mobile-record.webp', w: 232, cls: 'side' },
+];
 ---
 
 <Base locale={locale} slug="translate" title={t.meta.title} description={t.meta.description}>
@@ -26,35 +43,125 @@ const t = content(locale, 'translate');
 </section>
 
 <div id="tab-panel-howto" role="tabpanel">
-<section>
+
+<section class="path-choose">
   <div class="wrap">
-    <div class="step-list">
-
-      {
-        t.steps.map((step: { title: string; body: string }, i: number) => (
-          <div class="step-item">
-            <div class="step-num">{i + 1}</div>
-            <div class="step-body">
-              <h3>{step.title}</h3>
-              <Fragment set:html={localizeLinks(step.body, locale)} />
-            </div>
-          </div>
-        ))
-      }
-
-      <div class="step-item celebrate">
-        <div class="step-num">&#10003;</div>
-        <div class="step-body">
-          <h3>{t.celebrate.title}</h3>
-          <Fragment set:html={t.celebrate.body} />
-        </div>
-      </div>
-
+    <h2 id="path-choose-title">{t.choose.title}</h2>
+    <div class="path-cards" role="group" aria-labelledby="path-choose-title">
+      {paths.map((p, i) => (
+        <button type="button" class="path-card" data-path={p.id} aria-pressed={i === 0 ? 'true' : 'false'} aria-controls={`path-${p.id}`}>
+          <img src={p.logo} alt="" width={p.w} height={p.h} />
+          <span class="path-card-text">
+            <span class="path-card-kicker">{p.kicker}</span>
+            <span class="path-card-name">{p.name}</span>
+            <span class="path-card-line">{p.line}</span>
+          </span>
+        </button>
+      ))}
     </div>
-
-    <p style="text-align:center; margin-top:32px; color:#4a5960; font-size:0.95rem;" set:html={t.questions} />
   </div>
 </section>
+
+<section class="path-panels">
+  <div class="wrap">
+    <div class="path-panel" id="path-desktop" data-path-panel="desktop">
+      <div class="path-panel-copy">
+        <p class="eyebrow">{t.choose.desktop.name}</p>
+        <h2>{t.desktop.title}</h2>
+        <p class="path-panel-body">{t.desktop.body}</p>
+        <ol class="path-steps">
+          {t.desktop.steps.map((s: { title: string; body: string }) => (
+            <li><span><strong>{s.title}</strong> {s.body}</span></li>
+          ))}
+        </ol>
+        <div class="cta-row">
+          <a href={TC_DESKTOP} class="btn btn-primary">{t.desktop.cta}</a>
+          <a href={TC_OBS_HELP} class="btn btn-outline">{t.desktop.ctaGuide}</a>
+        </div>
+      </div>
+      <figure class="path-shot">
+        <div class="device-frame">
+          <img src="/assets/img/tools/tc-obs-translate.webp" alt={t.desktop.shotAlt} width="1100" height="793" loading="lazy" />
+        </div>
+        <figcaption>{t.desktop.caption}</figcaption>
+      </figure>
+    </div>
+
+    <div class="path-panel" id="path-mobile" data-path-panel="mobile">
+      <div class="path-panel-copy">
+        <p class="eyebrow">{t.choose.mobile.name}</p>
+        <h2>{t.mobile.title}</h2>
+        <p class="path-panel-body">{t.mobile.body}</p>
+        <ol class="path-steps">
+          {t.mobile.steps.map((s: { title: string; body: string }) => (
+            <li><span><strong>{s.title}</strong> {s.body}</span></li>
+          ))}
+        </ol>
+        <div class="cta-row">
+          <a href={TC_MOBILE} class="btn btn-primary">{t.mobile.cta}</a>
+        </div>
+      </div>
+      <div class="phone-shots">
+        {mobileShots.map((s, i) => (
+          <img src={s.src} alt={t.mobile.shotAlts[i]} width={s.w} height="418" class={s.cls} loading="lazy" />
+        ))}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="servant-band">
+  <div class="wrap servant-inner">
+    <div class="servant-copy">
+      <p class="eyebrow">{t.servant.eyebrow}</p>
+      <h2>{t.servant.title}</h2>
+      <p>{t.servant.body}</p>
+      <div class="cta-row">
+        <a href={BT_SERVANT} class="btn btn-outline">{t.servant.cta}</a>
+      </div>
+    </div>
+    <div class="servant-chat">
+      <img src="/assets/img/tools/bt-servant-logo.png" alt="BT Servant" width="320" height="96" />
+      <p class="bubble bubble-ask">{t.servant.question}</p>
+      <p class="bubble bubble-answer">{t.servant.answer}</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="card-grid link-cards">
+      <a href="#resources" class="card link-card" data-tab-link="resources">
+        <h3>{t.more.helpsTitle}</h3>
+        <p>{t.more.helpsBody}</p>
+        <span class="link-card-cta">{t.more.helpsLink}</span>
+      </a>
+      <a href={CHECK_GUIDE} class="card link-card">
+        <h3>{t.more.checkTitle}</h3>
+        <p>{t.more.checkBody}</p>
+        <span class="link-card-cta">{t.more.checkLink}</span>
+      </a>
+      <a href={SHARE_GUIDE} class="card link-card">
+        <h3>{t.more.shareTitle}</h3>
+        <p>{t.more.shareBody}</p>
+        <span class="link-card-cta">{t.more.shareLink}</span>
+      </a>
+      <a href={localePath(locale, 'discover')} class="card link-card">
+        <h3>{t.more.discoverTitle}</h3>
+        <p>{t.more.discoverBody}</p>
+        <span class="link-card-cta">{t.more.discoverLink}</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="final-cta">
+  <div class="wrap final-cta-inner">
+    <h2>{t.celebrate.title}</h2>
+    <p class="celebrate-body" set:html={t.celebrate.body} />
+  </div>
+</section>
+
 </div>
 
 <div id="tab-panel-resources" role="tabpanel" hidden>
@@ -85,20 +192,10 @@ const t = content(locale, 'translate');
 
 </div>
 
-<section class="final-cta">
-  <div class="wrap final-cta-inner">
-    <h2>{t.finalCta.title}</h2>
-    <p>{t.finalCta.body}</p>
-    <div class="cta-row">
-      <a href={localePath(locale, 'create')} class="btn btn-primary">{t.finalCta.ctaTools}</a>
-      <a href={localePath(locale, 'discover')} class="btn btn-outline">{t.finalCta.ctaDiscover}</a>
-    </div>
-  </div>
-</section>
-
 <Fragment slot="scripts">
   <script is:inline src="/assets/js/resources.js"></script>
   <script is:inline src="/assets/js/tabs.js"></script>
+  <script is:inline src="/assets/js/translate-paths.js"></script>
 </Fragment>
 
 </Base>

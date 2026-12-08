@@ -1,55 +1,51 @@
 {
   "meta": {
     "title": "创作 — Open Bible Stories",
-    "description": "为您所服务的人群，基于 Open Bible Stories 制作您自己的文字、图片、音频或视频资源，可从免费翻译工具 Scribe SE 开始。"
+    "description": "为您所服事的人，基于 Open Bible Stories 制作您自己的资源（文字、图片、音频或视频），或使用 translationCore 开始翻译。"
   },
   "hero": {
-    "eyebrow": "通过多媒体资源分享福音",
-    "title": "创作",
+    "eyebrow": "创作",
+    "title": "用这些故事创作新的作品",
     "sub": "基于 unfoldingWord&reg; Open Bible Stories 或 Sweet Publishing 的原版插图，制作您自己的资源——凡能帮助您所服事的人接触这些故事的形式都可以。",
-    "possibilities": "视频 &middot; 音频 &middot; 培训材料 &middot; 演示文稿 &middot; 儿童材料 &middot; 社交媒体 &middot; 教学材料",
-    "cta": "查找您的语言"
-  },
-  "text": {
-    "title": "文字",
-    "sub": "最简单的起点是 Scribe SE——一款支持 Windows、Mac 和 Linux 的免费翻译工具。",
-    "scribeTitle": "Scribe SE",
-    "scribeBody": "从英语或“发现”页面中列出的其他语言开始翻译。",
-    "scribeCta": "下载 Scribe SE",
-    "otherTitle": "其他选择",
-    "otherItems": [
-      "<a href=\"https://cdn.door43.org/en/obs/v6/obs.zip\" style=\"color:var(--inspire-text);\">英文 markdown 源文件</a>，适用于纯文本或 markdown 编辑器",
-      "<a href=\"https://cdn.door43.org/en/obs/v6/docx/en_obs-v6.docx\" style=\"color:var(--inspire-text);\">Microsoft Word</a> 或 <a href=\"https://cdn.door43.org/en/obs/v6/odt/en_obs-v6.odt\" style=\"color:var(--inspire-text);\">OpenDocument</a>（从英文开始翻译）",
-      "<a href=\"https://bloomlibrary.org/browse/detail/2nbAvDqoQJ\" style=\"color:var(--inspire-text);\">Bloom Editor</a>（从英文开始翻译）"
+    "possibilities": [
+      "视频",
+      "音频",
+      "培训材料",
+      "演示文稿",
+      "儿童材料",
+      "社交媒体"
     ]
   },
-  "images": {
-    "title": "图片",
-    "sub": "用于制作您自己的文档、幻灯片或翻译故事集的源插图。",
-    "jpgTitle": "JPG 文件",
-    "jpgItems": [
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/jpg/obs-images-2160px.zip\" style=\"color:var(--inspire-text);\">全部文件，2160px</a>（769 MB）",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/jpg/obs-images-360px.zip\" style=\"color:var(--inspire-text);\">全部文件，360px</a>（36 MB）"
-    ],
-    "origTitle": "原版插图",
-    "origBody": "在 <a href=\"https://www.unfoldingword.org/sweet-publishing/\" style=\"color:var(--inspire-text);\">unfoldingWord 网站</a>上浏览或下载 Sweet Publishing 的原版插图。"
+  "tools": {
+    "title": "开始翻译",
+    "sub": "要把这些故事翻译成一种新的语言吗？两款工具都内置了英文故事。<a href=\"/translate/\">了解翻译如何进行</a>。",
+    "desktopName": "translationCore",
+    "desktopBody": "用文字起草并审核这些故事。可导出 Markdown 或 PDF，或分享到 Door43。",
+    "desktopCta": "下载 translationCore",
+    "mobileName": "translationCore Mobile",
+    "mobileBody": "在手机上朗读并录下这些故事。每个故事可作为 MP3 分享。",
+    "mobileCta": "获取 translationCore Mobile"
   },
-  "video": {
-    "title": "视频与音频",
-    "sub": "1080p 高清视频素材，可在任何编辑软件中制作您自己的 Open Bible Stories 视频或音频。",
-    "mp4Title": "MP4 文件",
-    "mp4Items": [
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_stock%20clips_master.zip\" style=\"color:var(--inspire-text);\">全部文件打包</a>（7.2 GB）",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_clips_stories_01-10.zip\" style=\"color:var(--inspire-text);\">故事 1&ndash;10</a>（1.5 GB）",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_clips_stories_11-20.zip\" style=\"color:var(--inspire-text);\">故事 11&ndash;20</a>（1.7 GB）",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_clips_stories_21-30.zip\" style=\"color:var(--inspire-text);\">故事 21&ndash;30</a>（1.2 GB）",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_clips_stories_31-40.zip\" style=\"color:var(--inspire-text);\">故事 31&ndash;40</a>（1.3 GB）",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_clips_stories_41-50.zip\" style=\"color:var(--inspire-text);\">故事 41&ndash;50</a>（1.5 GB）",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/stories/\" style=\"color:var(--inspire-text);\">单个故事文件</a>（每个约 150 MB）"
+  "files": {
+    "title": "源文件",
+    "sub": "文字、图片和视频片段，可在任何编辑软件中制作您自己的资源。以 CC BY-SA 许可免费提供。",
+    "filterLabel": "筛选文件",
+    "filterAll": "全部",
+    "kindText": "文字",
+    "kindImages": "图片",
+    "kindVideo": "视频",
+    "items": [
+      { "title": "Markdown 源文件", "desc": "英文故事的纯文本文件。", "size": "ZIP" },
+      { "title": "Microsoft Word", "desc": "全部英文故事合为一个文档。", "size": "DOCX" },
+      { "title": "OpenDocument", "desc": "适用于 LibreOffice 和其他编辑器的英文故事。", "size": "ODT" },
+      { "title": "全部图片，大尺寸", "desc": "每个画面 2160px，适合印刷和视频。", "size": "JPG · 769 MB" },
+      { "title": "全部图片，小尺寸", "desc": "每个画面 360px，适合网页和手机。", "size": "JPG · 36 MB" },
+      { "title": "原版插图", "desc": "Sweet Publishing 的原版插图，在 unfoldingWord 网站上。", "size": "浏览" },
+      { "title": "全部视频片段，1080p", "desc": "全部 50 个故事的高清视频片段，一次下载。", "size": "MP4 · 7.2 GB" },
+      { "title": "每十个故事一组", "desc": "共五个下载包，每个包含十个故事。", "size": "MP4 · 每个 1.2–1.7 GB" },
+      { "title": "单个故事", "desc": "一个故事的视频片段。", "size": "MP4 · 每个约 150 MB" },
+      { "title": "PSD 文件", "desc": "分层文件，用于对视频片段做较大修改。需要图像编辑软件和相应的技能。", "size": "PSD · 按故事" }
     ],
-    "psdTitle": "PSD 文件",
-    "psdBody": "用于对素材中的视觉元素进行较大幅度的修改。文件较大，需要图像编辑软件和相应的技能。",
-    "psdCta": "单个故事的 PSD 文件",
-    "psdHelp": "制作视频或音频需要帮助？<a href=\"https://unfoldingword.org/contact/\" style=\"color:var(--inspire-text);\">联系我们</a>。"
+    "help": "制作视频或音频需要帮助？<a href=\"https://unfoldingword.org/contact/\">联系我们</a>。"
   }
 }

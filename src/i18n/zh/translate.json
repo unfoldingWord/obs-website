@@ -1,60 +1,90 @@
 {
   "meta": {
     "title": "翻译 — Open Bible Stories",
-    "description": "按照 7 个步骤将 Open Bible Stories 翻译成您的语言：预备、理解、翻译、内部审核、外部审核、发布和分发，并可使用免费的工具和资源。"
+    "description": "使用 translationCore 或 translationCore Mobile 将 Open Bible Stories 翻译成您的语言：为每个故事起草文字或录音，与您的群体一起审核，然后分享出去。"
   },
   "hero": {
-    "eyebrow": "帮助福音进入另一种语言",
-    "title": "如何翻译 Open Bible Stories",
-    "sub": "帮助更多人用自己的语言读到福音。按照下面的步骤，基于 unfoldingWord&reg; Open Bible Stories 开始一个新的翻译项目。",
+    "eyebrow": "翻译",
+    "title": "让 Open Bible Stories 进入您的语言",
+    "sub": "五十个故事，从创世到启示录。来自本语言群体的团队起草这些故事，一起审核，再分享给他们的教会。请选择您团队的工作方式，我们会告诉您从哪里开始。",
     "tabHowto": "如何翻译",
     "tabResources": "资源"
   },
-  "steps": [
-    {
-      "title": "预备",
-      "body": "<p>要预备开始翻译，请先安装 <a href=\"https://scribe.bible/\">Scribe SE</a>。关于 Scribe SE 的使用方法，可参阅 <a href=\"https://docs.scribe.bible/\">Scribe SE 文档</a>。</p><p>在 <a href=\"https://www.well.bible/\">Bible Well 应用</a>中获取翻译资源。</p>"
+  "choose": {
+    "title": "您的团队将如何翻译？",
+    "desktop": {
+      "kicker": "我们写成文字",
+      "name": "translationCore",
+      "line": "一款电脑桌面软件，用于以文字起草、审核并发布这些故事。"
     },
-    {
-      "title": "理解",
-      "body": "<p>学习翻译所需的<a href=\"https://unfoldingword.notion.site/Discover-the-Principles-of-Translation-using-OBS-bdb7947e460a4835a6b9c128b385407c\">基本原则</a>。</p><p>在 Scribe SE 中研读“创世”这个故事，熟悉它在源语言中的内容。</p>"
-    },
-    {
-      "title": "翻译",
-      "body": "<p>在 Scribe SE 中：</p><ul><li>打开您要翻译的那个圣经故事</li><li>与您的团队一起按照<a href=\"https://unfoldingword.notion.site/How-to-Draft-Internally-Check-OBS-7d87e72748f84d74b4fb834522b023f6\">如何翻译</a>页面上的步骤完成初稿</li></ul>"
-    },
-    {
-      "title": "内部审核",
-      "body": "<p>按照<a href=\"https://unfoldingword.notion.site/How-to-Draft-Internally-Check-OBS-7d87e72748f84d74b4fb834522b023f6\">审核</a>步骤，进行同伴审核与团队审核。</p>"
-    },
-    {
-      "title": "外部审核",
-      "body": "<ul><li>按照<a href=\"https://unfoldingword.notion.site/How-to-Externally-Check-OBS-b2d3de40fea54f158ae6cda5c3571790\">此页面</a>上的步骤进行外部审核</li><li>要进一步了解审核，请点击<a href=\"https://checking.my.canva.site\">这里</a></li></ul>"
-    },
-    {
-      "title": "发布",
-      "body": "<p>当译文的各个审核阶段都完成后，在 Scribe SE 中对故事做最后的修订，并发布到 <a href=\"https://door43.org\">Door43</a>。</p><p>按照<a href=\"https://unfoldingword.notion.site/A-Checklist-to-Publish-54e0454cbc324fb5b3eaa389029308ea\">这份清单</a>确认这些故事已经可以发布。</p>"
-    },
-    {
-      "title": "分发",
-      "body": "<p>您可以用<a href=\"https://unfoldingword.notion.site/How-to-Distribute-Open-Bible-Stories-OBS-a3a74cc363e445bdb46190429c07cdb5\">多种形式</a>分享您的 Open Bible Stories 译本，用于布道和门徒训练——或者到<a href=\"/create/\">“创作”页面</a>获取底层源文件。</p>"
+    "mobile": {
+      "kicker": "我们口头讲述",
+      "name": "translationCore Mobile",
+      "line": "一款手机应用，用于逐个画面地朗读并录下这些故事，适合以口头交流为主的群体。"
     }
-  ],
-  "celebrate": {
-    "title": "庆贺",
-    "body": "<p>请花时间为自己的语言有了 Open Bible Stories 而欢喜。把这好消息分享给每一个人，并为神所成就的一切赞美祂。</p>"
   },
-  "questions": "有问题？请发邮件至 <a href=\"mailto:info@unfoldingword.org\" style=\"color:var(--inspire-text);\">info@unfoldingword.org</a>",
+  "desktop": {
+    "title": "逐个画面地起草并审核每个故事",
+    "body": "英文故事和翻译辅助资料都已随应用提供，并且可以离线使用。新建一个 Open Bible Stories 项目，对照着图片逐一完成每个故事。",
+    "steps": [
+      { "title": "理解。", "body": "阅读每个画面及其图片，以及翻译注释、翻译词汇和翻译问题。" },
+      { "title": "起草。", "body": "团队一起写出标题、每个画面以及经文出处行。" },
+      { "title": "审核。", "body": "借助翻译词汇和翻译注释逐个画面地检查。" },
+      { "title": "大声朗读。", "body": "配上图片预览故事，并与您的群体一起朗读。" },
+      { "title": "分享。", "body": "导出 PDF 或 Markdown，并发布到 Door43。" }
+    ],
+    "cta": "下载 translationCore",
+    "ctaGuide": "阅读 OBS 指南",
+    "shotAlt": "translationCore 正在起草故事 1“创世”，画面图片就在草稿旁边",
+    "caption": "翻译模式下的故事 1：左边是英文故事和图片，右边是您的草稿。"
+  },
+  "mobile": {
+    "title": "用您自己的声音录下每个故事",
+    "body": "适合以听和说来工作的团队。Open Bible Stories 已作为模板内置：每个故事成为一章，每个画面成为一个要录音的片段。无需注册账户，并且可以离线使用。",
+    "steps": [
+      { "title": "从模板开始。", "body": "点击“模板”，选择 Open Bible Stories，并为您的书命名。" },
+      { "title": "录一个画面。", "body": "说出来，然后回放听一听。" },
+      { "title": "修改。", "body": "剪掉波形的一部分，或者重新录制。" },
+      { "title": "标记为完成。", "body": "继续下一个画面和下一个故事。" },
+      { "title": "分享。", "body": "把一个故事作为 MP3 发送，或把整本书打包成 ZIP 发送。" }
+    ],
+    "cta": "获取 translationCore Mobile",
+    "shotAlts": [
+      "translationCore Mobile 中的书架",
+      "translationCore Mobile 中已录制的片段列表",
+      "在 translationCore Mobile 中录制一个片段"
+    ]
+  },
+  "servant": {
+    "eyebrow": "卡在一个词上？",
+    "title": "和 BT Servant 一起想一想",
+    "body": "用您的语言，通过语音或文字询问某个词语或某个画面。BT Servant 会根据可信的翻译资源回答，然后您再回到您的草稿或录音。可在 WhatsApp、Telegram、Signal 和网页上免费使用。",
+    "cta": "试用 BT Servant",
+    "question": "如果我的语言里没有“恩典”这个词，我该怎么翻译？",
+    "answer": "翻译词汇和翻译学院提供了几种选择。选择 1：用一个描述性的短语……"
+  },
+  "more": {
+    "helpsTitle": "适用于您语言的翻译辅助资料",
+    "helpsBody": "翻译注释、翻译问题、研经注释等。搜索您的语言，看看哪些已经可以使用。",
+    "helpsLink": "查找资源",
+    "checkTitle": "与您的教会一起审核",
+    "checkBody": "如何先以团队方式审核一个故事，再与将要使用它的群体和教会领袖一起审核。",
+    "checkLink": "阅读审核指南",
+    "shareTitle": "分享您的故事",
+    "shareBody": "在布道和门徒训练中使用您译本的一些方法，可以采用印刷、音频和视频等形式。",
+    "shareLink": "查看分享方式",
+    "discoverTitle": "已经有译本了？",
+    "discoverBody": "开始之前，先看看您的语言是否已经有 Open Bible Stories。",
+    "discoverLink": "查看“发现”页面"
+  },
+  "celebrate": {
+    "title": "然后庆贺",
+    "body": "当最后一个故事审核完毕，就把它分享给每一个人，并为神所成就的一切赞美祂。途中有问题？请发邮件至 <a href=\"mailto:info@unfoldingword.org\">info@unfoldingword.org</a>。"
+  },
   "resources": {
     "eyebrow": "装备他人理解并教导福音",
     "title": "资源",
     "body": "翻译注释、翻译问题、研经注释、研经问题，以及扩展版（神学造就版）——只需搜索一次您的语言，即可看到所有可用的资源。想找故事本身？请前往<a href=\"/discover/\" style=\"color:var(--inspire-text); font-weight:700;\">“发现”页面</a>。",
     "searchPlaceholder": "按语言名称搜索，例如：中文"
-  },
-  "finalCta": {
-    "title": "需要翻译工具？",
-    "body": "Scribe SE 以及其他可用于开始翻译的编辑器都列在“创作”页面上。",
-    "ctaTools": "查看翻译工具",
-    "ctaDiscover": "查看已有的译本"
   }
 }
