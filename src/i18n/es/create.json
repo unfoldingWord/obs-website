@@ -14,7 +14,13 @@
       "Presentaciones",
       "Recursos para niños",
       "Redes sociales"
-    ]
+    ],
+    "story": {
+      "label": "Escenas de recortes de papel de la historia 30 de Open Bible Stories: Jesús y sus discípulos cruzan el lago en una barca, una multitud espera en la orilla y Jesús desembarca para estar con la gente.",
+      "pause": "Pausar la animación",
+      "play": "Reproducir la animación",
+      "replay": "Ver la historia otra vez"
+    }
   },
   "tools": {
     "title": "Comienza una traducción",

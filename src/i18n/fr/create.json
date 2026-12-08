@@ -14,7 +14,13 @@
       "Présentations",
       "Ressources pour enfants",
       "Réseaux sociaux"
-    ]
+    ],
+    "story": {
+      "label": "Scènes en papier découpé de l'histoire 30 d'Open Bible Stories : Jésus et ses disciples traversent le lac en barque, une foule attend sur le rivage, et Jésus débarque pour être avec les gens.",
+      "pause": "Mettre l'animation en pause",
+      "play": "Lancer l'animation",
+      "replay": "Revoir l'histoire"
+    }
   },
   "tools": {
     "title": "Commencer une traduction",

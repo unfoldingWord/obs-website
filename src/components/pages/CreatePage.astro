@@ -2,14 +2,13 @@
 import Base from '../../layouts/Base.astro';
 import { localePath, localizeLinks } from '../../i18n/config';
 import { content } from '../../i18n/content';
+import CreateStory from '../CreateStory.astro';
 
 interface Props {
   locale: string;
 }
 const { locale } = Astro.props;
 const t = content(locale, 'create');
-const home = content(locale, 'home');
-const imageAlts: string[] = home.hero.imageAlts ?? [];
 
 const FD = 'https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/';
 const MP4_SETS = ['01-10', '11-20', '21-30', '31-40', '41-50'];
@@ -48,6 +47,7 @@ const files = (t.files.items as { title: string; desc: string; size: string }[])
 ---
 
 <Base locale={locale} slug="create" title={t.meta.title} description={t.meta.description}>
+<link slot="head" rel="stylesheet" href="/assets/css/create-story.css" />
 
 <section class="page-header">
   <div class="wrap create-hero">
@@ -60,9 +60,7 @@ const files = (t.files.items as { title: string; desc: string; size: string }[])
       </ul>
     </div>
     <div class="create-hero-art">
-      <img src="/assets/img/story-boat.jpg" alt={imageAlts[0] ?? ''} width="1000" height="573" />
-      <img src="/assets/img/story-garden.jpg" alt={imageAlts[1] ?? ''} width="1000" height="565" loading="lazy" />
-      <img src="/assets/img/story-crowd.jpg" alt={imageAlts[2] ?? ''} width="1000" height="567" loading="lazy" />
+      <CreateStory t={t.hero.story} />
     </div>
   </div>
 </section>
@@ -132,6 +130,7 @@ const files = (t.files.items as { title: string; desc: string; size: string }[])
 
 <Fragment slot="scripts">
   <script is:inline src="/assets/js/create-files.js"></script>
+  <script is:inline src="/assets/js/create-story.js"></script>
 </Fragment>
 
 </Base>

@@ -14,7 +14,13 @@
       "Presentaties",
       "Kindermateriaal",
       "Sociale media"
-    ]
+    ],
+    "story": {
+      "label": "Scènes van uitgeknipt papier uit verhaal 30 van Open Bible Stories: Jezus en zijn leerlingen steken met een boot het meer over, een menigte wacht op de oever en Jezus stapt uit om bij de mensen te zijn.",
+      "pause": "Animatie pauzeren",
+      "play": "Animatie afspelen",
+      "replay": "Verhaal opnieuw afspelen"
+    }
   },
   "tools": {
     "title": "Begin een vertaling",

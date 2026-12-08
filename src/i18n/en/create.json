@@ -14,7 +14,13 @@
       "Presentations",
       "Children's resources",
       "Social media"
-    ]
+    ],
+    "story": {
+      "label": "Paper cut-out scenes from Open Bible Stories 30: Jesus and his disciples cross the lake by boat, a crowd is waiting on the shore, and Jesus steps out to be with the people.",
+      "pause": "Pause the animation",
+      "play": "Play the animation",
+      "replay": "Play the story again"
+    }
   },
   "tools": {
     "title": "Start a translation",

@@ -106,3 +106,17 @@
 - Both get-the-app buttons say 'Download ...'. That drops the small difference between 'Download' and 'Get' in the English. It is acceptable, but a native reader could pick another word.
 - The translation resource names (Translation Notes, Translation Words, Translation Questions, Translation Academy, Study Notes) stay in English, as the old nl resources.body does. Check that this is the intended policy for nl.
 - In desktop.body, 'hij werkt offline' uses 'hij' for 'de app'. This is correct colloquial Dutch, but some readers may prefer 'de app werkt offline'.
+
+# Create hero animation labels (create.json hero.story)
+
+The Create hero is now an animation of OBS story 30, frames 1–3, made of paper cut-outs. Its four strings are a screen-reader description (`label`) and the three states of the pause/play button (`pause`, `play`, `replay`). Agents translated them, and an independent review pass checked them. No native speaker has read them yet. Points for a native reader:
+
+- **es / pt / fr / id:** the reviewer changed the last clause from "goes down" to "gets off the boat" (desembarca, débarque, turun dari perahu). pt uses "o povo" for "the people"; "as pessoas" is the more neutral choice.
+- **ru:** is "в технике бумажной аппликации" the natural way to say "cut-paper"?
+- **sw:** "Sitisha" (pause) and "uhuishaji" (animation) are from common app wording. Check that ordinary readers understand them.
+- **vi:** the last clause says Jesus "lên bờ" (goes ashore).
+- **hi:** शिष्य (used across the hi files) or चेले?
+- **bn:** the reviewer switched the story number to Bengali digits (৩০) to match running text. It mixes tenses: পার হন (cross) next to অপেক্ষা করছে (are waiting).
+- **ar:** the label repeats من four times; "مشاهد بالورق المقصوص…" would read more smoothly. The buttons are imperatives (شغّل), like the menu button, but the download buttons use verbal nouns.
+- **ur:** the number is 30, not ۳۰, because the ur files mix both. Check یسوع vs عیسیٰ.
+- **fa:** the reviewer switched the number to ۳۰. "صحنه‌هایی ساخته‌شده با کاغذ بریده" may be clearer than "صحنه‌هایی با کاغذ بریده".

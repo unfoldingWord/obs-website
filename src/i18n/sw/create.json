@@ -14,7 +14,13 @@
       "Mawasilisho",
       "Rasilimali za watoto",
       "Mitandao ya kijamii"
-    ]
+    ],
+    "story": {
+      "label": "Matukio ya picha za karatasi zilizokatwa kutoka Hadithi ya 30 ya Open Bible Stories: Yesu na wanafunzi wake wanavuka ziwa kwa mashua, umati wa watu unawasubiri ufuoni, na Yesu anashuka kutoka mashuani ili kuwa pamoja na watu.",
+      "pause": "Sitisha uhuishaji",
+      "play": "Cheza uhuishaji",
+      "replay": "Cheza hadithi tena"
+    }
   },
   "tools": {
     "title": "Anzisha tafsiri",

@@ -14,7 +14,13 @@
       "Presentasi",
       "Bahan anak-anak",
       "Media sosial"
-    ]
+    ],
+    "story": {
+      "label": "Adegan potongan kertas dari cerita 30 Open Bible Stories: Yesus dan murid-murid-Nya menyeberangi danau dengan perahu, orang banyak menunggu di tepi danau, dan Yesus turun dari perahu untuk berada bersama orang banyak itu.",
+      "pause": "Jeda animasi",
+      "play": "Putar animasi",
+      "replay": "Putar ceritanya lagi"
+    }
   },
   "tools": {
     "title": "Mulai menerjemahkan",

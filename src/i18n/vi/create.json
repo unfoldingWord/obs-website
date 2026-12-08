@@ -14,7 +14,13 @@
       "Bài trình chiếu",
       "Tài liệu thiếu nhi",
       "Mạng xã hội"
-    ]
+    ],
+    "story": {
+      "label": "Các cảnh cắt giấy từ Câu chuyện 30 của Open Bible Stories: Chúa Giê-xu và các môn đồ đi thuyền băng qua hồ, đoàn dân đông đang chờ trên bờ, và Chúa Giê-xu lên bờ để ở cùng họ.",
+      "pause": "Tạm dừng hoạt ảnh",
+      "play": "Phát hoạt ảnh",
+      "replay": "Phát lại câu chuyện"
+    }
   },
   "tools": {
     "title": "Bắt đầu một bản dịch",
