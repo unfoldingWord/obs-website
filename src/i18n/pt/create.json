@@ -24,7 +24,7 @@
   },
   "tools": {
     "title": "Comece uma tradução",
-    "sub": "Vai traduzir as histórias para um novo idioma? As duas ferramentas já vêm com as histórias em inglês. <a href=\"/translate/\">Veja como funciona a tradução</a>.",
+    "sub": "Vai traduzir as histórias para um novo idioma? O translationCore já vem com as histórias em inglês. <a href=\"/translate/\">Veja como funciona a tradução</a>.",
     "desktopName": "translationCore",
     "desktopBody": "Faça o rascunho e verifique as histórias como texto. Exporte em Markdown ou PDF, ou compartilhe no Door43.",
     "desktopCta": "Baixe o translationCore",

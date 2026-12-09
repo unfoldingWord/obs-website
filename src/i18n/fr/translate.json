@@ -40,10 +40,10 @@
   },
   "mobile": {
     "title": "Enregistrez chaque histoire avec votre propre voix",
-    "body": "Pour les équipes qui travaillent à l'oral. Open Bible Stories est intégré comme modèle : chaque histoire devient un chapitre, et chaque image un segment à enregistrer. Aucun compte n'est nécessaire, et l'application fonctionne hors ligne.",
+    "body": "Pour les équipes qui travaillent à l'oral. Créez un livre pour les histoires, avec un chapitre pour chaque histoire et un segment pour chaque image. Aucun compte n'est nécessaire, et l'application fonctionne hors ligne. Un modèle Open Bible Stories prêt à l'emploi est en cours de test pour une prochaine mise à jour.",
     "steps": [
-      { "title": "Partir du modèle.", "body": "Touchez Modèles, choisissez Open Bible Stories et donnez un nom à votre livre." },
-      { "title": "Enregistrer une image.", "body": "Dites-la, puis réécoutez-la." },
+      { "title": "Créer un livre.", "body": "Nommez-le Open Bible Stories. Ajoutez un chapitre pour chaque histoire, et un segment pour chaque image." },
+      { "title": "Enregistrer une image.", "body": "Lisez le texte de l'image en anglais, dites-le dans votre langue, puis réécoutez-le." },
       { "title": "Corriger.", "body": "Coupez une partie de la forme d'onde, ou réenregistrez-la." },
       { "title": "Marquer comme terminé.", "body": "Passez à l'image suivante et à l'histoire suivante." },
       { "title": "Partager.", "body": "Envoyez une histoire en MP3, ou le livre entier en fichier ZIP." }

@@ -40,10 +40,10 @@
   },
   "mobile": {
     "title": "Graba cada historia con tu propia voz",
-    "body": "Para equipos que trabajan de oído. Open Bible Stories viene incluido como plantilla: cada historia es un capítulo y cada cuadro es un segmento para grabar. No necesitas crear una cuenta, y funciona sin conexión.",
+    "body": "Para equipos que trabajan de oído. Crea un libro para las historias, con un capítulo para cada historia y un segmento para cada cuadro. No necesitas crear una cuenta, y funciona sin conexión. Para una próxima actualización, se está probando una plantilla de Open Bible Stories lista para usar.",
     "steps": [
-      { "title": "Empieza con la plantilla.", "body": "Toca Plantillas, elige Open Bible Stories y ponle nombre a tu libro." },
-      { "title": "Graba un cuadro.", "body": "Dilo en voz alta y luego escúchalo." },
+      { "title": "Crea un libro.", "body": "Llámalo Open Bible Stories. Agrega un capítulo para cada historia y un segmento para cada cuadro." },
+      { "title": "Graba un cuadro.", "body": "Lee el cuadro en inglés, dilo en tu idioma y luego escúchalo." },
       { "title": "Corrígelo.", "body": "Corta una parte de la forma de onda o vuelve a grabarlo." },
       { "title": "Márcalo como terminado.", "body": "Pasa al siguiente cuadro y a la siguiente historia." },
       { "title": "Comparte.", "body": "Envía una historia como MP3, o el libro completo como ZIP." }

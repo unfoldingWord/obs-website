@@ -16,6 +16,7 @@
   }
   function start(){
     story.classList.remove('play', 'paused'); void story.offsetWidth; story.classList.add('play'); setState('playing');
+    btn.hidden = false;                                                  // the button appears only once there is motion to control
   }
   last.addEventListener('animationend', onEnd);
   btn.addEventListener('click', () => {
@@ -24,7 +25,6 @@
     story.classList.toggle('paused', s === 'playing');
     setState(s === 'playing' ? 'paused' : 'playing');
   });
-  btn.hidden = false; setState('playing');
   const io = new IntersectionObserver(es => { if (es[0].isIntersecting) { io.disconnect(); ready.then(start); } }, {threshold: .4});
   io.observe(story);
 })();

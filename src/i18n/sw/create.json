@@ -24,7 +24,7 @@
   },
   "tools": {
     "title": "Anzisha tafsiri",
-    "sub": "Unatafsiri hadithi katika lugha mpya? Zana zote mbili zina hadithi za Kiingereza ndani yake. <a href=\"/translate/\">Tazama jinsi tafsiri inavyofanyika</a>.",
+    "sub": "Unatafsiri hadithi katika lugha mpya? translationCore ina hadithi za Kiingereza ndani yake. <a href=\"/translate/\">Tazama jinsi tafsiri inavyofanyika</a>.",
     "desktopName": "translationCore",
     "desktopBody": "Andika na ukague hadithi kama maandishi. Hamisha Markdown au PDF, au shiriki kwenye Door43.",
     "desktopCta": "Pakua translationCore",

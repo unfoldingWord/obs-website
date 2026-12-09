@@ -24,7 +24,7 @@
   },
   "tools": {
     "title": "Start a translation",
-    "sub": "Translating the stories into a new language? Both tools come with the English stories built in. <a href=\"/translate/\">See how translation works</a>.",
+    "sub": "Translating the stories into a new language? translationCore comes with the English stories built in. <a href=\"/translate/\">See how translation works</a>.",
     "desktopName": "translationCore",
     "desktopBody": "Draft and check the stories as text. Export Markdown or PDF, or share to Door43.",
     "desktopCta": "Download translationCore",

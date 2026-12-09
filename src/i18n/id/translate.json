@@ -40,10 +40,10 @@
   },
   "mobile": {
     "title": "Rekam setiap cerita dengan suara Anda sendiri",
-    "body": "Untuk tim yang bekerja secara lisan. Open Bible Stories sudah tersedia sebagai templat: setiap cerita menjadi satu pasal, dan setiap bagian menjadi satu segmen untuk direkam. Tidak perlu akun, dan aplikasi ini bisa dipakai tanpa internet.",
+    "body": "Untuk tim yang bekerja secara lisan. Buatlah satu buku untuk cerita-cerita ini, dengan satu pasal untuk setiap cerita dan satu segmen untuk setiap bagian. Tidak perlu akun, dan aplikasi ini bisa dipakai tanpa internet. Templat Open Bible Stories yang siap pakai sedang diuji untuk pembaruan mendatang.",
     "steps": [
-      { "title": "Mulai dari templat.", "body": "Ketuk Templat, pilih Open Bible Stories, lalu beri nama buku Anda." },
-      { "title": "Rekam satu bagian.", "body": "Ucapkan, lalu dengarkan kembali." },
+      { "title": "Buat satu buku.", "body": "Beri nama buku itu Open Bible Stories. Tambahkan satu pasal untuk setiap cerita, dan satu segmen untuk setiap bagian." },
+      { "title": "Rekam satu bagian.", "body": "Baca bagian itu dalam bahasa Inggris, ucapkan dalam bahasa Anda, lalu dengarkan kembali." },
       { "title": "Perbaiki.", "body": "Potong sebagian gelombang suaranya, atau rekam ulang." },
       { "title": "Tandai selesai.", "body": "Lanjutkan ke bagian berikutnya dan cerita berikutnya." },
       { "title": "Bagikan.", "body": "Kirim satu cerita sebagai MP3, atau seluruh buku sebagai berkas zip." }

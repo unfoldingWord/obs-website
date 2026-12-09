@@ -40,10 +40,10 @@
   },
   "mobile": {
     "title": "Rekodi kila hadithi kwa sauti yako mwenyewe",
-    "body": "Kwa timu zinazofanya kazi kwa kusikiliza. Open Bible Stories imo ndani kama kiolezo: kila hadithi inakuwa sura, na kila fremu inakuwa sehemu ya kurekodi. Hakuna akaunti, nayo hufanya kazi bila mtandao.",
+    "body": "Kwa timu zinazofanya kazi kwa kusikiliza. Tengeneza kitabu cha hadithi, chenye sura kwa kila hadithi na sehemu kwa kila fremu. Hakuna akaunti, nayo hufanya kazi bila mtandao. Kiolezo cha Open Bible Stories kilicho tayari kinajaribiwa kwa ajili ya sasisho lijalo.",
     "steps": [
-      { "title": "Anza na kiolezo.", "body": "Gusa Templates, chagua Open Bible Stories, na uipe kitabu chako jina." },
-      { "title": "Rekodi fremu.", "body": "Isimulie, kisha uisikilize tena." },
+      { "title": "Tengeneza kitabu.", "body": "Kiite Open Bible Stories. Ongeza sura kwa kila hadithi, na sehemu kwa kila fremu." },
+      { "title": "Rekodi fremu.", "body": "Soma fremu kwa Kiingereza, isimulie kwa lugha yako, kisha uisikilize tena." },
       { "title": "Irekebishe.", "body": "Kata sehemu ya wimbi la sauti, au uirekodi upya." },
       { "title": "Iwekee alama kuwa imekamilika.", "body": "Endelea na fremu inayofuata na hadithi inayofuata." },
       { "title": "Shiriki.", "body": "Tuma hadithi kama MP3, au kitabu kizima kama faili ya zip." }

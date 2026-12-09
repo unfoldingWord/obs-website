@@ -40,10 +40,10 @@
   },
   "mobile": {
     "title": "Record each story in your own voice",
-    "body": "For teams who work by ear. Open Bible Stories is built in as a template: each story becomes a chapter, and each frame a segment to record. No accounts, and it works offline.",
+    "body": "For teams who work by ear. Make a book for the stories, with a chapter for each story and a segment for each frame. No accounts, and it works offline. A ready-made Open Bible Stories template is being tested for a coming update.",
     "steps": [
-      { "title": "Start from the template.", "body": "Tap Templates, choose Open Bible Stories, and name your book." },
-      { "title": "Record a frame.", "body": "Speak it, then listen back." },
+      { "title": "Make a book.", "body": "Name it Open Bible Stories. Add a chapter for each story, and a segment for each frame." },
+      { "title": "Record a frame.", "body": "Read the frame in English, speak it in your language, then listen back." },
       { "title": "Fix it.", "body": "Cut part of the waveform, or record it again." },
       { "title": "Mark it done.", "body": "Move on to the next frame and the next story." },
       { "title": "Share.", "body": "Send a story as an MP3, or the whole book as a zip." }

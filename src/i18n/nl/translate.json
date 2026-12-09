@@ -40,10 +40,10 @@
   },
   "mobile": {
     "title": "Neem elk verhaal op met je eigen stem",
-    "body": "Voor teams die op het gehoor werken. Open Bible Stories zit er als sjabloon in: elk verhaal wordt een hoofdstuk en elk fragment een stukje om op te nemen. Geen accounts nodig, en de app werkt offline.",
+    "body": "Voor teams die op het gehoor werken. Maak een boek voor de verhalen, met een hoofdstuk voor elk verhaal en een stukje voor elk fragment. Geen accounts nodig, en de app werkt offline. Een kant-en-klaar Open Bible Stories-sjabloon wordt getest voor een komende update.",
     "steps": [
-      { "title": "Begin met het sjabloon.", "body": "Tik op Sjablonen, kies Open Bible Stories en geef je boek een naam." },
-      { "title": "Neem een fragment op.", "body": "Spreek het in en luister het terug." },
+      { "title": "Maak een boek.", "body": "Noem het Open Bible Stories. Voeg een hoofdstuk toe voor elk verhaal, en een stukje voor elk fragment." },
+      { "title": "Neem een fragment op.", "body": "Lees het fragment in het Engels, spreek het in je eigen taal in en luister het terug." },
       { "title": "Verbeter het.", "body": "Knip een deel van de golfvorm weg of neem het opnieuw op." },
       { "title": "Markeer het als klaar.", "body": "Ga door naar het volgende fragment en het volgende verhaal." },
       { "title": "Delen.", "body": "Stuur een verhaal als MP3, of het hele boek als ZIP." }

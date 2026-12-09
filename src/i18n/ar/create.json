@@ -24,7 +24,7 @@
   },
   "tools": {
     "title": "ابدأ ترجمة",
-    "sub": "هل تترجم القصص إلى لغة جديدة؟ كلتا الأداتين تضم القصص الإنجليزية جاهزة. <a href=\"/translate/\">اطّلع على طريقة الترجمة</a>.",
+    "sub": "هل تترجم القصص إلى لغة جديدة؟ يضم translationCore القصص الإنجليزية جاهزة. <a href=\"/translate/\">اطّلع على طريقة الترجمة</a>.",
     "desktopName": "translationCore",
     "desktopBody": "اكتب القصص وراجعها نصًا. صدّرها بصيغة Markdown أو PDF، أو شاركها على Door43.",
     "desktopCta": "نزّل translationCore",

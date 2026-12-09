@@ -40,10 +40,10 @@
   },
   "mobile": {
     "title": "Thu âm từng câu chuyện bằng chính giọng nói của bạn",
-    "body": "Dành cho các đội làm việc bằng cách nghe và nói. Open Bible Stories có sẵn dưới dạng một mẫu: mỗi câu chuyện là một chương, và mỗi khung là một đoạn để thu âm. Không cần tài khoản, và hoạt động không cần mạng.",
+    "body": "Dành cho các đội làm việc bằng cách nghe và nói. Hãy tạo một cuốn sách cho các câu chuyện, với một chương cho mỗi câu chuyện và một đoạn cho mỗi khung. Không cần tài khoản, và hoạt động không cần mạng. Một mẫu Open Bible Stories làm sẵn đang được thử nghiệm cho một bản cập nhật sắp tới.",
     "steps": [
-      { "title": "Bắt đầu từ mẫu.", "body": "Chạm vào Templates, chọn Open Bible Stories và đặt tên cho sách của bạn." },
-      { "title": "Thu âm một khung.", "body": "Nói ra, rồi nghe lại." },
+      { "title": "Tạo một cuốn sách.", "body": "Đặt tên sách là Open Bible Stories. Thêm một chương cho mỗi câu chuyện, và một đoạn cho mỗi khung." },
+      { "title": "Thu âm một khung.", "body": "Đọc khung bằng tiếng Anh, nói ra bằng ngôn ngữ của bạn, rồi nghe lại." },
       { "title": "Sửa lại.", "body": "Cắt một phần của dạng sóng, hoặc thu âm lại." },
       { "title": "Đánh dấu hoàn thành.", "body": "Chuyển sang khung tiếp theo và câu chuyện tiếp theo." },
       { "title": "Chia sẻ.", "body": "Gửi một câu chuyện dưới dạng MP3, hoặc cả cuốn sách dưới dạng tệp zip." }

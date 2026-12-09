@@ -40,10 +40,10 @@
   },
   "mobile": {
     "title": "Grave cada história com a sua própria voz",
-    "body": "Para equipes que trabalham de ouvido. Open Bible Stories já vem como modelo: cada história vira um capítulo, e cada quadro, um segmento para gravar. Não precisa de conta e funciona sem internet.",
+    "body": "Para equipes que trabalham de ouvido. Crie um livro para as histórias, com um capítulo para cada história e um segmento para cada quadro. Não precisa de conta e funciona sem internet. Um modelo pronto de Open Bible Stories está sendo testado para uma próxima atualização.",
     "steps": [
-      { "title": "Comece pelo modelo.", "body": "Toque em Modelos, escolha Open Bible Stories e dê um nome ao seu livro." },
-      { "title": "Grave um quadro.", "body": "Fale e depois ouça a gravação." },
+      { "title": "Crie um livro.", "body": "Dê a ele o nome Open Bible Stories. Adicione um capítulo para cada história e um segmento para cada quadro." },
+      { "title": "Grave um quadro.", "body": "Leia o quadro em inglês, fale no seu idioma e depois ouça a gravação." },
       { "title": "Corrija.", "body": "Corte parte da onda sonora ou grave de novo." },
       { "title": "Marque como concluído.", "body": "Passe para o próximo quadro e a próxima história." },
       { "title": "Compartilhe.", "body": "Envie uma história em MP3 ou o livro inteiro em ZIP." }

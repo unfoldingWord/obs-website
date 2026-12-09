@@ -24,7 +24,7 @@
   },
   "tools": {
     "title": "Begin een vertaling",
-    "sub": "Vertaal je de verhalen in een nieuwe taal? In beide programma's zijn de Engelse verhalen al ingebouwd. <a href=\"/translate/\">Bekijk hoe vertalen werkt</a>.",
+    "sub": "Vertaal je de verhalen in een nieuwe taal? In translationCore zijn de Engelse verhalen al ingebouwd. <a href=\"/translate/\">Bekijk hoe vertalen werkt</a>.",
     "desktopName": "translationCore",
     "desktopBody": "Schrijf en toets de verhalen als tekst. Exporteer als Markdown of PDF, of deel op Door43.",
     "desktopCta": "Download translationCore",

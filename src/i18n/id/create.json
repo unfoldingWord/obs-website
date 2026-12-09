@@ -24,7 +24,7 @@
   },
   "tools": {
     "title": "Mulai menerjemahkan",
-    "sub": "Ingin menerjemahkan cerita-cerita ini ke bahasa baru? Kedua alat ini sudah berisi cerita-cerita bahasa Inggris. <a href=\"/translate/\">Lihat cara kerja penerjemahan</a>.",
+    "sub": "Ingin menerjemahkan cerita-cerita ini ke bahasa baru? translationCore sudah berisi cerita-cerita bahasa Inggris. <a href=\"/translate/\">Lihat cara kerja penerjemahan</a>.",
     "desktopName": "translationCore",
     "desktopBody": "Tulis draf dan periksa cerita-cerita dalam bentuk teks. Ekspor sebagai Markdown atau PDF, atau bagikan ke Door43.",
     "desktopCta": "Unduh translationCore",

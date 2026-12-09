@@ -24,7 +24,7 @@
   },
   "tools": {
     "title": "开始翻译",
-    "sub": "要把这些故事翻译成一种新的语言吗？两款工具都内置了英文故事。<a href=\"/translate/\">了解翻译如何进行</a>。",
+    "sub": "要把这些故事翻译成一种新的语言吗？translationCore 内置了英文故事。<a href=\"/translate/\">了解翻译如何进行</a>。",
     "desktopName": "translationCore",
     "desktopBody": "用文字起草并审核这些故事。可导出 Markdown 或 PDF，或分享到 Door43。",
     "desktopCta": "下载 translationCore",

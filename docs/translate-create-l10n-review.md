@@ -120,3 +120,11 @@ The Create hero is now an animation of OBS story 30, frames 1–3, made of paper
 - **ar:** the label repeats من four times; "مشاهد بالورق المقصوص…" would read more smoothly. The buttons are imperatives (شغّل), like the menu button, but the download buttons use verbal nouns.
 - **ur:** the number is 30, not ۳۰, because the ur files mix both. Check یسوع vs عیسیٰ.
 - **fa:** the reviewer switched the number to ۳۰. "صحنه‌هایی ساخته‌شده با کاغذ بریده" may be clearer than "صحنه‌هایی با کاغذ بریده".
+
+## translationCore Mobile steps without the template (translate.json mobile, create.json tools.sub)
+
+The public translationCore Mobile release (1.0.1) has no Open Bible Stories template; it is only in tester builds (1.2.2 and later). So the mobile copy now tells teams to make the book themselves: a chapter for each story, a segment for each frame. It notes that a ready-made template is being tested for a coming update. Create's "Translating the stories" line now says only translationCore has the English stories built in.
+
+Changed keys, all 16 locales: `mobile.body`, `mobile.steps[0]` (title and body), `mobile.steps[1].body`, `tools.sub` (middle sentence). When the template ships in a public release, revert these to the template wording (see commit f23affa and earlier for the old strings).
+
+For native readers: check that "being tested for a coming update" does not read as a promise with a date, and that book / chapter / segment / frame use the same words as the app's own interface in your language, where the app is translated.

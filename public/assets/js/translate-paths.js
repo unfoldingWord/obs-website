@@ -22,7 +22,23 @@
     });
   }
 
+  // The path panel that holds the URL's #fragment, if any (e.g. #path-mobile,
+  // or an anchor inside a panel), so a shared link opens the right path.
+  function panelForHash() {
+    const id = decodeURIComponent(location.hash.slice(1));
+    const target = id && document.getElementById(id);
+    const panel = target && target.closest("[data-path-panel]");
+    return panel ? panel.dataset.pathPanel : null;
+  }
+
   cards.forEach((c) => c.addEventListener("click", () => choose(c.dataset.path, true)));
   document.documentElement.classList.add("paths-ready");
-  choose(cards[0].dataset.path, false);
+  choose(panelForHash() || cards[0].dataset.path, false);
+  const target = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+  if (target && panelForHash()) target.scrollIntoView({ block: "start" });
+
+  window.addEventListener("hashchange", () => {
+    const id = panelForHash();
+    if (id) choose(id, true);
+  });
 })();

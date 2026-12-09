@@ -24,7 +24,7 @@
   },
   "tools": {
     "title": "Bắt đầu một bản dịch",
-    "sub": "Bạn đang dịch các câu chuyện sang một ngôn ngữ mới? Cả hai công cụ đều có sẵn các câu chuyện tiếng Anh. <a href=\"/translate/\">Xem quy trình dịch thuật</a>.",
+    "sub": "Bạn đang dịch các câu chuyện sang một ngôn ngữ mới? translationCore có sẵn các câu chuyện tiếng Anh. <a href=\"/translate/\">Xem quy trình dịch thuật</a>.",
     "desktopName": "translationCore",
     "desktopBody": "Soạn thảo và kiểm tra các câu chuyện dưới dạng văn bản. Xuất ra Markdown hoặc PDF, hoặc chia sẻ lên Door43.",
     "desktopCta": "Tải translationCore",
