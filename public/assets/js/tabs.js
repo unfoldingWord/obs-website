@@ -19,12 +19,34 @@
     });
   });
 
+  // In-page links to a tab (e.g. the "Find resources" card): switch tabs
+  // without a reload, then bring the tab bar into view.
+  document.querySelectorAll("[data-tab-link]").forEach((link) => {
+    link.addEventListener("click", (e) => {
+      e.preventDefault();
+      const name = link.dataset.tabLink;
+      activate(name);
+      history.replaceState(null, "", name === "howto" ? location.pathname : `#${name}`);
+      const bar = document.querySelector(".page-tabs");
+      // Hiding the long how-to panel moves everything up, so jump after layout.
+      if (bar) requestAnimationFrame(() => bar.scrollIntoView({ block: "start" }));
+      // The clicked link was inside the panel that just closed: move focus to
+      // the tab it opened so keyboard and screen-reader users aren't sent
+      // back to the top of the page.
+      const tab = document.querySelector(`.page-tab[data-tab="${name}"]`);
+      if (tab) tab.focus({ preventScroll: true });
+    });
+  });
+
   // Deep link support: /translate/#resources opens straight to that tab, and
   // so does /translate/#<language-code> (e.g. a link straight to a language's
   // resources) — resources.js reads the same hash afterward to open that
   // language's detail view once its data has loaded.
   const initial = location.hash.replace("#", "");
-  if (initial && initial !== "howto") {
+  // An anchor inside the how-to panel itself (e.g. #path-mobile) stays there.
+  const howto = document.getElementById("tab-panel-howto");
+  const target = initial && document.getElementById(initial);
+  if (initial && initial !== "howto" && !(target && howto && howto.contains(target))) {
     activate("resources");
   }
 })();

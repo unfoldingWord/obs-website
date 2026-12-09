@@ -1,0 +1,120 @@
+---
+// The Foundations BT framework (foundationsbt.com, "The Six Activities of the
+// Framework"): a three-part wheel — understand, translate, check — with two
+// activities for each part. Wheel geometry, colours and icons follow
+// foundationsbt.com. Without JS every activity shows; with JS the chosen part
+// is highlighted (framework-wheel.js).
+import { byCode } from '../i18n/config';
+
+interface Activity { title: string; desc: string }
+interface Phase { name: string; desc: string; activities: Activity[] }
+interface Props { locale: string; label: string; hint: string; phases: Phase[] }
+const { locale, label, hint, phases } = Astro.props;
+const textDir = byCode(locale).dir;
+
+const CX = 250, CY = 252, RO = 192, RI = 95, RM = (RO + RI) / 2;
+const p2c = (r: number, a: number) => {
+  const rad = ((a - 90) * Math.PI) / 180;
+  return { x: CX + r * Math.cos(rad), y: CY + r * Math.sin(rad) };
+};
+const f = (p: { x: number; y: number }) => `${p.x.toFixed(1)},${p.y.toFixed(1)}`;
+function segPath(s: number, e: number) {
+  const hb = 11, ht = 15, hw = 18;
+  const eB = e - hb, laf = eB - s > 180 ? 1 : 0;
+  return `M${f(p2c(RO, s))} A${RO},${RO} 0 ${laf} 1 ${f(p2c(RO, eB))} L${f(p2c(RO + hw, eB))} L${f(p2c(RM, e + ht))} L${f(p2c(RI - hw, eB))} L${f(p2c(RI, eB))} A${RI},${RI} 0 ${laf} 0 ${f(p2c(RI, s))} L${f(p2c(RM, s + ht))} Z`;
+}
+// Shrink long labels so they stay inside their segment.
+function labelSize(text: string) {
+  let w = 0;
+  for (const ch of text) {
+    const c = ch.codePointAt(0) ?? 0;
+    w += c >= 0x2e80 ? 1 : c >= 0x0900 ? 0.75 : 0.6;
+  }
+  return Math.min(24, Math.round((150 / Math.max(w, 1)) * 10) / 10);
+}
+
+const SEGS = [
+  { cls: 't', fill: '#70C9CC', s: -55, e: 65, la: 0, na: 48 },
+  { cls: 'a', fill: '#E59D33', s: 65, e: 185, la: 125, na: 168 },
+  { cls: 'b', fill: '#31ADE3', s: 185, e: 305, la: 245, na: 288 },
+];
+const segs = SEGS.map((s, i) => ({
+  ...s,
+  i,
+  name: phases[i].name,
+  d: segPath(s.s, s.e),
+  lp: p2c(RM, s.la),
+  np: p2c(RM, s.na),
+  size: labelSize(phases[i].name),
+}));
+
+// Feather icons (MIT), as on foundationsbt.com.
+const ICONS = [
+  ['<path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>',
+   '<path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>'],
+  ['<path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8z"/>',
+   '<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/>'],
+  ['<path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/>',
+   '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/>'],
+];
+const STROKE = ['#0F8B80', '#C97D10', '#0E7DB8'];
+
+const chips = (i: number) => phases[i].activities.map((a, j) => ({ ...a, i, icon: ICONS[i][j], cls: SEGS[i].cls }));
+---
+
+<div class="fw" data-fw>
+  <div class="fw-wrap" dir="ltr">
+    <svg class="fw-connectors" aria-hidden="true"></svg>
+    <div class="fw-top-row">
+      {chips(0).map((c) => (
+        <div class={`fw-chip fc-${c.cls}`} data-seg={c.i} dir={textDir}>
+          <span class="ci"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke={STROKE[c.i]} stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={c.icon} /></span>
+          <span><span class="ct">{c.title}</span><span class="cd">{c.desc}</span></span>
+        </div>
+      ))}
+    </div>
+    <div class="fw-mid-row">
+      <div class="fw-side fw-side-left">
+        {chips(2).map((c) => (
+          <div class={`fw-chip fc-${c.cls}`} data-seg={c.i} dir={textDir}>
+            <span class="ci"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke={STROKE[c.i]} stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={c.icon} /></span>
+            <span><span class="ct">{c.title}</span><span class="cd">{c.desc}</span></span>
+          </div>
+        ))}
+      </div>
+      <div class="fw-wheel-wrap">
+        <svg class="fw-wheel" viewBox="0 0 500 500" role="group" aria-label={label}>
+          <circle cx={CX} cy={CY} r={RI - 4} fill="#fff" />
+          {segs.map((s) => (
+            <path class="wheel-seg" data-seg={s.i} d={s.d} fill={s.fill} role="button" tabindex="0" aria-pressed="false" aria-label={s.name} />
+          ))}
+          {segs.map((s) => (
+            <g class="seg-txt" aria-hidden="true">
+              <text x={s.lp.x.toFixed(1)} y={s.lp.y.toFixed(1)} text-anchor="middle" dominant-baseline="middle" font-size={s.size} font-weight="800">{s.name}</text>
+              <text x={s.np.x.toFixed(1)} y={s.np.y.toFixed(1)} text-anchor="middle" dominant-baseline="middle" font-size="50" font-weight="300">{s.i + 1}</text>
+            </g>
+          ))}
+          <g class="fw-cube" aria-hidden="true">
+            <path d="M250,200 L302,229 L250,258 L198,229 Z" fill="#70C9CC" />
+            <path d="M198,229 L250,258 L250,316 L198,287 Z" fill="#31ADE3" />
+            <path d="M302,229 L250,258 L250,316 L302,287 Z" fill="#E59D33" />
+          </g>
+        </svg>
+      </div>
+      <div class="fw-side fw-side-right">
+        {chips(1).map((c) => (
+          <div class={`fw-chip fc-${c.cls}`} data-seg={c.i} dir={textDir}>
+            <span class="ci"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke={STROKE[c.i]} stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={c.icon} /></span>
+            <span><span class="ct">{c.title}</span><span class="cd">{c.desc}</span></span>
+          </div>
+        ))}
+      </div>
+    </div>
+  </div>
+  <p class="fw-hint">{hint}</p>
+  <div class="fw-phases" aria-live="polite">
+    {phases.map((p, i) => (
+      <p class={`fw-phase fp-${SEGS[i].cls}`} data-seg={i}><strong>{p.name}.</strong> {p.desc}</p>
+    ))}
+  </div>
+</div>

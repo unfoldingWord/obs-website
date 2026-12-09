@@ -1,55 +1,57 @@
 {
   "meta": {
     "title": "ဖန်တီးရန် — Open Bible Stories",
-    "description": "သင် အမှုဆောင်ပေးသော လူများအတွက် Open Bible Stories မှ သင့်ကိုယ်ပိုင် စာသား၊ ရုပ်ပုံ၊ အသံ သို့မဟုတ် ဗီဒီယို အရင်းအမြစ်ကို တည်ဆောက်ပါ။ အခမဲ့ဘာသာပြန်ကိရိယာ Scribe SE ဖြင့် စတင်ပါ။"
+    "description": "သင် အမှုဆောင်ပေးသော လူများအတွက် Open Bible Stories မှ သင့်ကိုယ်ပိုင် အရင်းအမြစ် (စာသား၊ ရုပ်ပုံ၊ အသံ သို့မဟုတ် ဗီဒီယို) ကို တည်ဆောက်ပါ၊ သို့မဟုတ် translationCore ဖြင့် ဘာသာပြန်ခြင်းကို စတင်ပါ။"
   },
   "hero": {
-    "eyebrow": "မာလ်တီမီဒီယာ အရင်းအမြစ်များဖြင့် သတင်းကောင်းကို မျှဝေပါ",
-    "title": "ဖန်တီးရန်",
+    "eyebrow": "ဖန်တီးရန်",
+    "title": "ဇာတ်လမ်းများမှ အသစ်တစ်ခုခု ဖန်တီးပါ",
     "sub": "unfoldingWord&reg; Open Bible Stories သို့မဟုတ် Sweet Publishing မူရင်းရုပ်ပုံများကို အခြေခံ၍ သင့်ကိုယ်ပိုင်အရင်းအမြစ်ကို ဖန်တီးပါ — သင်အမှုတော်ဆောင်နေသောသူများ ဤဇာတ်လမ်းများကို ထိတွေ့ခံစားနိုင်စေမည့် မည်သည့်အရာမဆို။",
-    "possibilities": "ဗီဒီယိုများ &middot; အသံဖိုင်များ &middot; သင်တန်းအထောက်အကူများ &middot; တင်ဆက်မှုများ &middot; ကလေးသူငယ် အရင်းအမြစ်များ &middot; လူမှုကွန်ရက် &middot; သင်ကြားရေး အထောက်အကူများ",
-    "cta": "သင့်ဘာသာစကားကို ရှာပါ"
-  },
-  "text": {
-    "title": "စာသား",
-    "sub": "အလွယ်ဆုံးစတင်နည်းမှာ Windows, Mac သို့မဟုတ် Linux အတွက် အခမဲ့ဘာသာပြန်ကိရိယာဖြစ်သော Scribe SE ဖြစ်သည်။",
-    "scribeTitle": "Scribe SE",
-    "scribeBody": "အင်္ဂလိပ်ဘာသာမှ သို့မဟုတ် ရှာဖွေရန် စာမျက်နှာတွင် ဖော်ပြထားသော အခြားဘာသာစကားတစ်ခုမှ ဘာသာပြန်ခြင်းကို စတင်ပါ။",
-    "scribeCta": "Scribe SE ဒေါင်းလုဒ်ဆွဲရန်",
-    "otherTitle": "အခြားရွေးချယ်စရာများ",
-    "otherItems": [
-      "စာသားရိုးရိုး သို့မဟုတ် markdown တည်းဖြတ်ကိရိယာအတွက် <a href=\"https://cdn.door43.org/en/obs/v6/obs.zip\" style=\"color:var(--inspire-text);\">အင်္ဂလိပ် markdown မူရင်းဖိုင်</a>",
-      "အင်္ဂလိပ်ဘာသာမှ <a href=\"https://cdn.door43.org/en/obs/v6/docx/en_obs-v6.docx\" style=\"color:var(--inspire-text);\">Microsoft Word</a> သို့မဟုတ် <a href=\"https://cdn.door43.org/en/obs/v6/odt/en_obs-v6.odt\" style=\"color:var(--inspire-text);\">OpenDocument</a>",
-      "အင်္ဂလိပ်ဘာသာမှ <a href=\"https://bloomlibrary.org/browse/detail/2nbAvDqoQJ\" style=\"color:var(--inspire-text);\">Bloom Editor</a>"
-    ]
-  },
-  "images": {
-    "title": "ရုပ်ပုံများ",
-    "sub": "သင့်ကိုယ်ပိုင် စာရွက်စာတမ်းများ၊ ဆလိုက်များ သို့မဟုတ် ဘာသာပြန်ဇာတ်လမ်းအစုများ တည်ဆောက်ရန် အခြေခံရုပ်ပုံများ။",
-    "jpgTitle": "JPG ဖိုင်များ",
-    "jpgItems": [
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/jpg/obs-images-2160px.zip\" style=\"color:var(--inspire-text);\">ဖိုင်အားလုံး၊ 2160px</a> (769 MB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/jpg/obs-images-360px.zip\" style=\"color:var(--inspire-text);\">ဖိုင်အားလုံး၊ 360px</a> (36 MB)"
+    "possibilities": [
+      "ဗီဒီယိုများ",
+      "အသံဖိုင်များ",
+      "သင်တန်းအထောက်အကူများ",
+      "တင်ဆက်မှုများ",
+      "ကလေးသူငယ် အရင်းအမြစ်များ",
+      "လူမှုကွန်ရက်"
     ],
-    "origTitle": "မူရင်း ရုပ်ပုံများ",
-    "origBody": "Sweet Publishing ၏ မူရင်းရုပ်ပုံများကို <a href=\"https://www.unfoldingword.org/sweet-publishing/\" style=\"color:var(--inspire-text);\">unfoldingWord ဝက်ဘ်ဆိုက်</a> တွင် ကြည့်ရှုခြင်း သို့မဟုတ် ဒေါင်းလုဒ်ဆွဲခြင်း ပြုလုပ်နိုင်သည်။"
+    "story": {
+      "label": "Open Bible Stories ဇာတ်လမ်း ၃၀ မှ စက္ကူဖြတ်ပုံ မြင်ကွင်းများ — ယေရှုနှင့် တပည့်တော်များသည် လှေဖြင့် အိုင်ကို ဖြတ်ကူးကြပြီး ကမ်းပေါ်တွင် လူအုပ်ကြီး စောင့်နေကြကာ ယေရှုသည် လူများနှင့်အတူ ရှိရန် လှေပေါ်မှ ဆင်းလာသည်။",
+      "pause": "ရွေ့လျားပုံကို ခဏရပ်ရန်",
+      "play": "ရွေ့လျားပုံကို ဖွင့်ရန်",
+      "replay": "ဇာတ်လမ်းကို ထပ်မံဖွင့်ရန်"
+    }
   },
-  "video": {
-    "title": "ဗီဒီယိုနှင့် အသံ",
-    "sub": "မည်သည့်တည်းဖြတ်ကိရိယာတွင်မဆို သင့်ကိုယ်ပိုင် Open Bible Stories ဗီဒီယိုများ သို့မဟုတ် အသံသွင်းချက်များ တည်ဆောက်ရန် HD 1080p ဗီဒီယိုအပိုင်းများ။",
-    "mp4Title": "MP4 ဖိုင်များ",
-    "mp4Items": [
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_stock%20clips_master.zip\" style=\"color:var(--inspire-text);\">ဖိုင်အားလုံး တစ်စုတည်း</a> (7.2 GB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_clips_stories_01-10.zip\" style=\"color:var(--inspire-text);\">ဇာတ်လမ်း 1&ndash;10</a> (1.5 GB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_clips_stories_11-20.zip\" style=\"color:var(--inspire-text);\">ဇာတ်လမ်း 11&ndash;20</a> (1.7 GB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_clips_stories_21-30.zip\" style=\"color:var(--inspire-text);\">ဇာတ်လမ်း 21&ndash;30</a> (1.2 GB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_clips_stories_31-40.zip\" style=\"color:var(--inspire-text);\">ဇာတ်လမ်း 31&ndash;40</a> (1.3 GB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_clips_stories_41-50.zip\" style=\"color:var(--inspire-text);\">ဇာတ်လမ်း 41&ndash;50</a> (1.5 GB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/stories/\" style=\"color:var(--inspire-text);\">ဇာတ်လမ်းတစ်ပုဒ်ချင်း ဖိုင်များ</a> (တစ်ဖိုင်လျှင် ခန့်မှန်း 150 MB)"
+  "tools": {
+    "title": "ဘာသာပြန်ခြင်းကို စတင်ပါ",
+    "sub": "ဇာတ်လမ်းများကို ဘာသာစကားအသစ်သို့ ဘာသာပြန်နေပါသလား။ translationCore တွင် အင်္ဂလိပ်ဇာတ်လမ်းများ ပါဝင်ပြီးသားဖြစ်သည်။ <a href=\"/translate/\">ဘာသာပြန်ခြင်း မည်သို့လုပ်ဆောင်သည်ကို ကြည့်ပါ</a>။",
+    "desktopName": "translationCore",
+    "desktopBody": "ဇာတ်လမ်းများကို စာသားအဖြစ် မူကြမ်းရေးပြီး စစ်ဆေးပါ။ Markdown သို့မဟုတ် PDF အဖြစ် ထုတ်ယူပါ၊ သို့မဟုတ် Door43 သို့ မျှဝေပါ။",
+    "desktopCta": "translationCore ဒေါင်းလုဒ်ဆွဲရန်",
+    "mobileName": "translationCore Mobile",
+    "mobileBody": "ဇာတ်လမ်းများကို ဖုန်းဖြင့် အသံထွက်၍ အသံသွင်းပါ။ ဇာတ်လမ်းတစ်ပုဒ်ချင်းကို MP3 အဖြစ် မျှဝေပါ။",
+    "mobileCta": "translationCore Mobile ရယူရန်"
+  },
+  "files": {
+    "title": "မူရင်းဖိုင်များ",
+    "sub": "မည်သည့်တည်းဖြတ်ကိရိယာတွင်မဆို သင့်ကိုယ်ပိုင်အရင်းအမြစ် တည်ဆောက်ရန် စာသား၊ ရုပ်ပုံများနှင့် ဗီဒီယိုအပိုင်းများ။ CC BY-SA ဖြင့် အခမဲ့။",
+    "filterLabel": "ဖိုင်များကို စစ်ထုတ်ရန်",
+    "filterAll": "အားလုံး",
+    "kindText": "စာသား",
+    "kindImages": "ရုပ်ပုံများ",
+    "kindVideo": "ဗီဒီယို",
+    "items": [
+      { "title": "Markdown မူရင်းဖိုင်", "desc": "အင်္ဂလိပ်ဇာတ်လမ်းများကို စာသားရိုးရိုးဖိုင်များအဖြစ်။", "size": "ZIP" },
+      { "title": "Microsoft Word", "desc": "အင်္ဂလိပ်ဇာတ်လမ်းများကို စာရွက်စာတမ်းတစ်ခုတည်းတွင်။", "size": "DOCX" },
+      { "title": "OpenDocument", "desc": "LibreOffice နှင့် အခြားတည်းဖြတ်ကိရိယာများအတွက် အင်္ဂလိပ်ဇာတ်လမ်းများ။", "size": "ODT" },
+      { "title": "ရုပ်ပုံအားလုံး၊ အကြီး", "desc": "ပုံကွက်တိုင်းကို 2160px ဖြင့်၊ ပုံနှိပ်ရန်နှင့် ဗီဒီယိုအတွက်။", "size": "JPG · 769 MB" },
+      { "title": "ရုပ်ပုံအားလုံး၊ အသေး", "desc": "ပုံကွက်တိုင်းကို 360px ဖြင့်၊ ဝက်ဘ်နှင့် ဖုန်းများအတွက်။", "size": "JPG · 36 MB" },
+      { "title": "မူရင်း ရုပ်ပုံများ", "desc": "Sweet Publishing ၏ မူရင်းများ၊ unfoldingWord ဝက်ဘ်ဆိုက်တွင်။", "size": "ကြည့်ရှုရန်" },
+      { "title": "ဗီဒီယိုအပိုင်းအားလုံး၊ 1080p", "desc": "ဇာတ်လမ်း 50 ပုဒ်အတွက် HD ဗီဒီယိုအပိုင်းများကို တစ်ကြိမ်တည်း ဒေါင်းလုဒ်ဆွဲရန်။", "size": "MP4 · 7.2 GB" },
+      { "title": "ဇာတ်လမ်း ဆယ်ပုဒ်စီ အစုများ", "desc": "ဇာတ်လမ်း ဆယ်ပုဒ်စီပါသော ဒေါင်းလုဒ် ငါးခု။", "size": "MP4 · တစ်ခုလျှင် 1.2–1.7 GB" },
+      { "title": "ဇာတ်လမ်းတစ်ပုဒ်ချင်း", "desc": "ဇာတ်လမ်းတစ်ပုဒ်တည်းအတွက် ဗီဒီယိုအပိုင်းများ။", "size": "MP4 · တစ်ခုလျှင် ခန့်မှန်း 150 MB" },
+      { "title": "PSD ဖိုင်များ", "desc": "ဗီဒီယိုအပိုင်းများကို သိသာစွာ ပြင်ဆင်ရန် အလွှာပါဖိုင်များ။ ဓာတ်ပုံတည်းဖြတ်ဆော့ဖ်ဝဲနှင့် ကျွမ်းကျင်မှု လိုအပ်သည်။", "size": "PSD · ဇာတ်လမ်းအလိုက်" }
     ],
-    "psdTitle": "PSD ဖိုင်များ",
-    "psdBody": "ဗီဒီယိုအပိုင်းများအတွင်းရှိ ရုပ်ပုံအစိတ်အပိုင်းများကို သိသာစွာ ပြင်ဆင်လိုသည့်အခါအတွက်။ ဖိုင်ကြီးများဖြစ်ပြီး ဓာတ်ပုံတည်းဖြတ်ဆော့ဖ်ဝဲနှင့် ကျွမ်းကျင်မှု လိုအပ်သည်။",
-    "psdCta": "ဇာတ်လမ်းတစ်ပုဒ်ချင်း PSD ဖိုင်များ",
-    "psdHelp": "ဗီဒီယို သို့မဟုတ် အသံသွင်းချက် ထုတ်လုပ်ရာတွင် အကူအညီလိုပါသလား။ <a href=\"https://unfoldingword.org/contact/\" style=\"color:var(--inspire-text);\">ကျွန်ုပ်တို့ကို ဆက်သွယ်ပါ</a>။"
+    "help": "ဗီဒီယို သို့မဟုတ် အသံသွင်းချက် ထုတ်လုပ်ရာတွင် အကူအညီလိုပါသလား။ <a href=\"https://unfoldingword.org/contact/\">ကျွန်ုပ်တို့ကို ဆက်သွယ်ပါ</a>။"
   }
 }

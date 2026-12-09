@@ -1,60 +1,118 @@
 {
   "meta": {
     "title": "Traduce — Open Bible Stories",
-    "description": "Traduce Open Bible Stories a tu idioma en 7 pasos: prepárate, comprende, traduce, revisa interna y externamente, publica y distribuye, con recursos gratuitos."
+    "description": "Traduce Open Bible Stories a tu idioma con translationCore o translationCore Mobile: redacta o graba cada historia, revísala con tu comunidad y compártela."
   },
   "hero": {
-    "eyebrow": "Ayuda a llevar el Evangelio a otro idioma",
-    "title": "Cómo traducir Open Bible Stories",
-    "sub": "Ayuda a que el Evangelio esté disponible en otro idioma. Sigue los pasos a continuación para comenzar una nueva traducción basada en unfoldingWord&reg; Open Bible Stories.",
+    "eyebrow": "Traduce",
+    "title": "Lleva Open Bible Stories a tu idioma",
+    "sub": "Cincuenta historias, desde la Creación hasta el Apocalipsis. Equipos de la comunidad lingüística las redactan, las revisan juntos y las comparten con sus iglesias. Elige cómo trabajará tu equipo y te mostraremos por dónde empezar.",
     "tabHowto": "Cómo traducir",
     "tabResources": "Recursos"
   },
-  "steps": [
-    {
-      "title": "Prepárate",
-      "body": "<p>Para prepararte a traducir, comienza instalando <a href=\"https://scribe.bible/\">Scribe SE</a>. Para información sobre cómo usar Scribe SE, puedes visitar <a href=\"https://docs.scribe.bible/\">la documentación de Scribe SE</a>.</p><p>Accede a los recursos de traducción en la <a href=\"https://www.well.bible/\">aplicación Bible Well</a>.</p>"
+  "choose": {
+    "title": "¿Cómo traducirá tu equipo?",
+    "desktop": {
+      "kicker": "Lo vamos a escribir",
+      "name": "translationCore",
+      "line": "Un espacio de trabajo para computadora donde redactar, revisar y publicar las historias como texto."
     },
-    {
-      "title": "Comprende",
-      "body": "<p>Estudia los <a href=\"https://unfoldingword.notion.site/Discover-the-Principles-of-Translation-using-OBS-bdb7947e460a4835a6b9c128b385407c\">principios fundamentales</a> que necesitas para traducir.</p><p>Estudia «La Creación» en Scribe SE para familiarizarte con la historia en el idioma fuente.</p>"
-    },
-    {
-      "title": "Traduce",
-      "body": "<p>En Scribe SE:</p><ul><li>Abre la historia de Open Bible Stories que quieres traducir</li><li>Sigue los pasos sobre <a href=\"https://unfoldingword.notion.site/How-to-Draft-Internally-Check-OBS-7d87e72748f84d74b4fb834522b023f6\">cómo traducir</a> con tu equipo para completar el proceso de redacción del borrador</li></ul>"
-    },
-    {
-      "title": "Revisa internamente",
-      "body": "<p>Completa los pasos de <a href=\"https://unfoldingword.notion.site/How-to-Draft-Internally-Check-OBS-7d87e72748f84d74b4fb834522b023f6\">revisión</a> para realizar las revisiones de compañeros y del equipo.</p>"
-    },
-    {
-      "title": "Revisa externamente",
-      "body": "<ul><li>Sigue los pasos de <a href=\"https://unfoldingword.notion.site/How-to-Externally-Check-OBS-b2d3de40fea54f158ae6cda5c3571790\">esta página</a> para realizar las revisiones externas</li><li>Para más información sobre la revisión, haz clic <a href=\"https://checking.my.canva.site\">aquí</a></li></ul>"
-    },
-    {
-      "title": "Publica",
-      "body": "<p>Una vez completadas todas las etapas de revisión de la traducción, haz las ediciones finales de las historias en Scribe SE y publícalas en <a href=\"https://door43.org\">Door43</a>.</p><p>Sigue <a href=\"https://unfoldingword.notion.site/A-Checklist-to-Publish-54e0454cbc324fb5b3eaa389029308ea\">esta lista de verificación</a> para determinar que las historias están listas para publicarse.</p>"
-    },
-    {
-      "title": "Distribuye",
-      "body": "<p>Puedes compartir tu traducción de Open Bible Stories en una <a href=\"https://unfoldingword.notion.site/How-to-Distribute-Open-Bible-Stories-OBS-a3a74cc363e445bdb46190429c07cdb5\">variedad de formatos</a> para el evangelismo y el discipulado &mdash; o consulta la <a href=\"/create/\">página Crea</a> para los archivos fuente.</p>"
+    "mobile": {
+      "kicker": "Lo vamos a contar en voz alta",
+      "name": "translationCore Mobile",
+      "line": "Una aplicación de teléfono para grabar las historias en voz alta, cuadro por cuadro, pensada para comunidades orales."
     }
-  ],
-  "celebrate": {
-    "title": "Celebra",
-    "body": "<p>Toma un tiempo para regocijarte de tener Open Bible Stories en tu idioma. Comparte la buena noticia con todos y alaba a Dios por lo que Él ha hecho.</p>"
   },
-  "questions": "¿Preguntas? Escribe a <a href=\"mailto:info@unfoldingword.org\" style=\"color:var(--inspire-text);\">info@unfoldingword.org</a>",
+  "desktop": {
+    "title": "Redacta y revisa cada historia, cuadro por cuadro",
+    "body": "Las historias en inglés y las ayudas de traducción vienen incluidas en la aplicación, que funciona sin conexión. Inicia un nuevo proyecto de Open Bible Stories y recorre cada historia con sus imágenes a tu lado.",
+    "steps": [
+      { "title": "Comprende.", "body": "Lee cada cuadro con su imagen, las Notas de Traducción, las Palabras de Traducción y las Preguntas de Traducción." },
+      { "title": "Redacta.", "body": "Escribe en equipo el título, cada cuadro y la línea de referencia." },
+      { "title": "Revisa.", "body": "Avanza cuadro por cuadro con las Palabras de Traducción y las Notas de Traducción." },
+      { "title": "Léela en voz alta.", "body": "Mira la vista previa de la historia con imágenes y léela con tu comunidad." },
+      { "title": "Comparte.", "body": "Exporta en PDF o Markdown y publica en Door43." }
+    ],
+    "cta": "Descarga translationCore",
+    "ctaGuide": "Lee la guía de OBS",
+    "shotAlt": "translationCore con el borrador de la historia 1, La Creación, y la imagen del cuadro junto al borrador",
+    "caption": "La historia 1 en el modo Traducir: la historia en inglés y la imagen a la izquierda, tu borrador a la derecha."
+  },
+  "mobile": {
+    "title": "Graba cada historia con tu propia voz",
+    "body": "Para equipos que trabajan de oído. Crea un libro para las historias, con un capítulo para cada historia y un segmento para cada cuadro. No necesitas crear una cuenta, y funciona sin conexión. Para una próxima actualización, se está probando una plantilla de Open Bible Stories lista para usar.",
+    "steps": [
+      { "title": "Crea un libro.", "body": "Llámalo Open Bible Stories. Agrega un capítulo para cada historia y un segmento para cada cuadro." },
+      { "title": "Graba un cuadro.", "body": "Lee el cuadro en inglés, dilo en tu idioma y luego escúchalo." },
+      { "title": "Corrígelo.", "body": "Corta una parte de la forma de onda o vuelve a grabarlo." },
+      { "title": "Márcalo como terminado.", "body": "Pasa al siguiente cuadro y a la siguiente historia." },
+      { "title": "Comparte.", "body": "Envía una historia como MP3, o el libro completo como ZIP." }
+    ],
+    "cta": "Obtén translationCore Mobile",
+    "shotAlts": [
+      "El estante de libros en translationCore Mobile",
+      "Una lista de segmentos grabados en translationCore Mobile",
+      "Grabación de un segmento en translationCore Mobile"
+    ]
+  },
+  "servant": {
+    "eyebrow": "¿No sabes cómo traducir una palabra?",
+    "title": "Háblalo con BT Servant",
+    "body": "Pregunta sobre un término o un cuadro por voz o por texto, en tu idioma. BT Servant responde a partir de recursos de traducción confiables, y luego vuelves a tu borrador o a tu grabación. Gratis en WhatsApp, Telegram, Signal y la web.",
+    "cta": "Prueba BT Servant",
+    "question": "¿Cómo traduzco “gracia” si mi idioma no tiene una palabra para eso?",
+    "answer": "Las Palabras de Traducción y la Academia de Traducción sugieren algunas opciones. Opción 1: usa una frase descriptiva…"
+  },
+  "process": {
+    "eyebrow": "El marco de Foundations BT",
+    "title": "Comprender, traducir, verificar",
+    "body": "Toda traducción fiel se construye sobre tres pasos, y traducir las historias no es diferente. Tu equipo los recorre en conjunto, una historia a la vez.",
+    "wheelLabel": "La rueda de Foundations BT: comprender, traducir y verificar, cada uno con dos actividades.",
+    "hint": "Pasa el cursor sobre un paso de la rueda o tócalo para ver sus dos actividades.",
+    "phases": [
+      {
+        "name": "Comprender",
+        "desc": "Conoce el significado de las Escrituras — lo que el texto significaba para su audiencia original.",
+        "activities": [
+          { "title": "Compartir las Escrituras", "desc": "Hacer que el texto esté disponible en la lengua materna." },
+          { "title": "Comprender el Significado", "desc": "Descubrir juntos lo que significa el texto." }
+        ]
+      },
+      {
+        "name": "Traducir",
+        "desc": "Comunica el significado en otro idioma de manera clara, natural y fiel.",
+        "activities": [
+          { "title": "Comunicar el Significado", "desc": "Compartir el mensaje traducido con otros." },
+          { "title": "Registrar la Traducción", "desc": "Documentar y preservar la traducción." }
+        ]
+      },
+      {
+        "name": "Verificar",
+        "desc": "Confirma la fidelidad y aprueba el uso del idioma para que la comunidad confíe en la traducción.",
+        "activities": [
+          { "title": "Aprobar el Uso del Idioma", "desc": "Asegurar que el idioma sea natural y claro." },
+          { "title": "Confirmar la Fidelidad", "desc": "Verificar que la traducción refleje fielmente el significado original." }
+        ]
+      }
+    ],
+    "cta": "Más información en Foundations BT"
+  },
+  "more": {
+    "helpsTitle": "Ayudas de traducción para tu idioma",
+    "helpsBody": "Notas de Traducción, Preguntas de Traducción, Notas de Estudio y más. Busca tu idioma para ver lo que está listo.",
+    "helpsLink": "Encuentra recursos",
+    "discoverTitle": "¿Ya está traducido?",
+    "discoverBody": "Antes de empezar, revisa si tu idioma ya tiene Open Bible Stories.",
+    "discoverLink": "Consulta Descubre"
+  },
+  "celebrate": {
+    "title": "¡Después, celebra!",
+    "body": "Cuando la última historia esté revisada, compártela con todos y alaba a Dios por lo que Él ha hecho. ¿Tienes preguntas en el camino? <a href=\"/contact/\">Contáctanos</a>."
+  },
   "resources": {
     "eyebrow": "Equipa a otros para comprender y enseñar el Evangelio",
     "title": "Recursos",
     "body": "Notas de Traducción, Preguntas de Traducción, Notas de Estudio, Preguntas de Estudio y la edición Extendida (Formación Teológica) &mdash; busca tu idioma una sola vez para ver todo lo disponible. ¿Buscas las historias mismas? Eso está en <a href=\"/discover/\" style=\"color:var(--inspire-text); font-weight:700;\">Descubre</a>.",
     "searchPlaceholder": "Busca por nombre de idioma, p. ej. náhuatl"
-  },
-  "finalCta": {
-    "title": "¿Necesitas herramientas de traducción?",
-    "body": "Scribe SE y otros editores para comenzar una traducción están listados en la página Crea.",
-    "ctaTools": "Ver herramientas de traducción",
-    "ctaDiscover": "Consulta lo que ya está traducido"
   }
 }

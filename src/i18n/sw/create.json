@@ -1,55 +1,57 @@
 {
   "meta": {
     "title": "Tengeneza — Open Bible Stories",
-    "description": "Tengeneza rasilimali yako ya Open Bible Stories (maandishi, picha, sauti, au video) kwa ajili ya watu unaowahudumia, ukianza na Scribe SE, zana ya tafsiri isiyolipishwa."
+    "description": "Tengeneza rasilimali yako ya Open Bible Stories (maandishi, picha, sauti, au video) kwa ajili ya watu unaowahudumia, au anzisha tafsiri kwa translationCore."
   },
   "hero": {
-    "eyebrow": "Shiriki Injili kupitia rasilimali za medianuwai",
-    "title": "Tengeneza",
+    "eyebrow": "Tengeneza",
+    "title": "Tengeneza kitu kipya kutokana na hadithi",
     "sub": "Tengeneza rasilimali yako mwenyewe inayotegemea unfoldingWord&reg; Open Bible Stories au michoro asilia ya Sweet Publishing &mdash; chochote kitakachowasaidia watu unaowahudumia kujihusisha na hadithi hizi.",
-    "possibilities": "Video &middot; Sauti &middot; Vifaa vya mafunzo &middot; Mawasilisho &middot; Rasilimali za watoto &middot; Mitandao ya kijamii &middot; Vifaa vya kufundishia",
-    "cta": "Tafuta lugha yako"
-  },
-  "text": {
-    "title": "Maandishi",
-    "sub": "Njia rahisi zaidi ya kuanza ni Scribe SE, zana ya tafsiri isiyolipishwa kwa Windows, Mac, au Linux.",
-    "scribeTitle": "Scribe SE",
-    "scribeBody": "Anza kutafsiri kutoka Kiingereza au moja ya lugha nyingine zilizoorodheshwa kwenye Vumbua.",
-    "scribeCta": "Pakua Scribe SE",
-    "otherTitle": "Chaguo nyingine",
-    "otherItems": [
-      "<a href=\"https://cdn.door43.org/en/obs/v6/obs.zip\" style=\"color:var(--inspire-text);\">Chanzo cha Kiingereza cha markdown</a> kwa kihariri cha maandishi wazi au markdown",
-      "<a href=\"https://cdn.door43.org/en/obs/v6/docx/en_obs-v6.docx\" style=\"color:var(--inspire-text);\">Microsoft Word</a> au <a href=\"https://cdn.door43.org/en/obs/v6/odt/en_obs-v6.odt\" style=\"color:var(--inspire-text);\">OpenDocument</a> kutoka Kiingereza",
-      "<a href=\"https://bloomlibrary.org/browse/detail/2nbAvDqoQJ\" style=\"color:var(--inspire-text);\">Bloom Editor</a> kutoka Kiingereza"
-    ]
-  },
-  "images": {
-    "title": "Picha",
-    "sub": "Michoro ya chanzo ya kutengeneza nyaraka zako, slaidi, au seti za hadithi zilizotafsiriwa.",
-    "jpgTitle": "Faili za JPG",
-    "jpgItems": [
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/jpg/obs-images-2160px.zip\" style=\"color:var(--inspire-text);\">Faili zote, 2160px</a> (769 MB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/jpg/obs-images-360px.zip\" style=\"color:var(--inspire-text);\">Faili zote, 360px</a> (36 MB)"
+    "possibilities": [
+      "Video",
+      "Sauti",
+      "Vifaa vya mafunzo",
+      "Mawasilisho",
+      "Rasilimali za watoto",
+      "Mitandao ya kijamii"
     ],
-    "origTitle": "Michoro asilia",
-    "origBody": "Vinjari au pakua michoro asilia ya Sweet Publishing kwenye <a href=\"https://www.unfoldingword.org/sweet-publishing/\" style=\"color:var(--inspire-text);\">tovuti ya unfoldingWord</a>."
+    "story": {
+      "label": "Matukio ya picha za karatasi zilizokatwa kutoka Hadithi ya 30 ya Open Bible Stories: Yesu na wanafunzi wake wanavuka ziwa kwa mashua, umati wa watu unawasubiri ufuoni, na Yesu anashuka kutoka mashuani ili kuwa pamoja na watu.",
+      "pause": "Sitisha uhuishaji",
+      "play": "Cheza uhuishaji",
+      "replay": "Cheza hadithi tena"
+    }
   },
-  "video": {
-    "title": "Video na Sauti",
-    "sub": "Vipande vya video vya HD 1080p vya kutengeneza video au rekodi za sauti zako za Open Bible Stories katika kihariri chochote.",
-    "mp4Title": "Faili za MP4",
-    "mp4Items": [
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_stock%20clips_master.zip\" style=\"color:var(--inspire-text);\">Faili zote zikiwa zimebanwa</a> (7.2 GB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_clips_stories_01-10.zip\" style=\"color:var(--inspire-text);\">Hadithi 1&ndash;10</a> (1.5 GB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_clips_stories_11-20.zip\" style=\"color:var(--inspire-text);\">Hadithi 11&ndash;20</a> (1.7 GB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_clips_stories_21-30.zip\" style=\"color:var(--inspire-text);\">Hadithi 21&ndash;30</a> (1.2 GB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_clips_stories_31-40.zip\" style=\"color:var(--inspire-text);\">Hadithi 31&ndash;40</a> (1.3 GB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_clips_stories_41-50.zip\" style=\"color:var(--inspire-text);\">Hadithi 41&ndash;50</a> (1.5 GB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/stories/\" style=\"color:var(--inspire-text);\">Faili za hadithi moja moja</a> (takriban 150 MB kila moja)"
+  "tools": {
+    "title": "Anzisha tafsiri",
+    "sub": "Unatafsiri hadithi katika lugha mpya? translationCore ina hadithi za Kiingereza ndani yake. <a href=\"/translate/\">Tazama jinsi tafsiri inavyofanyika</a>.",
+    "desktopName": "translationCore",
+    "desktopBody": "Andika na ukague hadithi kama maandishi. Hamisha Markdown au PDF, au shiriki kwenye Door43.",
+    "desktopCta": "Pakua translationCore",
+    "mobileName": "translationCore Mobile",
+    "mobileBody": "Rekodi hadithi kwa sauti kwenye simu. Shiriki kila hadithi kama MP3.",
+    "mobileCta": "Pata translationCore Mobile"
+  },
+  "files": {
+    "title": "Faili za chanzo",
+    "sub": "Maandishi, picha, na vipande vya video vya kutengeneza rasilimali yako katika kihariri chochote. Bila malipo chini ya CC BY-SA.",
+    "filterLabel": "Chuja faili",
+    "filterAll": "Zote",
+    "kindText": "Maandishi",
+    "kindImages": "Picha",
+    "kindVideo": "Video",
+    "items": [
+      { "title": "Chanzo cha Markdown", "desc": "Hadithi za Kiingereza kama faili za maandishi wazi.", "size": "ZIP" },
+      { "title": "Microsoft Word", "desc": "Hadithi za Kiingereza katika hati moja.", "size": "DOCX" },
+      { "title": "OpenDocument", "desc": "Hadithi za Kiingereza kwa LibreOffice na vihariri vingine.", "size": "ODT" },
+      { "title": "Picha zote, kubwa", "desc": "Kila fremu kwa 2160px, kwa uchapishaji na video.", "size": "JPG · 769 MB" },
+      { "title": "Picha zote, ndogo", "desc": "Kila fremu kwa 360px, kwa mtandao na simu.", "size": "JPG · 36 MB" },
+      { "title": "Michoro asilia", "desc": "Michoro asilia ya Sweet Publishing, kwenye tovuti ya unfoldingWord.", "size": "Vinjari" },
+      { "title": "Vipande vyote, 1080p", "desc": "Vipande vya video vya HD kwa hadithi zote 50 katika upakuaji mmoja.", "size": "MP4 · 7.2 GB" },
+      { "title": "Seti za hadithi kumi", "desc": "Vipakuliwa vitano vya hadithi kumi kila kimoja.", "size": "MP4 · 1.2–1.7 GB kila kimoja" },
+      { "title": "Hadithi moja moja", "desc": "Vipande vya hadithi moja.", "size": "MP4 · takriban 150 MB kila moja" },
+      { "title": "Faili za PSD", "desc": "Faili zenye tabaka kwa mabadiliko makubwa ya vipande. Zinahitaji programu ya kuhariri picha na ujuzi wa kuzitumia.", "size": "PSD · kwa kila hadithi" }
     ],
-    "psdTitle": "Faili za PSD",
-    "psdBody": "Kwa mabadiliko makubwa ya vipengele vya picha ndani ya vipande vya video. Ni faili kubwa zinazohitaji programu ya kuhariri picha na ujuzi wa kuzitumia.",
-    "psdCta": "Faili za PSD za hadithi moja moja",
-    "psdHelp": "Unahitaji msaada wa kutengeneza video au rekodi ya sauti? <a href=\"https://unfoldingword.org/contact/\" style=\"color:var(--inspire-text);\">Wasiliana nasi</a>."
+    "help": "Unahitaji msaada wa kutengeneza video au rekodi ya sauti? <a href=\"https://unfoldingword.org/contact/\">Wasiliana nasi</a>."
   }
 }

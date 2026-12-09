@@ -1,55 +1,57 @@
 {
   "meta": {
     "title": "Crie — Open Bible Stories",
-    "description": "Crie seu recurso de Open Bible Stories (texto, imagens, áudio ou vídeo) para as pessoas a quem você serve, começando com o Scribe SE, uma ferramenta de tradução gratuita."
+    "description": "Crie seu próprio recurso de Open Bible Stories (texto, imagens, áudio ou vídeo) para as pessoas a quem você serve, ou comece uma tradução com o translationCore."
   },
   "hero": {
-    "eyebrow": "Compartilhe o Evangelho por meio de recursos multimídia",
-    "title": "Crie",
+    "eyebrow": "Crie",
+    "title": "Faça algo novo a partir das histórias",
     "sub": "Crie seu próprio recurso baseado em unfoldingWord&reg; Open Bible Stories ou nas imagens originais da Sweet Publishing &mdash; o que ajudar as pessoas que você serve a conhecer essas histórias.",
-    "possibilities": "Vídeos &middot; Áudio &middot; Material de treinamento &middot; Apresentações &middot; Recursos infantis &middot; Redes sociais &middot; Material de ensino",
-    "cta": "Encontre seu idioma"
-  },
-  "text": {
-    "title": "Texto",
-    "sub": "A maneira mais fácil de começar é o Scribe SE, uma ferramenta de tradução gratuita para Windows, Mac ou Linux.",
-    "scribeTitle": "Scribe SE",
-    "scribeBody": "Comece a traduzir do inglês ou de um dos outros idiomas listados em Descubra.",
-    "scribeCta": "Baixe o Scribe SE",
-    "otherTitle": "Outras opções",
-    "otherItems": [
-      "<a href=\"https://cdn.door43.org/en/obs/v6/obs.zip\" style=\"color:var(--inspire-text);\">Fonte em markdown em inglês</a> para um editor de texto simples ou markdown",
-      "<a href=\"https://cdn.door43.org/en/obs/v6/docx/en_obs-v6.docx\" style=\"color:var(--inspire-text);\">Microsoft Word</a> ou <a href=\"https://cdn.door43.org/en/obs/v6/odt/en_obs-v6.odt\" style=\"color:var(--inspire-text);\">OpenDocument</a> a partir do inglês",
-      "<a href=\"https://bloomlibrary.org/browse/detail/2nbAvDqoQJ\" style=\"color:var(--inspire-text);\">Bloom Editor</a> a partir do inglês"
-    ]
-  },
-  "images": {
-    "title": "Imagens",
-    "sub": "Ilustrações-fonte para criar seus próprios documentos, slides ou coleções de histórias traduzidas.",
-    "jpgTitle": "Arquivos JPG",
-    "jpgItems": [
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/jpg/obs-images-2160px.zip\" style=\"color:var(--inspire-text);\">Todos os arquivos, 2160px</a> (769 MB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/jpg/obs-images-360px.zip\" style=\"color:var(--inspire-text);\">Todos os arquivos, 360px</a> (36 MB)"
+    "possibilities": [
+      "Vídeos",
+      "Áudio",
+      "Material de treinamento",
+      "Apresentações",
+      "Recursos infantis",
+      "Redes sociais"
     ],
-    "origTitle": "Ilustrações originais",
-    "origBody": "Explore ou baixe as ilustrações originais da Sweet Publishing no <a href=\"https://www.unfoldingword.org/sweet-publishing/\" style=\"color:var(--inspire-text);\">site da unfoldingWord</a>."
+    "story": {
+      "label": "Cenas de recortes de papel da história 30 de Open Bible Stories: Jesus e seus discípulos atravessam o lago de barco, uma multidão espera na margem e Jesus desembarca para estar com o povo.",
+      "pause": "Pausar a animação",
+      "play": "Reproduzir a animação",
+      "replay": "Ver a história de novo"
+    }
   },
-  "video": {
-    "title": "Vídeos e Áudio",
-    "sub": "Clipes de vídeo HD 1080p para criar seus próprios vídeos ou gravações de áudio de Open Bible Stories em qualquer editor.",
-    "mp4Title": "Arquivos MP4",
-    "mp4Items": [
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_stock%20clips_master.zip\" style=\"color:var(--inspire-text);\">Todos os arquivos compactados</a> (7.2 GB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_clips_stories_01-10.zip\" style=\"color:var(--inspire-text);\">Histórias 1&ndash;10</a> (1.5 GB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_clips_stories_11-20.zip\" style=\"color:var(--inspire-text);\">Histórias 11&ndash;20</a> (1.7 GB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_clips_stories_21-30.zip\" style=\"color:var(--inspire-text);\">Histórias 21&ndash;30</a> (1.2 GB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_clips_stories_31-40.zip\" style=\"color:var(--inspire-text);\">Histórias 31&ndash;40</a> (1.3 GB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_clips_stories_41-50.zip\" style=\"color:var(--inspire-text);\">Histórias 41&ndash;50</a> (1.5 GB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/stories/\" style=\"color:var(--inspire-text);\">Arquivos de histórias individuais</a> (cerca de 150 MB cada)"
+  "tools": {
+    "title": "Comece uma tradução",
+    "sub": "Vai traduzir as histórias para um novo idioma? O translationCore já vem com as histórias em inglês. <a href=\"/translate/\">Veja como funciona a tradução</a>.",
+    "desktopName": "translationCore",
+    "desktopBody": "Faça o rascunho e verifique as histórias como texto. Exporte em Markdown ou PDF, ou compartilhe no Door43.",
+    "desktopCta": "Baixe o translationCore",
+    "mobileName": "translationCore Mobile",
+    "mobileBody": "Grave as histórias em voz alta no celular. Compartilhe cada história em MP3.",
+    "mobileCta": "Obtenha o translationCore Mobile"
+  },
+  "files": {
+    "title": "Arquivos-fonte",
+    "sub": "Texto, imagens e clipes de vídeo para criar seu próprio recurso em qualquer editor. Gratuitos sob a licença CC BY-SA.",
+    "filterLabel": "Filtrar arquivos",
+    "filterAll": "Todos",
+    "kindText": "Texto",
+    "kindImages": "Imagens",
+    "kindVideo": "Vídeo",
+    "items": [
+      { "title": "Fonte em Markdown", "desc": "As histórias em inglês como arquivos de texto simples.", "size": "ZIP" },
+      { "title": "Microsoft Word", "desc": "As histórias em inglês em um único documento.", "size": "DOCX" },
+      { "title": "OpenDocument", "desc": "As histórias em inglês para LibreOffice e outros editores.", "size": "ODT" },
+      { "title": "Todas as imagens, grandes", "desc": "Cada quadro em 2160px, para impressão e vídeo.", "size": "JPG · 769 MB" },
+      { "title": "Todas as imagens, pequenas", "desc": "Cada quadro em 360px, para a web e celulares.", "size": "JPG · 36 MB" },
+      { "title": "Ilustrações originais", "desc": "As originais da Sweet Publishing, no site da unfoldingWord.", "size": "Explorar" },
+      { "title": "Todos os clipes, 1080p", "desc": "Clipes de vídeo HD das 50 histórias em um só download.", "size": "MP4 · 7.2 GB" },
+      { "title": "Conjuntos de dez histórias", "desc": "Cinco downloads de dez histórias cada.", "size": "MP4 · 1.2–1.7 GB cada" },
+      { "title": "Uma história por vez", "desc": "Os clipes de uma única história.", "size": "MP4 · cerca de 150 MB cada" },
+      { "title": "Arquivos PSD", "desc": "Arquivos em camadas para grandes edições nos clipes. Exigem software de edição de fotos e experiência.", "size": "PSD · por história" }
     ],
-    "psdTitle": "Arquivos PSD",
-    "psdBody": "Para edições significativas dos elementos visuais dentro dos clipes. Arquivos grandes que exigem software de edição de fotos e experiência para usar.",
-    "psdCta": "Arquivos PSD de histórias individuais",
-    "psdHelp": "Precisa de ajuda para produzir um vídeo ou uma gravação de áudio? <a href=\"https://unfoldingword.org/contact/\" style=\"color:var(--inspire-text);\">Fale conosco</a>."
+    "help": "Precisa de ajuda para produzir um vídeo ou uma gravação de áudio? <a href=\"https://unfoldingword.org/contact/\">Fale conosco</a>."
   }
 }

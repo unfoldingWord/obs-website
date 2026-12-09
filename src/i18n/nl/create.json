@@ -1,55 +1,57 @@
 {
   "meta": {
     "title": "Maken — Open Bible Stories",
-    "description": "Bouw je eigen Open Bible Stories-materiaal (tekst, beeld, audio of video) voor de mensen die je dient, te beginnen met Scribe SE, een gratis vertaalprogramma."
+    "description": "Bouw je eigen Open Bible Stories-materiaal (tekst, beeld, audio of video) voor de mensen die je dient, of begin een vertaling met translationCore."
   },
   "hero": {
-    "eyebrow": "Deel het evangelie via multimediamateriaal",
-    "title": "Maken",
+    "eyebrow": "Maken",
+    "title": "Maak iets nieuws met de verhalen",
     "sub": "Maak je eigen materiaal op basis van unfoldingWord&reg; Open Bible Stories of de originele illustraties van Sweet Publishing &mdash; alles wat de mensen die je dient helpt om met deze verhalen in aanraking te komen.",
-    "possibilities": "Video's &middot; Audio &middot; Trainingsmateriaal &middot; Presentaties &middot; Kindermateriaal &middot; Sociale media &middot; Lesmateriaal",
-    "cta": "Vind jouw taal"
-  },
-  "text": {
-    "title": "Tekst",
-    "sub": "De eenvoudigste manier om te beginnen is Scribe SE, een gratis vertaalprogramma voor Windows, Mac of Linux.",
-    "scribeTitle": "Scribe SE",
-    "scribeBody": "Begin met vertalen vanuit het Engels of een van de andere talen die op Ontdekken staan.",
-    "scribeCta": "Download Scribe SE",
-    "otherTitle": "Andere mogelijkheden",
-    "otherItems": [
-      "<a href=\"https://cdn.door43.org/en/obs/v6/obs.zip\" style=\"color:var(--inspire-text);\">Engelse markdown-bron</a> voor een platte-tekst- of markdown-editor",
-      "<a href=\"https://cdn.door43.org/en/obs/v6/docx/en_obs-v6.docx\" style=\"color:var(--inspire-text);\">Microsoft Word</a> of <a href=\"https://cdn.door43.org/en/obs/v6/odt/en_obs-v6.odt\" style=\"color:var(--inspire-text);\">OpenDocument</a> vanuit het Engels",
-      "<a href=\"https://bloomlibrary.org/browse/detail/2nbAvDqoQJ\" style=\"color:var(--inspire-text);\">Bloom Editor</a> vanuit het Engels"
-    ]
-  },
-  "images": {
-    "title": "Afbeeldingen",
-    "sub": "Bronillustraties om je eigen documenten, presentaties of vertaalde verhalensets mee te bouwen.",
-    "jpgTitle": "JPG-bestanden",
-    "jpgItems": [
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/jpg/obs-images-2160px.zip\" style=\"color:var(--inspire-text);\">Alle bestanden, 2160px</a> (769 MB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/jpg/obs-images-360px.zip\" style=\"color:var(--inspire-text);\">Alle bestanden, 360px</a> (36 MB)"
+    "possibilities": [
+      "Video's",
+      "Audio",
+      "Trainingsmateriaal",
+      "Presentaties",
+      "Kindermateriaal",
+      "Sociale media"
     ],
-    "origTitle": "Originele illustraties",
-    "origBody": "Bekijk of download de originele illustraties van Sweet Publishing op de <a href=\"https://www.unfoldingword.org/sweet-publishing/\" style=\"color:var(--inspire-text);\">website van unfoldingWord</a>."
+    "story": {
+      "label": "Scènes van uitgeknipt papier uit verhaal 30 van Open Bible Stories: Jezus en zijn leerlingen steken met een boot het meer over, een menigte wacht op de oever en Jezus stapt uit om bij de mensen te zijn.",
+      "pause": "Animatie pauzeren",
+      "play": "Animatie afspelen",
+      "replay": "Verhaal opnieuw afspelen"
+    }
   },
-  "video": {
-    "title": "Video's &amp; Audio",
-    "sub": "HD-videoclips in 1080p om in elke editor je eigen Open Bible Stories-video's of audio-opnamen mee te maken.",
-    "mp4Title": "MP4-bestanden",
-    "mp4Items": [
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_stock%20clips_master.zip\" style=\"color:var(--inspire-text);\">Alle bestanden als zip</a> (7,2 GB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_clips_stories_01-10.zip\" style=\"color:var(--inspire-text);\">Verhalen 1&ndash;10</a> (1,5 GB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_clips_stories_11-20.zip\" style=\"color:var(--inspire-text);\">Verhalen 11&ndash;20</a> (1,7 GB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_clips_stories_21-30.zip\" style=\"color:var(--inspire-text);\">Verhalen 21&ndash;30</a> (1,2 GB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_clips_stories_31-40.zip\" style=\"color:var(--inspire-text);\">Verhalen 31&ndash;40</a> (1,3 GB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_clips_stories_41-50.zip\" style=\"color:var(--inspire-text);\">Verhalen 41&ndash;50</a> (1,5 GB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/stories/\" style=\"color:var(--inspire-text);\">Losse verhaalbestanden</a> (ongeveer 150 MB per stuk)"
+  "tools": {
+    "title": "Begin een vertaling",
+    "sub": "Vertaal je de verhalen in een nieuwe taal? In translationCore zijn de Engelse verhalen al ingebouwd. <a href=\"/translate/\">Bekijk hoe vertalen werkt</a>.",
+    "desktopName": "translationCore",
+    "desktopBody": "Schrijf en toets de verhalen als tekst. Exporteer als Markdown of PDF, of deel op Door43.",
+    "desktopCta": "Download translationCore",
+    "mobileName": "translationCore Mobile",
+    "mobileBody": "Neem de verhalen hardop op met een telefoon. Deel elk verhaal als MP3.",
+    "mobileCta": "Download translationCore Mobile"
+  },
+  "files": {
+    "title": "Bronbestanden",
+    "sub": "Tekst, afbeeldingen en videoclips om in elke editor je eigen materiaal te maken. Gratis onder CC BY-SA.",
+    "filterLabel": "Bestanden filteren",
+    "filterAll": "Alles",
+    "kindText": "Tekst",
+    "kindImages": "Afbeeldingen",
+    "kindVideo": "Video",
+    "items": [
+      { "title": "Markdown-bron", "desc": "De Engelse verhalen als tekstbestanden zonder opmaak.", "size": "ZIP" },
+      { "title": "Microsoft Word", "desc": "De Engelse verhalen in één document.", "size": "DOCX" },
+      { "title": "OpenDocument", "desc": "De Engelse verhalen voor LibreOffice en andere editors.", "size": "ODT" },
+      { "title": "Alle afbeeldingen, groot", "desc": "Elke afbeelding op 2160px, voor drukwerk en video.", "size": "JPG · 769 MB" },
+      { "title": "Alle afbeeldingen, klein", "desc": "Elke afbeelding op 360px, voor het web en telefoons.", "size": "JPG · 36 MB" },
+      { "title": "Originele illustraties", "desc": "De originelen van Sweet Publishing, op de website van unfoldingWord.", "size": "Bekijken" },
+      { "title": "Alle clips, 1080p", "desc": "HD-videoclips voor alle 50 verhalen in één download.", "size": "MP4 · 7,2 GB" },
+      { "title": "Sets van tien verhalen", "desc": "Vijf downloads met elk tien verhalen.", "size": "MP4 · 1,2–1,7 GB per stuk" },
+      { "title": "Eén verhaal tegelijk", "desc": "De clips voor één verhaal.", "size": "MP4 · ongeveer 150 MB per stuk" },
+      { "title": "PSD-bestanden", "desc": "Bestanden met lagen voor ingrijpende bewerkingen van de clips. Vereist fotobewerkingssoftware en de nodige vaardigheid.", "size": "PSD · per verhaal" }
     ],
-    "psdTitle": "PSD-bestanden",
-    "psdBody": "Voor ingrijpende bewerkingen van visuele elementen in de clips. Grote bestanden die fotobewerkingssoftware en de nodige vaardigheid vereisen.",
-    "psdCta": "PSD-bestanden per verhaal",
-    "psdHelp": "Hulp nodig bij het maken van een video of audio-opname? <a href=\"https://unfoldingword.org/contact/\" style=\"color:var(--inspire-text);\">Neem contact met ons op</a>."
+    "help": "Hulp nodig bij het maken van een video of audio-opname? <a href=\"https://unfoldingword.org/contact/\">Neem contact met ons op</a>."
   }
 }

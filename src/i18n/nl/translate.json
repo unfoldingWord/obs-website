@@ -1,60 +1,118 @@
 {
   "meta": {
     "title": "Vertalen — Open Bible Stories",
-    "description": "Vertaal Open Bible Stories in jouw taal in 7 stappen: voorbereiden, begrijpen, vertalen, intern en extern toetsen, publiceren en verspreiden."
+    "description": "Vertaal Open Bible Stories in jouw taal met translationCore of translationCore Mobile: schrijf of neem elk verhaal op, toets het met je gemeenschap en deel het."
   },
   "hero": {
-    "eyebrow": "Help het evangelie naar een andere taal te brengen",
-    "title": "Zo vertaal je Open Bible Stories",
-    "sub": "Help het evangelie beschikbaar te maken in een andere taal. Volg de stappen hieronder om een nieuwe vertaling te beginnen op basis van unfoldingWord&reg; Open Bible Stories.",
+    "eyebrow": "Vertalen",
+    "title": "Breng Open Bible Stories naar jouw taal",
+    "sub": "Vijftig verhalen, van de schepping tot Openbaring. Teams uit de taalgemeenschap schrijven een eerste versie, toetsen die samen en delen de verhalen met hun kerken. Kies hoe jullie team gaat werken, dan laten we zien waar jullie kunnen beginnen.",
     "tabHowto": "Zo vertaal je",
     "tabResources": "Hulpbronnen"
   },
-  "steps": [
-    {
-      "title": "Voorbereiden",
-      "body": "<p>Bereid je voor op het vertalen door eerst <a href=\"https://scribe.bible/\">Scribe SE</a> te installeren. Voor informatie over het gebruik van Scribe SE kun je <a href=\"https://docs.scribe.bible/\">de Scribe SE-documentatie</a> raadplegen.</p><p>Raadpleeg vertaalhulpbronnen in de <a href=\"https://www.well.bible/\">Bible Well-app</a>.</p>"
+  "choose": {
+    "title": "Hoe gaat jullie team vertalen?",
+    "desktop": {
+      "kicker": "Wij schrijven het",
+      "name": "translationCore",
+      "line": "Een werkplek op de computer om de verhalen als tekst te schrijven, te toetsen en te publiceren."
     },
-    {
-      "title": "Begrijpen",
-      "body": "<p>Bestudeer de <a href=\"https://unfoldingword.notion.site/Discover-the-Principles-of-Translation-using-OBS-bdb7947e460a4835a6b9c128b385407c\">fundamentele principes</a> die je nodig hebt voor het vertalen.</p><p>Bestudeer \"De schepping\" in Scribe SE om vertrouwd te raken met het verhaal in de brontaal.</p>"
-    },
-    {
-      "title": "Vertalen",
-      "body": "<p>In Scribe SE:</p><ul><li>Open het Open Bible Stories-verhaal dat je wilt vertalen</li><li>Volg de stappen over <a href=\"https://unfoldingword.notion.site/How-to-Draft-Internally-Check-OBS-7d87e72748f84d74b4fb834522b023f6\">hoe je vertaalt</a> samen met je team om de conceptvertaling af te ronden</li></ul>"
-    },
-    {
-      "title": "Intern toetsen",
-      "body": "<p>Doorloop de stappen voor <a href=\"https://unfoldingword.notion.site/How-to-Draft-Internally-Check-OBS-7d87e72748f84d74b4fb834522b023f6\">het toetsen</a> om de toetsing met partners en binnen je team uit te voeren.</p>"
-    },
-    {
-      "title": "Extern toetsen",
-      "body": "<ul><li>Volg de stappen op <a href=\"https://unfoldingword.notion.site/How-to-Externally-Check-OBS-b2d3de40fea54f158ae6cda5c3571790\">deze pagina</a> om externe toetsing uit te voeren</li><li>Meer informatie over toetsen vind je <a href=\"https://checking.my.canva.site\">hier</a></li></ul>"
-    },
-    {
-      "title": "Publiceren",
-      "body": "<p>Zodra alle fasen van het toetsen van de vertaling zijn doorlopen, breng je de laatste correcties aan in de verhalen in Scribe SE en publiceer je op <a href=\"https://door43.org\">Door43</a>.</p><p>Volg <a href=\"https://unfoldingword.notion.site/A-Checklist-to-Publish-54e0454cbc324fb5b3eaa389029308ea\">deze checklist</a> om vast te stellen dat de verhalen klaar zijn voor publicatie.</p>"
-    },
-    {
-      "title": "Verspreiden",
-      "body": "<p>Je kunt je vertaling van Open Bible Stories delen in <a href=\"https://unfoldingword.notion.site/How-to-Distribute-Open-Bible-Stories-OBS-a3a74cc363e445bdb46190429c07cdb5\">allerlei formaten</a> voor evangelisatie en discipelschap &mdash; of ga naar de <a href=\"/create/\">pagina Maken</a> voor de onderliggende bronbestanden.</p>"
+    "mobile": {
+      "kicker": "Wij spreken het",
+      "name": "translationCore Mobile",
+      "line": "Een app voor de telefoon om de verhalen hardop op te nemen, fragment voor fragment, voor mondelinge gemeenschappen."
     }
-  ],
-  "celebrate": {
-    "title": "Vieren",
-    "body": "<p>Neem de tijd om je te verheugen dat je Open Bible Stories in jouw taal hebt. Deel het goede nieuws met iedereen en prijs God voor wat Hij heeft gedaan.</p>"
   },
-  "questions": "Vragen? Mail naar <a href=\"mailto:info@unfoldingword.org\" style=\"color:var(--inspire-text);\">info@unfoldingword.org</a>",
+  "desktop": {
+    "title": "Schrijf en toets elk verhaal, fragment voor fragment",
+    "body": "De Engelse verhalen en vertaalhulpen zitten in de app, en hij werkt offline. Begin een nieuw Open Bible Stories-project en werk elk verhaal door met de afbeeldingen ernaast.",
+    "steps": [
+      { "title": "Begrijpen.", "body": "Lees elk fragment met de bijbehorende afbeelding, Translation Notes, Translation Words en Translation Questions." },
+      { "title": "Schrijven.", "body": "Schrijf als team de titel, elk fragment en de verwijzingsregel." },
+      { "title": "Toetsen.", "body": "Loop het verhaal fragment voor fragment na met Translation Words en Translation Notes." },
+      { "title": "Hardop lezen.", "body": "Bekijk een voorbeeld van het verhaal met de afbeeldingen en lees het samen met je gemeenschap." },
+      { "title": "Delen.", "body": "Exporteer als PDF of Markdown en publiceer op Door43." }
+    ],
+    "cta": "Download translationCore",
+    "ctaGuide": "Lees de OBS-handleiding",
+    "shotAlt": "Verhaal 1, De schepping, wordt geschreven in translationCore, met de afbeelding van het fragment naast de tekst",
+    "caption": "Verhaal 1 in de vertaalmodus: links het Engelse verhaal en de afbeelding, rechts jouw tekst."
+  },
+  "mobile": {
+    "title": "Neem elk verhaal op met je eigen stem",
+    "body": "Voor teams die op het gehoor werken. Maak een boek voor de verhalen, met een hoofdstuk voor elk verhaal en een stukje voor elk fragment. Geen accounts nodig, en de app werkt offline. Een kant-en-klaar Open Bible Stories-sjabloon wordt getest voor een komende update.",
+    "steps": [
+      { "title": "Maak een boek.", "body": "Noem het Open Bible Stories. Voeg een hoofdstuk toe voor elk verhaal, en een stukje voor elk fragment." },
+      { "title": "Neem een fragment op.", "body": "Lees het fragment in het Engels, spreek het in je eigen taal in en luister het terug." },
+      { "title": "Verbeter het.", "body": "Knip een deel van de golfvorm weg of neem het opnieuw op." },
+      { "title": "Markeer het als klaar.", "body": "Ga door naar het volgende fragment en het volgende verhaal." },
+      { "title": "Delen.", "body": "Stuur een verhaal als MP3, of het hele boek als ZIP." }
+    ],
+    "cta": "Download translationCore Mobile",
+    "shotAlts": [
+      "De boekenplank in translationCore Mobile",
+      "Een lijst met opgenomen stukjes in translationCore Mobile",
+      "Een stukje opnemen in translationCore Mobile"
+    ]
+  },
+  "servant": {
+    "eyebrow": "Loop je vast op een woord?",
+    "title": "Bespreek het met BT Servant",
+    "body": "Stel een vraag over een begrip of een fragment, gesproken of getypt, in jouw taal. BT Servant antwoordt vanuit betrouwbare vertaalhulpbronnen, en daarna ga je verder met je tekst of opname. Gratis via WhatsApp, Telegram, Signal en het web.",
+    "cta": "Probeer BT Servant",
+    "question": "Hoe vertaal ik „genade” als mijn taal er geen woord voor heeft?",
+    "answer": "Translation Words en Translation Academy geven een paar mogelijkheden. Mogelijkheid 1: gebruik een omschrijving…"
+  },
+  "process": {
+    "eyebrow": "Het Foundations BT-raamwerk",
+    "title": "Begrijpen, vertalen, toetsen",
+    "body": "Elke getrouwe vertaling rust op drie stappen, en bij het vertalen van de verhalen is dat niet anders. Jullie team doorloopt ze samen, verhaal voor verhaal.",
+    "wheelLabel": "Het Foundations BT-wiel: begrijpen, vertalen en toetsen, elk met twee activiteiten.",
+    "hint": "Wijs een stap op het wiel aan of tik erop om de twee activiteiten te zien.",
+    "phases": [
+      {
+        "name": "Begrijpen",
+        "desc": "Leer de betekenis van de Schrift kennen — wat de tekst betekende voor de eerste lezers en hoorders.",
+        "activities": [
+          { "title": "De Schrift delen", "desc": "Maak de tekst beschikbaar in de moedertaal." },
+          { "title": "Betekenis ontdekken", "desc": "Zoek samen uit wat de tekst betekent." }
+        ]
+      },
+      {
+        "name": "Vertalen",
+        "desc": "Breng de betekenis over in een andere taal — helder, natuurlijk en getrouw.",
+        "activities": [
+          { "title": "Betekenis overbrengen", "desc": "Deel de vertaalde boodschap met anderen." },
+          { "title": "Vertaling vastleggen", "desc": "Documenteer en bewaar de vertaling." }
+        ]
+      },
+      {
+        "name": "Toetsen",
+        "desc": "Bevestig de getrouwheid en keur het taalgebruik goed, zodat de gemeenschap de vertaling vertrouwt.",
+        "activities": [
+          { "title": "Taalgebruik goedkeuren", "desc": "Zorg dat de taal natuurlijk en helder is." },
+          { "title": "Getrouwheid bevestigen", "desc": "Controleer of de vertaling de oorspronkelijke betekenis getrouw weergeeft." }
+        ]
+      }
+    ],
+    "cta": "Lees meer bij Foundations BT"
+  },
+  "more": {
+    "helpsTitle": "Vertaalhulpen voor jouw taal",
+    "helpsBody": "Translation Notes, Translation Questions, Study Notes en meer. Zoek op je taal om te zien wat er al beschikbaar is.",
+    "helpsLink": "Hulpbronnen zoeken",
+    "discoverTitle": "Al vertaald?",
+    "discoverBody": "Kijk of Open Bible Stories al in jouw taal bestaat voordat je begint.",
+    "discoverLink": "Kijk op Ontdekken"
+  },
+  "celebrate": {
+    "title": "Vier het daarna!",
+    "body": "Als het laatste verhaal getoetst is, deel het dan met iedereen en prijs God voor wat Hij heeft gedaan. Vragen onderweg? <a href=\"/contact/\">Neem contact met ons op</a>."
+  },
   "resources": {
     "eyebrow": "Rust anderen toe om het evangelie te begrijpen en te onderwijzen",
     "title": "Hulpbronnen",
     "body": "Translation Notes, Translation Questions, Study Notes, Study Questions en de Extended-editie (Theologische vorming) &mdash; zoek één keer op je taal om alles te zien wat ervoor beschikbaar is. Zoek je de verhalen zelf? Dat is <a href=\"/discover/\" style=\"color:var(--inspire-text); font-weight:700;\">Ontdekken</a>.",
     "searchPlaceholder": "Zoek op taalnaam, bijv. Swahili"
-  },
-  "finalCta": {
-    "title": "Vertaalhulpmiddelen nodig?",
-    "body": "Scribe SE en andere editors om een vertaling mee te beginnen staan op de pagina Maken.",
-    "ctaTools": "Bekijk de vertaalhulpmiddelen",
-    "ctaDiscover": "Bekijk wat al vertaald is"
   }
 }

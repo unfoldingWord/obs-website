@@ -1,55 +1,57 @@
 {
   "meta": {
     "title": "Create — Open Bible Stories",
-    "description": "Build your own Open Bible Stories resource (text, images, audio, or video) for the people you serve, starting with the free Scribe SE translation tool."
+    "description": "Build your own Open Bible Stories resource (text, images, audio, or video) for the people you serve, or start a translation with translationCore."
   },
   "hero": {
-    "eyebrow": "Share the Gospel through multimedia resources",
-    "title": "Create",
+    "eyebrow": "Create",
+    "title": "Make something new from the stories",
     "sub": "Create your own resource based on unfoldingWord&reg; Open Bible Stories or the original Sweet Publishing images &mdash; whatever helps the people you serve engage with these stories.",
-    "possibilities": "Videos &middot; Audio &middot; Training material &middot; Presentations &middot; Children's resources &middot; Social media &middot; Teaching material",
-    "cta": "Find your language"
-  },
-  "text": {
-    "title": "Text",
-    "sub": "The easiest way to get started is Scribe SE, a free translation tool for Windows, Mac, or Linux.",
-    "scribeTitle": "Scribe SE",
-    "scribeBody": "Start translating from English or one of the other languages listed on Discover.",
-    "scribeCta": "Download Scribe SE",
-    "otherTitle": "Other options",
-    "otherItems": [
-      "<a href=\"https://cdn.door43.org/en/obs/v6/obs.zip\" style=\"color:var(--inspire-text);\">English markdown source</a> for a plaintext or markdown editor",
-      "<a href=\"https://cdn.door43.org/en/obs/v6/docx/en_obs-v6.docx\" style=\"color:var(--inspire-text);\">Microsoft Word</a> or <a href=\"https://cdn.door43.org/en/obs/v6/odt/en_obs-v6.odt\" style=\"color:var(--inspire-text);\">OpenDocument</a> from English",
-      "<a href=\"https://bloomlibrary.org/browse/detail/2nbAvDqoQJ\" style=\"color:var(--inspire-text);\">Bloom Editor</a> from English"
-    ]
-  },
-  "images": {
-    "title": "Images",
-    "sub": "Source illustrations for building your own documents, slides, or translated story sets.",
-    "jpgTitle": "JPG files",
-    "jpgItems": [
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/jpg/obs-images-2160px.zip\" style=\"color:var(--inspire-text);\">All files, 2160px</a> (769 MB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/jpg/obs-images-360px.zip\" style=\"color:var(--inspire-text);\">All files, 360px</a> (36 MB)"
+    "possibilities": [
+      "Videos",
+      "Audio",
+      "Training material",
+      "Presentations",
+      "Children's resources",
+      "Social media"
     ],
-    "origTitle": "Original illustrations",
-    "origBody": "Browse or download the original illustrations from Sweet Publishing on the <a href=\"https://www.unfoldingword.org/sweet-publishing/\" style=\"color:var(--inspire-text);\">unfoldingWord website</a>."
+    "story": {
+      "label": "Paper cut-out scenes from Open Bible Stories 30: Jesus and his disciples cross the lake by boat, a crowd is waiting on the shore, and Jesus steps out to be with the people.",
+      "pause": "Pause the animation",
+      "play": "Play the animation",
+      "replay": "Play the story again"
+    }
   },
-  "video": {
-    "title": "Videos &amp; Audio",
-    "sub": "HD 1080p video clips for building your own Open Bible Stories videos or audio recordings in any editor.",
-    "mp4Title": "MP4 files",
-    "mp4Items": [
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_stock%20clips_master.zip\" style=\"color:var(--inspire-text);\">All files zipped</a> (7.2 GB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_clips_stories_01-10.zip\" style=\"color:var(--inspire-text);\">Stories 1&ndash;10</a> (1.5 GB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_clips_stories_11-20.zip\" style=\"color:var(--inspire-text);\">Stories 11&ndash;20</a> (1.7 GB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_clips_stories_21-30.zip\" style=\"color:var(--inspire-text);\">Stories 21&ndash;30</a> (1.2 GB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_clips_stories_31-40.zip\" style=\"color:var(--inspire-text);\">Stories 31&ndash;40</a> (1.3 GB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_clips_stories_41-50.zip\" style=\"color:var(--inspire-text);\">Stories 41&ndash;50</a> (1.5 GB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/stories/\" style=\"color:var(--inspire-text);\">Individual story files</a> (about 150 MB each)"
+  "tools": {
+    "title": "Start a translation",
+    "sub": "Translating the stories into a new language? translationCore comes with the English stories built in. <a href=\"/translate/\">See how translation works</a>.",
+    "desktopName": "translationCore",
+    "desktopBody": "Draft and check the stories as text. Export Markdown or PDF, or share to Door43.",
+    "desktopCta": "Download translationCore",
+    "mobileName": "translationCore Mobile",
+    "mobileBody": "Record the stories aloud on a phone. Share each story as an MP3.",
+    "mobileCta": "Get translationCore Mobile"
+  },
+  "files": {
+    "title": "Source files",
+    "sub": "Text, pictures, and video clips to build your own resource in any editor. Free under CC BY-SA.",
+    "filterLabel": "Filter files",
+    "filterAll": "All",
+    "kindText": "Text",
+    "kindImages": "Images",
+    "kindVideo": "Video",
+    "items": [
+      { "title": "Markdown source", "desc": "The English stories as plain text files.", "size": "ZIP" },
+      { "title": "Microsoft Word", "desc": "The English stories in one document.", "size": "DOCX" },
+      { "title": "OpenDocument", "desc": "The English stories for LibreOffice and other editors.", "size": "ODT" },
+      { "title": "All pictures, large", "desc": "Every frame at 2160px, for print and video.", "size": "JPG · 769 MB" },
+      { "title": "All pictures, small", "desc": "Every frame at 360px, for the web and phones.", "size": "JPG · 36 MB" },
+      { "title": "Original illustrations", "desc": "The Sweet Publishing originals, on the unfoldingWord website.", "size": "Browse" },
+      { "title": "All clips, 1080p", "desc": "HD video clips for all 50 stories in one download.", "size": "MP4 · 7.2 GB" },
+      { "title": "Sets of ten stories", "desc": "Five downloads of ten stories each.", "size": "MP4 · 1.2–1.7 GB each" },
+      { "title": "One story at a time", "desc": "The clips for a single story.", "size": "MP4 · about 150 MB each" },
+      { "title": "PSD files", "desc": "Layered files for big edits to the clips. Needs photo-editing software and skill.", "size": "PSD · by story" }
     ],
-    "psdTitle": "PSD files",
-    "psdBody": "For significant edits to visual elements within the clips. Large files that require photo-editing software and skill to use.",
-    "psdCta": "Individual story PSD files",
-    "psdHelp": "Need help producing a video or audio recording? <a href=\"https://unfoldingword.org/contact/\" style=\"color:var(--inspire-text);\">Contact us</a>."
+    "help": "Need help producing a video or audio recording? <a href=\"https://unfoldingword.org/contact/\">Contact us</a>."
   }
 }

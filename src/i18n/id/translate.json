@@ -1,60 +1,118 @@
 {
   "meta": {
     "title": "Terjemahkan — Open Bible Stories",
-    "description": "Terjemahkan Open Bible Stories ke dalam bahasa Anda dalam 7 langkah: bersiap, pahami, terjemahkan, periksa secara internal dan eksternal, terbitkan, dan distribusikan."
+    "description": "Terjemahkan Open Bible Stories ke dalam bahasa Anda dengan translationCore atau translationCore Mobile: tulis atau rekam setiap cerita, periksa bersama komunitas Anda, lalu bagikan."
   },
   "hero": {
-    "eyebrow": "Bantu menghadirkan Injil dalam bahasa lain",
-    "title": "Cara menerjemahkan Open Bible Stories",
-    "sub": "Bantu menyediakan Injil dalam bahasa lain. Ikuti langkah-langkah di bawah ini untuk memulai terjemahan baru berdasarkan unfoldingWord&reg; Open Bible Stories.",
+    "eyebrow": "Terjemahkan",
+    "title": "Hadirkan Open Bible Stories dalam bahasa Anda",
+    "sub": "Lima puluh cerita, dari Penciptaan hingga Wahyu. Tim dari komunitas bahasa itu sendiri menulis drafnya, memeriksanya bersama, lalu membagikannya kepada gereja-gereja mereka. Pilih cara kerja tim Anda, dan kami akan menunjukkan dari mana Anda bisa mulai.",
     "tabHowto": "Cara Menerjemahkan",
     "tabResources": "Sumber Daya"
   },
-  "steps": [
-    {
-      "title": "Bersiap",
-      "body": "<p>Untuk mempersiapkan penerjemahan, mulailah dengan memasang <a href=\"https://scribe.bible/\">Scribe SE</a>. Untuk informasi tentang cara menggunakan Scribe SE, Anda dapat mengunjungi <a href=\"https://docs.scribe.bible/\">dokumentasi Scribe SE</a>.</p><p>Akses sumber daya penerjemahan di <a href=\"https://www.well.bible/\">aplikasi Bible Well</a>.</p>"
+  "choose": {
+    "title": "Bagaimana tim Anda akan menerjemahkan?",
+    "desktop": {
+      "kicker": "Kami akan menuliskannya",
+      "name": "translationCore",
+      "line": "Ruang kerja di komputer untuk menulis draf, memeriksa, dan menerbitkan cerita-cerita dalam bentuk teks."
     },
-    {
-      "title": "Pahami",
-      "body": "<p>Pelajari <a href=\"https://unfoldingword.notion.site/Discover-the-Principles-of-Translation-using-OBS-bdb7947e460a4835a6b9c128b385407c\">prinsip-prinsip dasar</a> yang Anda perlukan untuk menerjemahkan.</p><p>Pelajari \"Penciptaan\" di Scribe SE untuk mengenal cerita itu dalam bahasa sumber.</p>"
-    },
-    {
-      "title": "Terjemahkan",
-      "body": "<p>Di Scribe SE:</p><ul><li>Buka cerita Open Bible Stories yang ingin Anda terjemahkan</li><li>Ikuti langkah-langkah tentang <a href=\"https://unfoldingword.notion.site/How-to-Draft-Internally-Check-OBS-7d87e72748f84d74b4fb834522b023f6\">cara menerjemahkan</a> bersama tim Anda untuk menyelesaikan proses pembuatan draf</li></ul>"
-    },
-    {
-      "title": "Periksa secara internal",
-      "body": "<p>Selesaikan langkah-langkah <a href=\"https://unfoldingword.notion.site/How-to-Draft-Internally-Check-OBS-7d87e72748f84d74b4fb834522b023f6\">pemeriksaan</a> untuk melakukan pemeriksaan mitra dan tim.</p>"
-    },
-    {
-      "title": "Periksa secara eksternal",
-      "body": "<ul><li>Ikuti langkah-langkah di <a href=\"https://unfoldingword.notion.site/How-to-Externally-Check-OBS-b2d3de40fea54f158ae6cda5c3571790\">halaman ini</a> untuk melakukan pemeriksaan eksternal</li><li>Untuk lebih lanjut tentang pemeriksaan, klik <a href=\"https://checking.my.canva.site\">di sini</a></li></ul>"
-    },
-    {
-      "title": "Terbitkan",
-      "body": "<p>Setelah semua tahap pemeriksaan terjemahan selesai, lakukan penyuntingan akhir pada cerita-cerita di Scribe SE dan terbitkan ke <a href=\"https://door43.org\">Door43</a>.</p><p>Ikuti <a href=\"https://unfoldingword.notion.site/A-Checklist-to-Publish-54e0454cbc324fb5b3eaa389029308ea\">daftar periksa ini</a> untuk memastikan cerita-cerita siap diterbitkan.</p>"
-    },
-    {
-      "title": "Distribusikan",
-      "body": "<p>Anda dapat membagikan terjemahan Open Bible Stories Anda dalam <a href=\"https://unfoldingword.notion.site/How-to-Distribute-Open-Bible-Stories-OBS-a3a74cc363e445bdb46190429c07cdb5\">berbagai format</a> untuk penginjilan dan pemuridan &mdash; atau lihat <a href=\"/create/\">halaman Buat</a> untuk berkas sumber aslinya.</p>"
+    "mobile": {
+      "kicker": "Kami akan menuturkannya",
+      "name": "translationCore Mobile",
+      "line": "Aplikasi ponsel untuk merekam cerita-cerita dengan suara, bagian demi bagian, bagi komunitas lisan."
     }
-  ],
-  "celebrate": {
-    "title": "Rayakan",
-    "body": "<p>Ambillah waktu untuk bersukacita karena Anda kini memiliki Open Bible Stories dalam bahasa Anda. Bagikan kabar baik ini kepada semua orang dan naikkan pujian kepada Allah atas apa yang telah Dia kerjakan.</p>"
   },
-  "questions": "Ada pertanyaan? Kirim email ke <a href=\"mailto:info@unfoldingword.org\" style=\"color:var(--inspire-text);\">info@unfoldingword.org</a>",
+  "desktop": {
+    "title": "Tulis draf dan periksa setiap cerita, bagian demi bagian",
+    "body": "Cerita-cerita bahasa Inggris dan bahan bantuan penerjemahan sudah tersedia di dalam aplikasi, dan aplikasi ini bisa dipakai tanpa internet. Mulailah proyek Open Bible Stories yang baru, lalu kerjakan setiap cerita dengan gambarnya di samping Anda.",
+    "steps": [
+      { "title": "Pahami.", "body": "Baca setiap bagian bersama gambarnya, Translation Notes, Translation Words, dan Translation Questions." },
+      { "title": "Tulis draf.", "body": "Tulis judul, setiap bagian, dan baris referensinya bersama tim." },
+      { "title": "Periksa.", "body": "Periksa bagian demi bagian dengan Translation Words dan Translation Notes." },
+      { "title": "Bacakan dengan lantang.", "body": "Lihat pratinjau cerita bersama gambarnya dan bacalah bersama komunitas Anda." },
+      { "title": "Bagikan.", "body": "Ekspor sebagai PDF atau Markdown, lalu terbitkan ke Door43." }
+    ],
+    "cta": "Unduh translationCore",
+    "ctaGuide": "Baca panduan OBS",
+    "shotAlt": "translationCore sedang dipakai untuk menulis draf Cerita 1, Penciptaan, dengan gambar bagian cerita di samping draf",
+    "caption": "Cerita 1 dalam mode Terjemahkan: cerita bahasa Inggris dan gambarnya di kiri, draf Anda di kanan."
+  },
+  "mobile": {
+    "title": "Rekam setiap cerita dengan suara Anda sendiri",
+    "body": "Untuk tim yang bekerja secara lisan. Buatlah satu buku untuk cerita-cerita ini, dengan satu pasal untuk setiap cerita dan satu segmen untuk setiap bagian. Tidak perlu akun, dan aplikasi ini bisa dipakai tanpa internet. Templat Open Bible Stories yang siap pakai sedang diuji untuk pembaruan mendatang.",
+    "steps": [
+      { "title": "Buat satu buku.", "body": "Beri nama buku itu Open Bible Stories. Tambahkan satu pasal untuk setiap cerita, dan satu segmen untuk setiap bagian." },
+      { "title": "Rekam satu bagian.", "body": "Baca bagian itu dalam bahasa Inggris, ucapkan dalam bahasa Anda, lalu dengarkan kembali." },
+      { "title": "Perbaiki.", "body": "Potong sebagian gelombang suaranya, atau rekam ulang." },
+      { "title": "Tandai selesai.", "body": "Lanjutkan ke bagian berikutnya dan cerita berikutnya." },
+      { "title": "Bagikan.", "body": "Kirim satu cerita sebagai MP3, atau seluruh buku sebagai berkas zip." }
+    ],
+    "cta": "Dapatkan translationCore Mobile",
+    "shotAlts": [
+      "Rak buku di translationCore Mobile",
+      "Daftar segmen yang sudah direkam di translationCore Mobile",
+      "Merekam satu segmen di translationCore Mobile"
+    ]
+  },
+  "servant": {
+    "eyebrow": "Bingung dengan sebuah kata?",
+    "title": "Bicarakan dengan BT Servant",
+    "body": "Tanyakan tentang suatu istilah atau bagian cerita, dengan suara atau tulisan, dalam bahasa Anda. BT Servant menjawab dari sumber daya penerjemahan yang tepercaya, lalu Anda kembali ke draf atau rekaman Anda. Gratis di WhatsApp, Telegram, Signal, dan web.",
+    "cta": "Coba BT Servant",
+    "question": "Bagaimana saya menerjemahkan “kasih karunia” jika bahasa saya tidak punya kata untuk itu?",
+    "answer": "Translation Words dan Translation Academy menyarankan beberapa pilihan. Pilihan 1: gunakan frasa yang menjelaskan…"
+  },
+  "process": {
+    "eyebrow": "Kerangka Foundations BT",
+    "title": "Memahami, menerjemahkan, memeriksa",
+    "body": "Setiap terjemahan yang setia dibangun di atas tiga langkah, dan menerjemahkan cerita-cerita ini pun demikian. Tim Anda mengerjakannya bersama-sama, cerita demi cerita.",
+    "wheelLabel": "Roda Foundations BT: memahami, menerjemahkan, dan memeriksa, masing-masing dengan dua kegiatan.",
+    "hint": "Arahkan kursor ke sebuah langkah pada roda atau ketuk langkah itu untuk melihat dua kegiatannya.",
+    "phases": [
+      {
+        "name": "Memahami",
+        "desc": "Pelajari makna Kitab Suci — apa arti teks tersebut bagi pembaca aslinya.",
+        "activities": [
+          { "title": "Membagikan Kitab Suci", "desc": "Sediakan teks dalam bahasa ibu." },
+          { "title": "Memahami Makna", "desc": "Temukan bersama apa makna teks tersebut." }
+        ]
+      },
+      {
+        "name": "Menerjemahkan",
+        "desc": "Sampaikan makna itu ke dalam bahasa lain — dengan jelas, wajar, dan setia.",
+        "activities": [
+          { "title": "Menyampaikan Makna", "desc": "Bagikan pesan yang telah diterjemahkan kepada orang lain." },
+          { "title": "Mencatat Terjemahan", "desc": "Dokumentasikan dan simpan terjemahan tersebut." }
+        ]
+      },
+      {
+        "name": "Memeriksa",
+        "desc": "Pastikan kesetiaan terjemahan dan sahkan penggunaan bahasanya, sehingga komunitas mempercayai terjemahan tersebut.",
+        "activities": [
+          { "title": "Mengesahkan Penggunaan Bahasa", "desc": "Pastikan bahasanya wajar dan jelas." },
+          { "title": "Memastikan Kesetiaan", "desc": "Periksa apakah terjemahan mencerminkan makna asli dengan setia." }
+        ]
+      }
+    ],
+    "cta": "Pelajari lebih lanjut di Foundations BT"
+  },
+  "more": {
+    "helpsTitle": "Bahan bantuan penerjemahan untuk bahasa Anda",
+    "helpsBody": "Translation Notes, Translation Questions, Study Notes, dan lainnya. Cari bahasa Anda untuk melihat apa yang sudah tersedia.",
+    "helpsLink": "Cari sumber daya",
+    "discoverTitle": "Sudah diterjemahkan?",
+    "discoverBody": "Lihat apakah Open Bible Stories sudah ada dalam bahasa Anda sebelum Anda mulai.",
+    "discoverLink": "Lihat di Temukan"
+  },
+  "celebrate": {
+    "title": "Lalu rayakan!",
+    "body": "Setelah cerita terakhir selesai diperiksa, bagikan kepada semua orang dan naikkan pujian kepada Allah atas apa yang telah Dia kerjakan. Ada pertanyaan selama prosesnya? <a href=\"/contact/\">Hubungi kami</a>."
+  },
   "resources": {
     "eyebrow": "Perlengkapi orang lain untuk memahami dan mengajarkan Injil",
     "title": "Sumber Daya",
     "body": "Translation Notes, Translation Questions, Study Notes, Study Questions, dan edisi Extended (Pembinaan Teologis) &mdash; cukup cari bahasa Anda satu kali untuk melihat semua yang tersedia. Mencari cerita-ceritanya sendiri? Itu ada di <a href=\"/discover/\" style=\"color:var(--inspire-text); font-weight:700;\">Temukan</a>.",
     "searchPlaceholder": "Cari berdasarkan nama bahasa, mis. Jawa"
-  },
-  "finalCta": {
-    "title": "Perlu alat penerjemahan?",
-    "body": "Scribe SE dan editor lain untuk memulai penerjemahan tercantum di halaman Buat.",
-    "ctaTools": "Lihat alat penerjemahan",
-    "ctaDiscover": "Lihat apa yang sudah diterjemahkan"
   }
 }

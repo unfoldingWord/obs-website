@@ -1,60 +1,118 @@
 {
   "meta": {
     "title": "Dịch thuật — Open Bible Stories",
-    "description": "Dịch Open Bible Stories sang ngôn ngữ của bạn qua 7 bước: chuẩn bị, tìm hiểu, dịch, kiểm tra nội bộ và bên ngoài, xuất bản và phổ biến."
+    "description": "Dịch Open Bible Stories sang ngôn ngữ của bạn với translationCore hoặc translationCore Mobile: soạn bản thảo hoặc thu âm từng câu chuyện, kiểm tra cùng cộng đồng của bạn và chia sẻ."
   },
   "hero": {
-    "eyebrow": "Góp phần đưa Phúc Âm đến với một ngôn ngữ khác",
-    "title": "Cách dịch Open Bible Stories",
-    "sub": "Góp phần đưa Phúc Âm đến với một ngôn ngữ khác. Hãy làm theo các bước dưới đây để bắt đầu một bản dịch mới dựa trên unfoldingWord&reg; Open Bible Stories.",
+    "eyebrow": "Dịch thuật",
+    "title": "Đưa Open Bible Stories đến với ngôn ngữ của bạn",
+    "sub": "Năm mươi câu chuyện, từ Sáng Thế đến Khải Huyền. Các đội từ cộng đồng ngôn ngữ soạn bản thảo, cùng nhau kiểm tra và chia sẻ với các hội thánh của mình. Hãy chọn cách đội của bạn sẽ làm việc, và chúng tôi sẽ chỉ cho bạn nên bắt đầu từ đâu.",
     "tabHowto": "Cách dịch",
     "tabResources": "Tài nguyên"
   },
-  "steps": [
-    {
-      "title": "Chuẩn bị",
-      "body": "<p>Để chuẩn bị dịch, hãy bắt đầu bằng việc cài đặt <a href=\"https://scribe.bible/\">Scribe SE</a>. Để biết cách sử dụng Scribe SE, bạn có thể xem <a href=\"https://docs.scribe.bible/\">tài liệu hướng dẫn Scribe SE</a>.</p><p>Truy cập các tài nguyên dịch thuật trên <a href=\"https://www.well.bible/\">ứng dụng Bible Well</a>.</p>"
+  "choose": {
+    "title": "Đội của bạn sẽ dịch theo cách nào?",
+    "desktop": {
+      "kicker": "Chúng tôi sẽ viết ra",
+      "name": "translationCore",
+      "line": "Một không gian làm việc trên máy tính để soạn thảo, kiểm tra và xuất bản các câu chuyện dưới dạng văn bản."
     },
-    {
-      "title": "Tìm hiểu",
-      "body": "<p>Nghiên cứu <a href=\"https://unfoldingword.notion.site/Discover-the-Principles-of-Translation-using-OBS-bdb7947e460a4835a6b9c128b385407c\">các nguyên tắc nền tảng</a> bạn cần cho việc dịch thuật.</p><p>Nghiên cứu câu chuyện \"Sự sáng tạo\" trong Scribe SE để làm quen với câu chuyện trong ngôn ngữ nguồn.</p>"
-    },
-    {
-      "title": "Dịch",
-      "body": "<p>Trong Scribe SE:</p><ul><li>Mở câu chuyện Open Bible Stories mà bạn muốn dịch</li><li>Làm theo các bước về <a href=\"https://unfoldingword.notion.site/How-to-Draft-Internally-Check-OBS-7d87e72748f84d74b4fb834522b023f6\">cách dịch</a> cùng với đội của bạn để hoàn tất quá trình soạn bản thảo</li></ul>"
-    },
-    {
-      "title": "Kiểm tra nội bộ",
-      "body": "<p>Hoàn tất các bước <a href=\"https://unfoldingword.notion.site/How-to-Draft-Internally-Check-OBS-7d87e72748f84d74b4fb834522b023f6\">kiểm tra</a> để thực hiện kiểm tra với đối tác và trong đội.</p>"
-    },
-    {
-      "title": "Kiểm tra bên ngoài",
-      "body": "<ul><li>Làm theo các bước trên <a href=\"https://unfoldingword.notion.site/How-to-Externally-Check-OBS-b2d3de40fea54f158ae6cda5c3571790\">trang này</a> để thực hiện kiểm tra bên ngoài</li><li>Để tìm hiểu thêm về việc kiểm tra, bấm <a href=\"https://checking.my.canva.site\">vào đây</a></li></ul>"
-    },
-    {
-      "title": "Xuất bản",
-      "body": "<p>Khi mọi giai đoạn kiểm tra bản dịch đã hoàn tất, hãy chỉnh sửa lần cuối các câu chuyện trong Scribe SE và xuất bản lên <a href=\"https://door43.org\">Door43</a>.</p><p>Làm theo <a href=\"https://unfoldingword.notion.site/A-Checklist-to-Publish-54e0454cbc324fb5b3eaa389029308ea\">danh sách kiểm tra này</a> để xác định rằng các câu chuyện đã sẵn sàng xuất bản.</p>"
-    },
-    {
-      "title": "Phổ biến",
-      "body": "<p>Bạn có thể chia sẻ bản dịch Open Bible Stories của mình dưới <a href=\"https://unfoldingword.notion.site/How-to-Distribute-Open-Bible-Stories-OBS-a3a74cc363e445bdb46190429c07cdb5\">nhiều định dạng khác nhau</a> để truyền giảng và môn đồ hóa &mdash; hoặc xem <a href=\"/create/\">trang Sáng tạo</a> để lấy các tệp nguồn gốc.</p>"
+    "mobile": {
+      "kicker": "Chúng tôi sẽ nói thành lời",
+      "name": "translationCore Mobile",
+      "line": "Một ứng dụng điện thoại để đọc to và thu âm các câu chuyện, từng khung một, dành cho các cộng đồng truyền khẩu."
     }
-  ],
-  "celebrate": {
-    "title": "Chúc mừng",
-    "body": "<p>Hãy dành thời gian vui mừng vì bạn đã có Open Bible Stories bằng ngôn ngữ của mình. Hãy chia sẻ tin vui này với mọi người và dâng lời ngợi khen Đức Chúa Trời vì những gì Ngài đã làm.</p>"
   },
-  "questions": "Có thắc mắc? Hãy gửi email đến <a href=\"mailto:info@unfoldingword.org\" style=\"color:var(--inspire-text);\">info@unfoldingword.org</a>",
+  "desktop": {
+    "title": "Soạn thảo và kiểm tra từng câu chuyện, từng khung một",
+    "body": "Ứng dụng có sẵn các câu chuyện tiếng Anh và các tài liệu hỗ trợ dịch thuật, và hoạt động không cần mạng. Hãy bắt đầu một dự án Open Bible Stories mới và làm việc với từng câu chuyện, có hình ảnh ngay bên cạnh.",
+    "steps": [
+      { "title": "Tìm hiểu.", "body": "Đọc từng khung cùng với hình ảnh, Translation Notes, Translation Words và Translation Questions." },
+      { "title": "Soạn thảo.", "body": "Cả đội cùng viết tựa đề, từng khung và dòng tham chiếu." },
+      { "title": "Kiểm tra.", "body": "Rà soát từng khung với Translation Words và Translation Notes." },
+      { "title": "Đọc thành tiếng.", "body": "Xem trước câu chuyện cùng hình ảnh và đọc cùng cộng đồng của bạn." },
+      { "title": "Chia sẻ.", "body": "Xuất ra PDF hoặc Markdown, và xuất bản lên Door43." }
+    ],
+    "cta": "Tải translationCore",
+    "ctaGuide": "Đọc hướng dẫn OBS",
+    "shotAlt": "translationCore đang soạn thảo Câu chuyện 1, Sự sáng tạo, với hình ảnh của khung bên cạnh bản thảo",
+    "caption": "Câu chuyện 1 ở chế độ Dịch: câu chuyện tiếng Anh và hình ảnh ở bên trái, bản thảo của bạn ở bên phải."
+  },
+  "mobile": {
+    "title": "Thu âm từng câu chuyện bằng chính giọng nói của bạn",
+    "body": "Dành cho các đội làm việc bằng cách nghe và nói. Hãy tạo một cuốn sách cho các câu chuyện, với một chương cho mỗi câu chuyện và một đoạn cho mỗi khung. Không cần tài khoản, và hoạt động không cần mạng. Một mẫu Open Bible Stories làm sẵn đang được thử nghiệm cho một bản cập nhật sắp tới.",
+    "steps": [
+      { "title": "Tạo một cuốn sách.", "body": "Đặt tên sách là Open Bible Stories. Thêm một chương cho mỗi câu chuyện, và một đoạn cho mỗi khung." },
+      { "title": "Thu âm một khung.", "body": "Đọc khung bằng tiếng Anh, nói ra bằng ngôn ngữ của bạn, rồi nghe lại." },
+      { "title": "Sửa lại.", "body": "Cắt một phần của dạng sóng, hoặc thu âm lại." },
+      { "title": "Đánh dấu hoàn thành.", "body": "Chuyển sang khung tiếp theo và câu chuyện tiếp theo." },
+      { "title": "Chia sẻ.", "body": "Gửi một câu chuyện dưới dạng MP3, hoặc cả cuốn sách dưới dạng tệp zip." }
+    ],
+    "cta": "Tải translationCore Mobile",
+    "shotAlts": [
+      "Kệ sách trong translationCore Mobile",
+      "Danh sách các đoạn đã thu âm trong translationCore Mobile",
+      "Đang thu âm một đoạn trong translationCore Mobile"
+    ]
+  },
+  "servant": {
+    "eyebrow": "Gặp khó với một từ?",
+    "title": "Trao đổi cùng BT Servant",
+    "body": "Hỏi về một thuật ngữ hoặc một khung bằng giọng nói hay tin nhắn, bằng ngôn ngữ của bạn. BT Servant trả lời dựa trên các tài nguyên dịch thuật đáng tin cậy, rồi bạn quay lại với bản thảo hoặc bản thu âm của mình. Miễn phí trên WhatsApp, Telegram, Signal và trên web.",
+    "cta": "Dùng thử BT Servant",
+    "question": "Tôi nên dịch “ân điển” thế nào nếu ngôn ngữ của tôi không có từ tương đương?",
+    "answer": "Translation Words và Translation Academy gợi ý một vài cách. Cách 1: dùng một cụm từ mô tả…"
+  },
+  "process": {
+    "eyebrow": "Mô hình Foundations BT",
+    "title": "Hiểu, dịch, kiểm tra",
+    "body": "Mọi bản dịch trung thành đều được xây dựng trên ba bước, và việc dịch các câu chuyện cũng vậy. Đội của bạn cùng nhau thực hiện các bước này, từng câu chuyện một.",
+    "wheelLabel": "Bánh xe Foundations BT: hiểu, dịch và kiểm tra, mỗi bước có hai hoạt động.",
+    "hint": "Trỏ chuột vào hoặc chạm vào một bước trên bánh xe để xem hai hoạt động của bước đó.",
+    "phases": [
+      {
+        "name": "Hiểu",
+        "desc": "Tìm hiểu ý nghĩa của Kinh Thánh — bản văn có ý nghĩa gì đối với những người đọc ban đầu.",
+        "activities": [
+          { "title": "Chia sẻ Kinh Thánh", "desc": "Làm cho bản văn có sẵn trong tiếng mẹ đẻ." },
+          { "title": "Tìm hiểu ý nghĩa", "desc": "Cùng nhau khám phá ý nghĩa của bản văn." }
+        ]
+      },
+      {
+        "name": "Dịch",
+        "desc": "Truyền đạt ý nghĩa sang một ngôn ngữ khác — rõ ràng, tự nhiên và trung thành.",
+        "activities": [
+          { "title": "Truyền đạt ý nghĩa", "desc": "Chia sẻ sứ điệp đã được dịch với người khác." },
+          { "title": "Ghi lại bản dịch", "desc": "Ghi chép và lưu giữ bản dịch." }
+        ]
+      },
+      {
+        "name": "Kiểm tra",
+        "desc": "Xác nhận tính trung thành và phê duyệt cách dùng ngôn ngữ để cộng đồng tin cậy bản dịch.",
+        "activities": [
+          { "title": "Phê duyệt cách dùng ngôn ngữ", "desc": "Bảo đảm ngôn ngữ tự nhiên và rõ ràng." },
+          { "title": "Xác nhận tính trung thành", "desc": "Kiểm chứng rằng bản dịch phản ánh trung thành ý nghĩa ban đầu." }
+        ]
+      }
+    ],
+    "cta": "Tìm hiểu thêm tại Foundations BT"
+  },
+  "more": {
+    "helpsTitle": "Tài liệu hỗ trợ dịch thuật cho ngôn ngữ của bạn",
+    "helpsBody": "Translation Notes, Translation Questions, Study Notes và nhiều tài liệu khác. Hãy tìm ngôn ngữ của bạn để xem những gì đã sẵn sàng.",
+    "helpsLink": "Tìm tài nguyên",
+    "discoverTitle": "Đã có bản dịch chưa?",
+    "discoverBody": "Hãy xem ngôn ngữ của bạn đã có Open Bible Stories chưa trước khi bắt đầu.",
+    "discoverLink": "Xem trang Khám phá"
+  },
+  "celebrate": {
+    "title": "Rồi hãy vui mừng!",
+    "body": "Khi câu chuyện cuối cùng đã được kiểm tra, hãy chia sẻ với mọi người và dâng lời ngợi khen Đức Chúa Trời vì những gì Ngài đã làm. Có thắc mắc trong quá trình làm việc? <a href=\"/contact/\">Liên hệ với chúng tôi</a>."
+  },
   "resources": {
     "eyebrow": "Trang bị cho người khác để hiểu và dạy Phúc Âm",
     "title": "Tài nguyên",
     "body": "Translation Notes, Translation Questions, Study Notes, Study Questions, và ấn bản Extended (Theological Formation) &mdash; tìm ngôn ngữ của bạn một lần để xem mọi thứ hiện có cho ngôn ngữ đó. Bạn đang tìm chính các câu chuyện? Hãy xem <a href=\"/discover/\" style=\"color:var(--inspire-text); font-weight:700;\">Khám phá</a>.",
     "searchPlaceholder": "Tìm theo tên ngôn ngữ, ví dụ: Khmer"
-  },
-  "finalCta": {
-    "title": "Cần công cụ dịch thuật?",
-    "body": "Scribe SE và các trình soạn thảo khác để bắt đầu một bản dịch được liệt kê trên trang Sáng tạo.",
-    "ctaTools": "Xem các công cụ dịch thuật",
-    "ctaDiscover": "Xem những gì đã được dịch"
   }
 }

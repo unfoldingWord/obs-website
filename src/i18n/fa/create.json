@@ -1,55 +1,57 @@
 {
   "meta": {
     "title": "بسازید — Open Bible Stories",
-    "description": "منبع خود را از Open Bible Stories بسازید (متن، تصویر، صدا یا ویدیو) برای مردمی که به آنها خدمت می‌کنید، و با Scribe SE، ابزار ترجمهٔ رایگان، شروع کنید."
+    "description": "منبع خود را از Open Bible Stories بسازید (متن، تصویر، صدا یا ویدیو) برای کسانی که به آن‌ها خدمت می‌کنید، یا ترجمه‌ای را با translationCore آغاز کنید."
   },
   "hero": {
-    "eyebrow": "انجیل را با منابع چندرسانه‌ای بشارت دهید",
-    "title": "بسازید",
+    "eyebrow": "بسازید",
+    "title": "از این داستان‌ها چیزی تازه بسازید",
     "sub": "منبع خود را بر پایهٔ unfoldingWord&reg; Open Bible Stories یا تصاویر اصلی Sweet Publishing بسازید &mdash; هر آنچه به کسانی که خدمت می‌کنید کمک می‌کند با این داستان‌ها ارتباط برقرار کنند.",
-    "possibilities": "ویدیو &middot; صوت &middot; مطالب آموزشی &middot; ارائه‌ها &middot; منابع کودکان &middot; شبکه‌های اجتماعی &middot; مطالب تعلیمی",
-    "cta": "زبان خود را بیابید"
-  },
-  "text": {
-    "title": "متن",
-    "sub": "ساده‌ترین راه برای شروع، Scribe SE است؛ ابزار ترجمهٔ رایگان برای Windows، Mac یا Linux.",
-    "scribeTitle": "Scribe SE",
-    "scribeBody": "ترجمه را از انگلیسی یا یکی از زبان‌های دیگر فهرست‌شده در صفحهٔ «کشف کنید» آغاز کنید.",
-    "scribeCta": "دانلود Scribe SE",
-    "otherTitle": "گزینه‌های دیگر",
-    "otherItems": [
-      "<a href=\"https://cdn.door43.org/en/obs/v6/obs.zip\" style=\"color:var(--inspire-text);\">منبع انگلیسی با قالب markdown</a> برای ویرایشگر متن ساده یا markdown",
-      "<a href=\"https://cdn.door43.org/en/obs/v6/docx/en_obs-v6.docx\" style=\"color:var(--inspire-text);\">Microsoft Word</a> یا <a href=\"https://cdn.door43.org/en/obs/v6/odt/en_obs-v6.odt\" style=\"color:var(--inspire-text);\">OpenDocument</a> از انگلیسی",
-      "<a href=\"https://bloomlibrary.org/browse/detail/2nbAvDqoQJ\" style=\"color:var(--inspire-text);\">Bloom Editor</a> از انگلیسی"
-    ]
-  },
-  "images": {
-    "title": "تصاویر",
-    "sub": "تصویرسازی‌های منبع برای ساخت اسناد، اسلایدها یا مجموعه‌داستان‌های ترجمه‌شدهٔ خودتان.",
-    "jpgTitle": "فایل‌های JPG",
-    "jpgItems": [
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/jpg/obs-images-2160px.zip\" style=\"color:var(--inspire-text);\">همهٔ فایل‌ها، 2160px</a> (769 MB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/jpg/obs-images-360px.zip\" style=\"color:var(--inspire-text);\">همهٔ فایل‌ها، 360px</a> (36 MB)"
+    "possibilities": [
+      "ویدیو",
+      "صوت",
+      "مطالب آموزشی",
+      "ارائه‌ها",
+      "منابع کودکان",
+      "شبکه‌های اجتماعی"
     ],
-    "origTitle": "تصویرسازی‌های اصلی",
-    "origBody": "تصویرسازی‌های اصلی Sweet Publishing را در <a href=\"https://www.unfoldingword.org/sweet-publishing/\" style=\"color:var(--inspire-text);\">وب‌سایت unfoldingWord</a> مرور یا دانلود کنید."
+    "story": {
+      "label": "صحنه‌هایی با کاغذ بریده از داستان ۳۰ از Open Bible Stories: عیسی و شاگردانش با قایق از دریاچه می‌گذرند، جمعیتی در ساحل منتظر است، و عیسی از قایق پیاده می‌شود تا در کنار مردم باشد.",
+      "pause": "توقف انیمیشن",
+      "play": "پخش انیمیشن",
+      "replay": "پخش دوبارهٔ داستان"
+    }
   },
-  "video": {
-    "title": "ویدیو و صوت",
-    "sub": "کلیپ‌های ویدیویی HD 1080p برای ساخت ویدیوها یا ضبط‌های صوتی Open Bible Stories در هر ویرایشگری.",
-    "mp4Title": "فایل‌های MP4",
-    "mp4Items": [
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_stock%20clips_master.zip\" style=\"color:var(--inspire-text);\">همهٔ فایل‌ها به‌صورت فشرده</a> (7.2 GB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_clips_stories_01-10.zip\" style=\"color:var(--inspire-text);\">داستان‌های 1&ndash;10</a> (1.5 GB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_clips_stories_11-20.zip\" style=\"color:var(--inspire-text);\">داستان‌های 11&ndash;20</a> (1.7 GB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_clips_stories_21-30.zip\" style=\"color:var(--inspire-text);\">داستان‌های 21&ndash;30</a> (1.2 GB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_clips_stories_31-40.zip\" style=\"color:var(--inspire-text);\">داستان‌های 31&ndash;40</a> (1.3 GB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/obs_1080p_clips_stories_41-50.zip\" style=\"color:var(--inspire-text);\">داستان‌های 41&ndash;50</a> (1.5 GB)",
-      "<a href=\"https://filedn.com/lD0GfuMvTstXgqaJfpLL87S/obs/mp4/stories/\" style=\"color:var(--inspire-text);\">فایل‌های تک‌داستانی</a> (هر کدام حدود 150 MB)"
+  "tools": {
+    "title": "ترجمه‌ای را آغاز کنید",
+    "sub": "داستان‌ها را به زبانی تازه ترجمه می‌کنید؟ translationCore داستان‌های انگلیسی را در خود دارد. <a href=\"/translate/\">ببینید ترجمه چگونه انجام می‌شود</a>.",
+    "desktopName": "translationCore",
+    "desktopBody": "داستان‌ها را به‌صورت متن بنویسید و بازبینی کنید. خروجی Markdown یا PDF بگیرید، یا در Door43 به اشتراک بگذارید.",
+    "desktopCta": "دانلود translationCore",
+    "mobileName": "translationCore Mobile",
+    "mobileBody": "داستان‌ها را با گوشی به‌صورت شفاهی ضبط کنید. هر داستان را به‌صورت MP3 به اشتراک بگذارید.",
+    "mobileCta": "translationCore Mobile را دریافت کنید"
+  },
+  "files": {
+    "title": "فایل‌های منبع",
+    "sub": "متن، تصاویر و کلیپ‌های ویدیویی برای ساخت منبع خودتان در هر ویرایشگری. رایگان تحت مجوز CC BY-SA.",
+    "filterLabel": "فیلتر فایل‌ها",
+    "filterAll": "همه",
+    "kindText": "متن",
+    "kindImages": "تصاویر",
+    "kindVideo": "ویدیو",
+    "items": [
+      { "title": "منبع Markdown", "desc": "داستان‌های انگلیسی به‌صورت فایل‌های متنی ساده.", "size": "ZIP" },
+      { "title": "Microsoft Word", "desc": "داستان‌های انگلیسی در یک سند.", "size": "DOCX" },
+      { "title": "OpenDocument", "desc": "داستان‌های انگلیسی برای LibreOffice و ویرایشگرهای دیگر.", "size": "ODT" },
+      { "title": "همهٔ تصاویر، بزرگ", "desc": "تصویر هر بخش در اندازهٔ 2160px، برای چاپ و ویدیو.", "size": "JPG · 769 MB" },
+      { "title": "همهٔ تصاویر، کوچک", "desc": "تصویر هر بخش در اندازهٔ 360px، برای وب و گوشی.", "size": "JPG · 36 MB" },
+      { "title": "تصویرسازی‌های اصلی", "desc": "نسخه‌های اصلی Sweet Publishing، در وب‌سایت unfoldingWord.", "size": "مرور" },
+      { "title": "همهٔ کلیپ‌ها، 1080p", "desc": "کلیپ‌های ویدیویی HD برای هر ۵۰ داستان در یک دانلود.", "size": "MP4 · 7.2 GB" },
+      { "title": "مجموعه‌های ده‌داستانی", "desc": "پنج دانلود، هر کدام با ده داستان.", "size": "MP4 · هر کدام 1.2–1.7 GB" },
+      { "title": "هر بار یک داستان", "desc": "کلیپ‌های یک داستان.", "size": "MP4 · هر کدام حدود 150 MB" },
+      { "title": "فایل‌های PSD", "desc": "فایل‌های لایه‌دار برای ویرایش‌های گسترده در کلیپ‌ها. به نرم‌افزار ویرایش تصویر و مهارت نیاز دارد.", "size": "PSD · به تفکیک داستان" }
     ],
-    "psdTitle": "فایل‌های PSD",
-    "psdBody": "برای ویرایش‌های گستردهٔ عناصر بصری درون کلیپ‌ها. فایل‌های بزرگی که استفاده از آن‌ها به نرم‌افزار ویرایش تصویر و مهارت نیاز دارد.",
-    "psdCta": "فایل‌های PSD تک‌داستانی",
-    "psdHelp": "برای تولید ویدیو یا ضبط صوتی به کمک نیاز دارید؟ <a href=\"https://unfoldingword.org/contact/\" style=\"color:var(--inspire-text);\">با ما تماس بگیرید</a>."
+    "help": "برای تولید ویدیو یا ضبط صوتی به کمک نیاز دارید؟ <a href=\"https://unfoldingword.org/contact/\">با ما تماس بگیرید</a>."
   }
 }
