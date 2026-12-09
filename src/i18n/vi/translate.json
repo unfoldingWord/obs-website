@@ -63,23 +63,51 @@
     "question": "Tôi nên dịch “ân điển” thế nào nếu ngôn ngữ của tôi không có từ tương đương?",
     "answer": "Translation Words và Translation Academy gợi ý một vài cách. Cách 1: dùng một cụm từ mô tả…"
   },
+  "process": {
+    "eyebrow": "Mô hình Foundations BT",
+    "title": "Hiểu, dịch, kiểm tra",
+    "body": "Mọi bản dịch trung thành đều được xây dựng trên ba bước, và việc dịch các câu chuyện cũng vậy. Đội của bạn cùng nhau thực hiện các bước này, từng câu chuyện một.",
+    "wheelLabel": "Bánh xe Foundations BT: hiểu, dịch và kiểm tra, mỗi bước có hai hoạt động.",
+    "hint": "Trỏ chuột vào hoặc chạm vào một bước trên bánh xe để xem hai hoạt động của bước đó.",
+    "phases": [
+      {
+        "name": "Hiểu",
+        "desc": "Tìm hiểu ý nghĩa của Kinh Thánh — bản văn có ý nghĩa gì đối với những người đọc ban đầu.",
+        "activities": [
+          { "title": "Chia sẻ Kinh Thánh", "desc": "Làm cho bản văn có sẵn trong tiếng mẹ đẻ." },
+          { "title": "Tìm hiểu ý nghĩa", "desc": "Cùng nhau khám phá ý nghĩa của bản văn." }
+        ]
+      },
+      {
+        "name": "Dịch",
+        "desc": "Truyền đạt ý nghĩa sang một ngôn ngữ khác — rõ ràng, tự nhiên và trung thành.",
+        "activities": [
+          { "title": "Truyền đạt ý nghĩa", "desc": "Chia sẻ sứ điệp đã được dịch với người khác." },
+          { "title": "Ghi lại bản dịch", "desc": "Ghi chép và lưu giữ bản dịch." }
+        ]
+      },
+      {
+        "name": "Kiểm tra",
+        "desc": "Xác nhận tính trung thành và phê duyệt cách dùng ngôn ngữ để cộng đồng tin cậy bản dịch.",
+        "activities": [
+          { "title": "Phê duyệt cách dùng ngôn ngữ", "desc": "Bảo đảm ngôn ngữ tự nhiên và rõ ràng." },
+          { "title": "Xác nhận tính trung thành", "desc": "Kiểm chứng rằng bản dịch phản ánh trung thành ý nghĩa ban đầu." }
+        ]
+      }
+    ],
+    "cta": "Tìm hiểu thêm tại Foundations BT"
+  },
   "more": {
     "helpsTitle": "Tài liệu hỗ trợ dịch thuật cho ngôn ngữ của bạn",
     "helpsBody": "Translation Notes, Translation Questions, Study Notes và nhiều tài liệu khác. Hãy tìm ngôn ngữ của bạn để xem những gì đã sẵn sàng.",
     "helpsLink": "Tìm tài nguyên",
-    "checkTitle": "Kiểm tra cùng các hội thánh của bạn",
-    "checkBody": "Cách kiểm tra một câu chuyện trong đội, rồi với cộng đồng và các lãnh đạo hội thánh, những người sẽ sử dụng nó.",
-    "checkLink": "Đọc hướng dẫn kiểm tra",
-    "shareTitle": "Chia sẻ các câu chuyện của bạn",
-    "shareBody": "Những ý tưởng để dùng bản dịch của bạn trong việc truyền giảng và môn đồ hóa, qua bản in, âm thanh và video.",
-    "shareLink": "Xem các cách chia sẻ",
     "discoverTitle": "Đã có bản dịch chưa?",
     "discoverBody": "Hãy xem ngôn ngữ của bạn đã có Open Bible Stories chưa trước khi bắt đầu.",
     "discoverLink": "Xem trang Khám phá"
   },
   "celebrate": {
-    "title": "Rồi hãy vui mừng",
-    "body": "Khi câu chuyện cuối cùng đã được kiểm tra, hãy chia sẻ với mọi người và dâng lời ngợi khen Đức Chúa Trời vì những gì Ngài đã làm. Có thắc mắc trong quá trình làm việc? Hãy gửi email đến <a href=\"mailto:info@unfoldingword.org\">info@unfoldingword.org</a>."
+    "title": "Rồi hãy vui mừng!",
+    "body": "Khi câu chuyện cuối cùng đã được kiểm tra, hãy chia sẻ với mọi người và dâng lời ngợi khen Đức Chúa Trời vì những gì Ngài đã làm. Có thắc mắc trong quá trình làm việc? <a href=\"/contact/\">Liên hệ với chúng tôi</a>."
   },
   "resources": {
     "eyebrow": "Trang bị cho người khác để hiểu và dạy Phúc Âm",

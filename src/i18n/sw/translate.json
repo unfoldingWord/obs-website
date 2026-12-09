@@ -63,23 +63,51 @@
     "question": "Nitatafsiri vipi “neema” ikiwa lugha yangu haina neno hilo?",
     "answer": "Maneno ya Tafsiri na Chuo cha Tafsiri vinapendekeza njia kadhaa. Njia ya 1: tumia maneno yanayoeleza maana yake…"
   },
+  "process": {
+    "eyebrow": "Mfumo wa Foundations BT",
+    "title": "Elewa, tafsiri, angalia",
+    "body": "Kila tafsiri aminifu hujengwa juu ya hatua tatu, na kutafsiri hadithi hizi si tofauti. Timu yako hupitia hatua hizo pamoja, hadithi moja baada ya nyingine.",
+    "wheelLabel": "Gurudumu la Foundations BT: elewa, tafsiri, na angalia, kila hatua ikiwa na shughuli mbili.",
+    "hint": "Elekeza au gusa hatua kwenye gurudumu ili kuona shughuli zake mbili.",
+    "phases": [
+      {
+        "name": "Elewa",
+        "desc": "Jifunze maana ya Maandiko — kile ambacho maandishi yalimaanisha kwa hadhira yake ya awali.",
+        "activities": [
+          { "title": "Shiriki Maandiko", "desc": "Fanya maandishi yapatikane katika lugha ya mama." },
+          { "title": "Elewa Maana", "desc": "Gundueni pamoja maana ya maandishi." }
+        ]
+      },
+      {
+        "name": "Tafsiri",
+        "desc": "Wasilisha maana katika lugha nyingine — kwa uwazi, kwa asili, na kwa uaminifu.",
+        "activities": [
+          { "title": "Wasilisha Maana", "desc": "Shiriki ujumbe uliotafsiriwa na wengine." },
+          { "title": "Rekodi Tafsiri", "desc": "Andika na hifadhi tafsiri hiyo." }
+        ]
+      },
+      {
+        "name": "Angalia",
+        "desc": "Thibitisha uaminifu na idhinisha matumizi ya lugha ili jamii iamini tafsiri hiyo.",
+        "activities": [
+          { "title": "Idhinisha Matumizi ya Lugha", "desc": "Hakikisha lugha ni ya asili na wazi." },
+          { "title": "Thibitisha Uaminifu", "desc": "Angalia kama tafsiri inaonyesha kwa uaminifu maana ya awali." }
+        ]
+      }
+    ],
+    "cta": "Jifunze zaidi kwenye Foundations BT"
+  },
   "more": {
     "helpsTitle": "Misaada ya tafsiri kwa lugha yako",
     "helpsBody": "Maelezo ya Tafsiri, Maswali ya Tafsiri, Maelezo ya Kujifunza, na mengine. Tafuta lugha yako uone kilicho tayari.",
     "helpsLink": "Tafuta rasilimali",
-    "checkTitle": "Kukagua pamoja na makanisa yako",
-    "checkBody": "Jinsi ya kukagua hadithi kama timu, kisha pamoja na jamii na viongozi wa kanisa watakaoitumia.",
-    "checkLink": "Soma mwongozo wa ukaguzi",
-    "shareTitle": "Kushiriki hadithi zako",
-    "shareBody": "Mawazo ya kutumia tafsiri yako katika uinjilisti na uanafunzi, kwa maandishi, sauti, na video.",
-    "shareLink": "Tazama njia za kushiriki",
     "discoverTitle": "Imekwisha kutafsiriwa?",
     "discoverBody": "Angalia kama lugha yako tayari ina Open Bible Stories kabla hujaanza.",
     "discoverLink": "Angalia Vumbua"
   },
   "celebrate": {
-    "title": "Kisha sherehekea",
-    "body": "Hadithi ya mwisho ikishakaguliwa, ishiriki na kila mtu na umsifu Mungu kwa yale aliyoyatenda. Una maswali njiani? Tuma barua pepe kwa <a href=\"mailto:info@unfoldingword.org\">info@unfoldingword.org</a>."
+    "title": "Kisha sherehekea!",
+    "body": "Hadithi ya mwisho ikishakaguliwa, ishiriki na kila mtu na umsifu Mungu kwa yale aliyoyatenda. Una maswali njiani? <a href=\"/contact/\">Wasiliana nasi</a>."
   },
   "resources": {
     "eyebrow": "Wawezeshe wengine kuelewa na kufundisha Injili",

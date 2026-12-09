@@ -215,7 +215,7 @@ nav.links a:hover, nav.links a[aria-current="page"]{opacity:1;}
    floating in its own whitespace — reads as primary in-page navigation
    rather than a search filter (which is what the pill/chip style elsewhere
    on this site is reserved for). */
-.page-tabs{display:flex; gap:32px; border-bottom:2px solid rgba(1,66,99,0.12);}
+.page-tabs{display:flex; justify-content:center; gap:32px; border-bottom:2px solid rgba(1,66,99,0.12);}
 .page-tab{
   appearance:none; background:none; border:none; cursor:pointer;
   font-family:inherit; font-weight:700; font-size:1rem; color:#5b6b72;
@@ -532,6 +532,57 @@ section{padding:80px 0;}
 .link-card:hover{transform:translateY(-3px); box-shadow:0 14px 28px rgba(1,66,99,0.1);}
 .link-card h3{margin-bottom:0;}
 .link-card-cta{margin-top:auto; color:var(--inspire-text); font-weight:800;}
+/* Foundations BT wheel (Translate): ported from foundationsbt.com. Without
+   JS every activity card shows; with JS (.fw-ready) the chosen part of the
+   wheel and its two cards stand out. */
+.fw-section{background:#FBF8F3;}
+.fw-section .section-head{margin:0 auto 8px; max-width:720px; text-align:center;}
+.fw-wrap{position:relative; margin-top:24px;}
+.fw-connectors{position:absolute; inset:0; width:100%; height:100%; pointer-events:none; z-index:0;}
+.fw-connectors g{opacity:0; transition:opacity .3s ease;}
+.fw-connectors g.on{opacity:1;}
+.fw-top-row{display:flex; justify-content:center; gap:40px; margin-bottom:12px;}
+.fw-mid-row{display:flex; align-items:center; gap:44px; margin-top:20px;}
+.fw-side{display:flex; flex-direction:column; gap:20px; flex:1;}
+.fw-side-left{align-items:flex-end;}
+.fw-side-right{align-items:flex-start;}
+.fw-wheel-wrap{flex:0 0 auto; width:min(420px,100%); position:relative; z-index:1;}
+.fw-wheel{width:100%; display:block; overflow:visible;}
+.wheel-seg{stroke:#fff; stroke-width:7; stroke-linejoin:round; paint-order:stroke; cursor:pointer; transition:opacity .25s ease, filter .25s ease;}
+.wheel-seg:focus{outline:none;}
+.wheel-seg:focus-visible{stroke:var(--ocean); stroke-width:6;}
+.fw-ready .wheel-seg:not(.on){opacity:.5;}
+.seg-txt{pointer-events:none; fill:#fff; font-family:inherit; stroke:rgba(1,66,99,0.45); stroke-width:3px; paint-order:stroke;}
+.fw-cube{stroke:#ECECEC; stroke-width:8; stroke-linejoin:round; pointer-events:none;}
+.fw-chip{background:#fff; border-radius:13px; padding:14px 16px; display:flex; align-items:flex-start; gap:12px; max-width:260px; width:100%; border:1.5px solid; box-shadow:0 3px 12px rgba(0,0,0,0.06); position:relative; z-index:1; transition:transform .3s ease, box-shadow .2s ease, opacity .3s ease;}
+.fw-chip .ci{width:36px; height:36px; border-radius:10px; display:flex; align-items:center; justify-content:center; flex-shrink:0;}
+.fw-chip .ct{display:block; font-size:.9rem; font-weight:800; margin-bottom:2px; line-height:1.25;}
+.fw-chip .cd{display:block; font-size:.8rem; color:#5f6b70; line-height:1.45;}
+.fc-t{border-color:rgba(112,201,204,0.6);} .fc-t .ci{background:#E6F6F5;} .fc-t .ct{color:#0B7A70;}
+.fc-a{border-color:rgba(229,157,51,0.55);} .fc-a .ci{background:#FDF3E3;} .fc-a .ct{color:#8A5300;}
+.fc-b{border-color:rgba(49,173,227,0.5);} .fc-b .ci{background:#EAF4FB;} .fc-b .ct{color:#0B6A9E;}
+.fw-ready .fw-chip:not(.on){opacity:.28; transform:translateY(8px);}
+.fw-hint{display:none; text-align:center; color:#5f6b70; font-size:.9rem; margin:20px 0 0;}
+.fw-ready .fw-hint{display:block;}
+.fw-phases{max-width:640px; margin:12px auto 0; text-align:center;}
+.fw-phase{margin:0 0 6px; font-size:1.02rem; color:#3d4b52;}
+.fw-phase strong{color:var(--ocean);}
+.fw-cta{text-align:center; margin-top:28px;}
+@media (max-width:768px){
+  .fw-wrap{display:flex; flex-direction:column; gap:10px; margin-top:8px;}
+  .fw-top-row{order:2; margin:0;}
+  .fw-mid-row{flex-wrap:wrap; justify-content:center; gap:10px; margin-top:0;}
+  .fw-side{flex:0 0 100%; gap:10px; align-items:stretch;}
+  .fw-wheel-wrap{width:100%; max-width:360px; order:-1;}
+  .fw-top-row{flex-direction:column; gap:10px;}
+  .fw-chip{max-width:none;}
+  .fw-ready .fw-chip:not(.on){display:none;}
+  .fw-connectors{display:none;}
+}
+@media (prefers-reduced-motion: reduce){
+  .fw-chip, .wheel-seg, .fw-connectors g{transition:none;}
+  .fw-ready .fw-chip:not(.on){transform:none;}
+}
 .final-cta .celebrate-body{margin-bottom:0;}
 .final-cta .celebrate-body a{color:var(--inspire-text); text-decoration:underline;}
 

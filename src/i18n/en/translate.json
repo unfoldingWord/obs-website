@@ -63,23 +63,51 @@
     "question": "How do I translate “grace” if my language has no word for it?",
     "answer": "Translation Words and Translation Academy suggest a few options. Option 1: use a descriptive phrase…"
   },
+  "process": {
+    "eyebrow": "The Foundations BT framework",
+    "title": "Understand, translate, check",
+    "body": "Every faithful translation is built on three steps, and translating the stories is no different. Your team works through them together, one story at a time.",
+    "wheelLabel": "The Foundations BT wheel: understand, translate, and check, each with two activities.",
+    "hint": "Point to or tap a step on the wheel to see its two activities.",
+    "phases": [
+      {
+        "name": "Understand",
+        "desc": "Learn the meaning of Scripture — what the text meant to its original audience.",
+        "activities": [
+          { "title": "Share Scripture", "desc": "Make the text available in the heart language." },
+          { "title": "Learn Meaning", "desc": "Discover what the text means together." }
+        ]
+      },
+      {
+        "name": "Translate",
+        "desc": "Communicate the meaning in another language — clearly, naturally, and faithfully.",
+        "activities": [
+          { "title": "Communicate Meaning", "desc": "Share the translated message with others." },
+          { "title": "Record Translation", "desc": "Document and preserve the translation." }
+        ]
+      },
+      {
+        "name": "Check",
+        "desc": "Confirm faithfulness and approve language use so the community trusts the translation.",
+        "activities": [
+          { "title": "Approve Language Use", "desc": "Ensure the language is natural and clear." },
+          { "title": "Confirm Faithfulness", "desc": "Verify it faithfully reflects the original meaning." }
+        ]
+      }
+    ],
+    "cta": "Learn more at Foundations BT"
+  },
   "more": {
     "helpsTitle": "Translation helps for your language",
     "helpsBody": "Translation Notes, Translation Questions, Study Notes, and more. Search your language to see what's ready.",
     "helpsLink": "Find resources",
-    "checkTitle": "Checking with your churches",
-    "checkBody": "How to check a story as a team, then with the community and church leaders who will use it.",
-    "checkLink": "Read the checking guide",
-    "shareTitle": "Sharing your stories",
-    "shareBody": "Ideas for using your translation in evangelism and discipleship, in print, audio, and video.",
-    "shareLink": "See ways to share",
     "discoverTitle": "Already translated?",
     "discoverBody": "See if your language already has Open Bible Stories before you start.",
     "discoverLink": "Check Discover"
   },
   "celebrate": {
-    "title": "Then celebrate",
-    "body": "When the last story is checked, share it with everyone and give praise to God for what He has done. Questions along the way? Email <a href=\"mailto:info@unfoldingword.org\">info@unfoldingword.org</a>."
+    "title": "Then celebrate!",
+    "body": "When the last story is checked, share it with everyone and give praise to God for what He has done. Questions along the way? <a href=\"/contact/\">Contact us</a>."
   },
   "resources": {
     "eyebrow": "Equip others to understand and teach the Gospel",

@@ -63,23 +63,51 @@
     "question": "¿Cómo traduzco “gracia” si mi idioma no tiene una palabra para eso?",
     "answer": "Las Palabras de Traducción y la Academia de Traducción sugieren algunas opciones. Opción 1: usa una frase descriptiva…"
   },
+  "process": {
+    "eyebrow": "El marco de Foundations BT",
+    "title": "Comprender, traducir, verificar",
+    "body": "Toda traducción fiel se construye sobre tres pasos, y traducir las historias no es diferente. Tu equipo los recorre en conjunto, una historia a la vez.",
+    "wheelLabel": "La rueda de Foundations BT: comprender, traducir y verificar, cada uno con dos actividades.",
+    "hint": "Pasa el cursor sobre un paso de la rueda o tócalo para ver sus dos actividades.",
+    "phases": [
+      {
+        "name": "Comprender",
+        "desc": "Conoce el significado de las Escrituras — lo que el texto significaba para su audiencia original.",
+        "activities": [
+          { "title": "Compartir las Escrituras", "desc": "Hacer que el texto esté disponible en la lengua materna." },
+          { "title": "Comprender el Significado", "desc": "Descubrir juntos lo que significa el texto." }
+        ]
+      },
+      {
+        "name": "Traducir",
+        "desc": "Comunica el significado en otro idioma de manera clara, natural y fiel.",
+        "activities": [
+          { "title": "Comunicar el Significado", "desc": "Compartir el mensaje traducido con otros." },
+          { "title": "Registrar la Traducción", "desc": "Documentar y preservar la traducción." }
+        ]
+      },
+      {
+        "name": "Verificar",
+        "desc": "Confirma la fidelidad y aprueba el uso del idioma para que la comunidad confíe en la traducción.",
+        "activities": [
+          { "title": "Aprobar el Uso del Idioma", "desc": "Asegurar que el idioma sea natural y claro." },
+          { "title": "Confirmar la Fidelidad", "desc": "Verificar que la traducción refleje fielmente el significado original." }
+        ]
+      }
+    ],
+    "cta": "Más información en Foundations BT"
+  },
   "more": {
     "helpsTitle": "Ayudas de traducción para tu idioma",
     "helpsBody": "Notas de Traducción, Preguntas de Traducción, Notas de Estudio y más. Busca tu idioma para ver lo que está listo.",
     "helpsLink": "Encuentra recursos",
-    "checkTitle": "La revisión con tus iglesias",
-    "checkBody": "Cómo revisar una historia en equipo, y luego con la comunidad y los líderes de la iglesia que la usarán.",
-    "checkLink": "Lee la guía de revisión",
-    "shareTitle": "Comparte tus historias",
-    "shareBody": "Ideas para usar tu traducción en el evangelismo y el discipulado, en forma impresa, en audio y en video.",
-    "shareLink": "Mira formas de compartir",
     "discoverTitle": "¿Ya está traducido?",
     "discoverBody": "Antes de empezar, revisa si tu idioma ya tiene Open Bible Stories.",
     "discoverLink": "Consulta Descubre"
   },
   "celebrate": {
-    "title": "Después, celebra",
-    "body": "Cuando la última historia esté revisada, compártela con todos y alaba a Dios por lo que Él ha hecho. ¿Tienes preguntas en el camino? Escribe a <a href=\"mailto:info@unfoldingword.org\">info@unfoldingword.org</a>."
+    "title": "¡Después, celebra!",
+    "body": "Cuando la última historia esté revisada, compártela con todos y alaba a Dios por lo que Él ha hecho. ¿Tienes preguntas en el camino? <a href=\"/contact/\">Contáctanos</a>."
   },
   "resources": {
     "eyebrow": "Equipa a otros para comprender y enseñar el Evangelio",

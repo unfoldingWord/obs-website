@@ -63,23 +63,51 @@
     "question": "Hoe vertaal ik „genade” als mijn taal er geen woord voor heeft?",
     "answer": "Translation Words en Translation Academy geven een paar mogelijkheden. Mogelijkheid 1: gebruik een omschrijving…"
   },
+  "process": {
+    "eyebrow": "Het Foundations BT-raamwerk",
+    "title": "Begrijpen, vertalen, toetsen",
+    "body": "Elke getrouwe vertaling rust op drie stappen, en bij het vertalen van de verhalen is dat niet anders. Jullie team doorloopt ze samen, verhaal voor verhaal.",
+    "wheelLabel": "Het Foundations BT-wiel: begrijpen, vertalen en toetsen, elk met twee activiteiten.",
+    "hint": "Wijs een stap op het wiel aan of tik erop om de twee activiteiten te zien.",
+    "phases": [
+      {
+        "name": "Begrijpen",
+        "desc": "Leer de betekenis van de Schrift kennen — wat de tekst betekende voor de eerste lezers en hoorders.",
+        "activities": [
+          { "title": "De Schrift delen", "desc": "Maak de tekst beschikbaar in de moedertaal." },
+          { "title": "Betekenis ontdekken", "desc": "Zoek samen uit wat de tekst betekent." }
+        ]
+      },
+      {
+        "name": "Vertalen",
+        "desc": "Breng de betekenis over in een andere taal — helder, natuurlijk en getrouw.",
+        "activities": [
+          { "title": "Betekenis overbrengen", "desc": "Deel de vertaalde boodschap met anderen." },
+          { "title": "Vertaling vastleggen", "desc": "Documenteer en bewaar de vertaling." }
+        ]
+      },
+      {
+        "name": "Toetsen",
+        "desc": "Bevestig de getrouwheid en keur het taalgebruik goed, zodat de gemeenschap de vertaling vertrouwt.",
+        "activities": [
+          { "title": "Taalgebruik goedkeuren", "desc": "Zorg dat de taal natuurlijk en helder is." },
+          { "title": "Getrouwheid bevestigen", "desc": "Controleer of de vertaling de oorspronkelijke betekenis getrouw weergeeft." }
+        ]
+      }
+    ],
+    "cta": "Lees meer bij Foundations BT"
+  },
   "more": {
     "helpsTitle": "Vertaalhulpen voor jouw taal",
     "helpsBody": "Translation Notes, Translation Questions, Study Notes en meer. Zoek op je taal om te zien wat er al beschikbaar is.",
     "helpsLink": "Hulpbronnen zoeken",
-    "checkTitle": "Toetsen met je kerken",
-    "checkBody": "Hoe je een verhaal toetst als team, en daarna met de gemeenschap en de kerkleiders die het gaan gebruiken.",
-    "checkLink": "Lees de handleiding voor het toetsen",
-    "shareTitle": "Je verhalen delen",
-    "shareBody": "Ideeën om je vertaling te gebruiken voor evangelisatie en discipelschap, op papier, als audio en als video.",
-    "shareLink": "Bekijk manieren om te delen",
     "discoverTitle": "Al vertaald?",
     "discoverBody": "Kijk of Open Bible Stories al in jouw taal bestaat voordat je begint.",
     "discoverLink": "Kijk op Ontdekken"
   },
   "celebrate": {
-    "title": "Vier het daarna",
-    "body": "Als het laatste verhaal getoetst is, deel het dan met iedereen en prijs God voor wat Hij heeft gedaan. Vragen onderweg? Mail naar <a href=\"mailto:info@unfoldingword.org\">info@unfoldingword.org</a>."
+    "title": "Vier het daarna!",
+    "body": "Als het laatste verhaal getoetst is, deel het dan met iedereen en prijs God voor wat Hij heeft gedaan. Vragen onderweg? <a href=\"/contact/\">Neem contact met ons op</a>."
   },
   "resources": {
     "eyebrow": "Rust anderen toe om het evangelie te begrijpen en te onderwijzen",

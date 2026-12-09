@@ -63,23 +63,51 @@
     "question": "如果我的语言里没有“恩典”这个词，我该怎么翻译？",
     "answer": "翻译词汇和翻译学院提供了几种选择。选择 1：用一个描述性的短语……"
   },
+  "process": {
+    "eyebrow": "Foundations BT 框架",
+    "title": "理解、翻译、核查",
+    "body": "每一份忠实的译本都建立在三个步骤之上，翻译这些故事也不例外。您的团队一起完成这些步骤，一次一个故事。",
+    "wheelLabel": "Foundations BT 框架图：理解、翻译、核查，每个步骤包含两项活动。",
+    "hint": "将鼠标指向或点按图中的某个步骤，查看它的两项活动。",
+    "phases": [
+      {
+        "name": "理解",
+        "desc": "了解经文的意思——即原始读者所理解的含义。",
+        "activities": [
+          { "title": "分享经文", "desc": "让经文以母语呈现。" },
+          { "title": "理解意思", "desc": "一起发掘经文的含义。" }
+        ]
+      },
+      {
+        "name": "翻译",
+        "desc": "将意思清晰、自然、忠实地传达到另一种语言中。",
+        "activities": [
+          { "title": "传达意思", "desc": "与他人分享翻译后的信息。" },
+          { "title": "记录译文", "desc": "记录并保存译文。" }
+        ]
+      },
+      {
+        "name": "核查",
+        "desc": "确认译文忠实原意，并核准语言用法，使群体能够信任这份译文。",
+        "activities": [
+          { "title": "核准语言用法", "desc": "确保语言自然、清晰。" },
+          { "title": "确认忠实性", "desc": "核实译文是否忠实反映原意。" }
+        ]
+      }
+    ],
+    "cta": "前往 Foundations BT 了解更多"
+  },
   "more": {
     "helpsTitle": "适用于您语言的翻译辅助资料",
     "helpsBody": "翻译注释、翻译问题、研经注释等。搜索您的语言，看看哪些已经可以使用。",
     "helpsLink": "查找资源",
-    "checkTitle": "与您的教会一起审核",
-    "checkBody": "如何先以团队方式审核一个故事，再与将要使用它的群体和教会领袖一起审核。",
-    "checkLink": "阅读审核指南",
-    "shareTitle": "分享您的故事",
-    "shareBody": "在布道和门徒训练中使用您译本的一些方法，可以采用印刷、音频和视频等形式。",
-    "shareLink": "查看分享方式",
     "discoverTitle": "已经有译本了？",
     "discoverBody": "开始之前，先看看您的语言是否已经有 Open Bible Stories。",
     "discoverLink": "查看“发现”页面"
   },
   "celebrate": {
-    "title": "然后庆贺",
-    "body": "当最后一个故事审核完毕，就把它分享给每一个人，并为神所成就的一切赞美祂。途中有问题？请发邮件至 <a href=\"mailto:info@unfoldingword.org\">info@unfoldingword.org</a>。"
+    "title": "然后庆贺！",
+    "body": "当最后一个故事审核完毕，就把它分享给每一个人，并为神所成就的一切赞美祂。途中有问题？请<a href=\"/contact/\">联系我们</a>。"
   },
   "resources": {
     "eyebrow": "装备他人理解并教导福音",

@@ -63,23 +63,51 @@
     "question": "Bagaimana saya menerjemahkan “kasih karunia” jika bahasa saya tidak punya kata untuk itu?",
     "answer": "Translation Words dan Translation Academy menyarankan beberapa pilihan. Pilihan 1: gunakan frasa yang menjelaskan…"
   },
+  "process": {
+    "eyebrow": "Kerangka Foundations BT",
+    "title": "Memahami, menerjemahkan, memeriksa",
+    "body": "Setiap terjemahan yang setia dibangun di atas tiga langkah, dan menerjemahkan cerita-cerita ini pun demikian. Tim Anda mengerjakannya bersama-sama, cerita demi cerita.",
+    "wheelLabel": "Roda Foundations BT: memahami, menerjemahkan, dan memeriksa, masing-masing dengan dua kegiatan.",
+    "hint": "Arahkan kursor ke sebuah langkah pada roda atau ketuk langkah itu untuk melihat dua kegiatannya.",
+    "phases": [
+      {
+        "name": "Memahami",
+        "desc": "Pelajari makna Kitab Suci — apa arti teks tersebut bagi pembaca aslinya.",
+        "activities": [
+          { "title": "Membagikan Kitab Suci", "desc": "Sediakan teks dalam bahasa ibu." },
+          { "title": "Memahami Makna", "desc": "Temukan bersama apa makna teks tersebut." }
+        ]
+      },
+      {
+        "name": "Menerjemahkan",
+        "desc": "Sampaikan makna itu ke dalam bahasa lain — dengan jelas, wajar, dan setia.",
+        "activities": [
+          { "title": "Menyampaikan Makna", "desc": "Bagikan pesan yang telah diterjemahkan kepada orang lain." },
+          { "title": "Mencatat Terjemahan", "desc": "Dokumentasikan dan simpan terjemahan tersebut." }
+        ]
+      },
+      {
+        "name": "Memeriksa",
+        "desc": "Pastikan kesetiaan terjemahan dan sahkan penggunaan bahasanya, sehingga komunitas mempercayai terjemahan tersebut.",
+        "activities": [
+          { "title": "Mengesahkan Penggunaan Bahasa", "desc": "Pastikan bahasanya wajar dan jelas." },
+          { "title": "Memastikan Kesetiaan", "desc": "Periksa apakah terjemahan mencerminkan makna asli dengan setia." }
+        ]
+      }
+    ],
+    "cta": "Pelajari lebih lanjut di Foundations BT"
+  },
   "more": {
     "helpsTitle": "Bahan bantuan penerjemahan untuk bahasa Anda",
     "helpsBody": "Translation Notes, Translation Questions, Study Notes, dan lainnya. Cari bahasa Anda untuk melihat apa yang sudah tersedia.",
     "helpsLink": "Cari sumber daya",
-    "checkTitle": "Memeriksa bersama gereja-gereja Anda",
-    "checkBody": "Cara memeriksa sebuah cerita sebagai tim, lalu bersama komunitas dan para pemimpin gereja yang akan memakainya.",
-    "checkLink": "Baca panduan pemeriksaan",
-    "shareTitle": "Membagikan cerita-cerita Anda",
-    "shareBody": "Gagasan untuk memakai terjemahan Anda dalam penginjilan dan pemuridan, dalam bentuk cetak, audio, dan video.",
-    "shareLink": "Lihat cara membagikan",
     "discoverTitle": "Sudah diterjemahkan?",
     "discoverBody": "Lihat apakah Open Bible Stories sudah ada dalam bahasa Anda sebelum Anda mulai.",
     "discoverLink": "Lihat di Temukan"
   },
   "celebrate": {
-    "title": "Lalu rayakan",
-    "body": "Setelah cerita terakhir selesai diperiksa, bagikan kepada semua orang dan naikkan pujian kepada Allah atas apa yang telah Dia kerjakan. Ada pertanyaan selama prosesnya? Kirim email ke <a href=\"mailto:info@unfoldingword.org\">info@unfoldingword.org</a>."
+    "title": "Lalu rayakan!",
+    "body": "Setelah cerita terakhir selesai diperiksa, bagikan kepada semua orang dan naikkan pujian kepada Allah atas apa yang telah Dia kerjakan. Ada pertanyaan selama prosesnya? <a href=\"/contact/\">Hubungi kami</a>."
   },
   "resources": {
     "eyebrow": "Perlengkapi orang lain untuk memahami dan mengajarkan Injil",

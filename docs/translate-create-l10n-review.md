@@ -128,3 +128,11 @@ The public translationCore Mobile release (1.0.1) has no Open Bible Stories temp
 Changed keys, all 16 locales: `mobile.body`, `mobile.steps[0]` (title and body), `mobile.steps[1].body`, `tools.sub` (middle sentence). When the template ships in a public release, revert these to the template wording (see commit f23affa and earlier for the old strings).
 
 For native readers: check that "being tested for a coming update" does not read as a promise with a date, and that book / chapter / segment / frame use the same words as the app's own interface in your language, where the app is translated.
+
+## Foundations BT framework section (translate.json process, celebrate)
+
+The Translate page's checking and sharing cards (they linked to Notion) are replaced by a section on the Foundations BT framework, with the interactive wheel from foundationsbt.com ("The Six Activities of the Framework"): understand, translate, check, two activities each.
+
+- `process.phases` (step names, step descriptions and the six activities) for es, fr, hi, ru, ar, zh, sw, pt, id and bn are copied from foundationsbt.com's own translations, so the two sites say the same thing. Corrections to them belong on foundationsbt.com first. vi, ur, fa, my and nl are not on foundationsbt.com yet, so those were translated here.
+- The step names are drawn inside the wheel, so they should stay short. The font shrinks for long names, but a single word reads best.
+- `celebrate.title` gained an exclamation mark, and `celebrate.body` now ends with a "Contact us" link to the contact page instead of the email address.

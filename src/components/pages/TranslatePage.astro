@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import { localePath, localizeLinks } from '../../i18n/config';
 import { content } from '../../i18n/content';
+import FrameworkWheel from '../FrameworkWheel.astro';
 
 interface Props {
   locale: string;
@@ -13,8 +14,7 @@ const TC_DESKTOP = 'https://translationcore.com/desktop/';
 const TC_OBS_HELP = 'https://translationcore.com/tc-help/section-obs';
 const TC_MOBILE = 'https://translationcore.com/mobile/';
 const BT_SERVANT = 'https://www.btservant.ai/';
-const CHECK_GUIDE = 'https://unfoldingword.notion.site/How-to-Externally-Check-OBS-b2d3de40fea54f158ae6cda5c3571790';
-const SHARE_GUIDE = 'https://unfoldingword.notion.site/How-to-Distribute-Open-Bible-Stories-OBS-a3a74cc363e445bdb46190429c07cdb5';
+const FOUNDATIONS_BT = 'https://foundationsbt.com/#explore-the-framework';
 
 const paths = [
   { id: 'desktop', logo: '/assets/img/tools/translationcore-logo.png', w: 144, h: 160, ...t.choose.desktop },
@@ -128,6 +128,20 @@ const mobileShots = [
   </div>
 </section>
 
+<section class="fw-section">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">{t.process.eyebrow}</p>
+      <h2>{t.process.title}</h2>
+      <p>{t.process.body}</p>
+    </div>
+    <FrameworkWheel locale={locale} label={t.process.wheelLabel} hint={t.process.hint} phases={t.process.phases} />
+    <div class="fw-cta">
+      <a href={FOUNDATIONS_BT} class="btn btn-outline">{t.process.cta}</a>
+    </div>
+  </div>
+</section>
+
 <section>
   <div class="wrap">
     <div class="card-grid link-cards">
@@ -135,16 +149,6 @@ const mobileShots = [
         <h3>{t.more.helpsTitle}</h3>
         <p>{t.more.helpsBody}</p>
         <span class="link-card-cta">{t.more.helpsLink}</span>
-      </a>
-      <a href={CHECK_GUIDE} class="card link-card">
-        <h3>{t.more.checkTitle}</h3>
-        <p>{t.more.checkBody}</p>
-        <span class="link-card-cta">{t.more.checkLink}</span>
-      </a>
-      <a href={SHARE_GUIDE} class="card link-card">
-        <h3>{t.more.shareTitle}</h3>
-        <p>{t.more.shareBody}</p>
-        <span class="link-card-cta">{t.more.shareLink}</span>
       </a>
       <a href={localePath(locale, 'discover')} class="card link-card">
         <h3>{t.more.discoverTitle}</h3>
@@ -158,7 +162,7 @@ const mobileShots = [
 <section class="final-cta">
   <div class="wrap final-cta-inner">
     <h2>{t.celebrate.title}</h2>
-    <p class="celebrate-body" set:html={t.celebrate.body} />
+    <p class="celebrate-body" set:html={localizeLinks(t.celebrate.body, locale)} />
   </div>
 </section>
 
@@ -196,6 +200,7 @@ const mobileShots = [
   <script is:inline src="/assets/js/resources.js"></script>
   <script is:inline src="/assets/js/tabs.js"></script>
   <script is:inline src="/assets/js/translate-paths.js"></script>
+  <script is:inline src="/assets/js/framework-wheel.js"></script>
 </Fragment>
 
 </Base>

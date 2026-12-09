@@ -63,23 +63,51 @@
     "question": "Comment traduire « grâce » si ma langue n'a pas de mot pour cela ?",
     "answer": "Les Mots de traduction et l'Académie de traduction proposent quelques options. Option 1 : utiliser une expression descriptive…"
   },
+  "process": {
+    "eyebrow": "Le cadre Foundations BT",
+    "title": "Comprendre, traduire, vérifier",
+    "body": "Toute traduction fidèle repose sur trois étapes, et traduire les histoires ne fait pas exception. Votre équipe les parcourt ensemble, une histoire à la fois.",
+    "wheelLabel": "La roue Foundations BT : comprendre, traduire et vérifier, chaque étape comportant deux activités.",
+    "hint": "Survolez ou touchez une étape de la roue pour voir ses deux activités.",
+    "phases": [
+      {
+        "name": "Comprendre",
+        "desc": "Découvrir le sens des Écritures — ce que le texte signifiait pour son public d'origine.",
+        "activities": [
+          { "title": "Partager les Écritures", "desc": "Rendre le texte disponible dans la langue maternelle." },
+          { "title": "Comprendre le sens", "desc": "Découvrir ensemble ce que le texte signifie." }
+        ]
+      },
+      {
+        "name": "Traduire",
+        "desc": "Communiquer ce sens dans une autre langue, de façon claire, naturelle et fidèle.",
+        "activities": [
+          { "title": "Communiquer le sens", "desc": "Partager le message traduit avec d'autres." },
+          { "title": "Enregistrer la traduction", "desc": "Documenter et conserver la traduction." }
+        ]
+      },
+      {
+        "name": "Vérifier",
+        "desc": "Confirmer la fidélité et valider l'usage de la langue pour que la communauté fasse confiance à la traduction.",
+        "activities": [
+          { "title": "Valider l'usage de la langue", "desc": "S'assurer que la langue est naturelle et claire." },
+          { "title": "Confirmer la fidélité", "desc": "Vérifier que la traduction reflète fidèlement le sens original." }
+        ]
+      }
+    ],
+    "cta": "En savoir plus sur le site de Foundations BT"
+  },
   "more": {
     "helpsTitle": "Aides à la traduction pour votre langue",
     "helpsBody": "Notes de traduction, Questions de traduction, Notes d'étude et plus encore. Recherchez votre langue pour voir ce qui est disponible.",
     "helpsLink": "Trouver des ressources",
-    "checkTitle": "Vérifier avec vos Églises",
-    "checkBody": "Comment vérifier une histoire en équipe, puis avec la communauté et les responsables d'Église qui l'utiliseront.",
-    "checkLink": "Lire le guide de vérification",
-    "shareTitle": "Partager vos histoires",
-    "shareBody": "Des idées pour utiliser votre traduction dans l'évangélisation et la formation de disciples, en version imprimée, audio et vidéo.",
-    "shareLink": "Voir les façons de partager",
     "discoverTitle": "Déjà traduit ?",
     "discoverBody": "Avant de commencer, vérifiez si Open Bible Stories existe déjà dans votre langue.",
     "discoverLink": "Voir la page Découvrir"
   },
   "celebrate": {
-    "title": "Puis célébrez",
-    "body": "Quand la dernière histoire a été vérifiée, partagez les histoires avec tous et louez Dieu pour ce qu'Il a fait. Des questions en cours de route ? Écrivez à <a href=\"mailto:info@unfoldingword.org\">info@unfoldingword.org</a>."
+    "title": "Puis célébrez !",
+    "body": "Quand la dernière histoire a été vérifiée, partagez les histoires avec tous et louez Dieu pour ce qu'Il a fait. Des questions en cours de route ? <a href=\"/contact/\">Contactez-nous</a>."
   },
   "resources": {
     "eyebrow": "Équipez les autres pour comprendre et enseigner l'Évangile",
